@@ -1,0 +1,18 @@
+C:\Users\user\Desktop\大數(Biginterger) 實作\大數(Biginterger) 實作\bin\Debug\大數(Biginterger) 實作.exe
+C:\Users\user\Desktop\大數(Biginterger) 實作\大數(Biginterger) 實作\bin\Debug\大數(Biginterger) 實作.pdb
+C:\Users\user\Desktop\大數(Biginterger) 實作\大數(Biginterger) 實作\bin\Debug\大數(Biginterger) 實作.xml
+C:\Users\user\Desktop\大數(Biginterger) 實作\大數(Biginterger) 實作\obj\x86\Debug\大數測是.Form1.resources
+C:\Users\user\Desktop\大數(Biginterger) 實作\大數(Biginterger) 實作\obj\x86\Debug\大數測是.Resources.resources
+C:\Users\user\Desktop\大數(Biginterger) 實作\大數(Biginterger) 實作\obj\x86\Debug\大數(Biginterger) 實作.vbproj.GenerateResource.Cache
+C:\Users\user\Desktop\大數(Biginterger) 實作\大數(Biginterger) 實作\obj\x86\Debug\大數(Biginterger) 實作.exe
+C:\Users\user\Desktop\大數(Biginterger) 實作\大數(Biginterger) 實作\obj\x86\Debug\大數(Biginterger) 實作.xml
+C:\Users\user\Desktop\大數(Biginterger) 實作\大數(Biginterger) 實作\obj\x86\Debug\大數(Biginterger) 實作.pdb
+F:\VB2010經典函數應用\大數處理經典\大數(Biginterger) 實作\大數(Biginterger) 實作\obj\x86\Debug\大數(Biginterger) 實作.exe
+F:\VB2010經典函數應用\大數處理經典\大數(Biginterger) 實作\大數(Biginterger) 實作\obj\x86\Debug\大數(Biginterger) 實作.xml
+F:\VB2010經典函數應用\大數處理經典\大數(Biginterger) 實作\大數(Biginterger) 實作\obj\x86\Debug\大數(Biginterger) 實作.pdb
+F:\VB2010經典函數應用\大數處理經典\大數(Biginterger) 實作\大數(Biginterger) 實作\bin\Debug\大數(Biginterger) 實作.exe
+F:\VB2010經典函數應用\大數處理經典\大數(Biginterger) 實作\大數(Biginterger) 實作\bin\Debug\大數(Biginterger) 實作.pdb
+F:\VB2010經典函數應用\大數處理經典\大數(Biginterger) 實作\大數(Biginterger) 實作\bin\Debug\大數(Biginterger) 實作.xml
+F:\VB2010經典函數應用\大數處理經典\大數(Biginterger) 實作\大數(Biginterger) 實作\obj\x86\Debug\大數測是.Form1.resources
+F:\VB2010經典函數應用\大數處理經典\大數(Biginterger) 實作\大數(Biginterger) 實作\obj\x86\Debug\大數測是.Resources.resources
+F:\VB2010經典函數應用\大數處理經典\大數(Biginterger) 實作\大數(Biginterger) 實作\obj\x86\Debug\大數(Biginterger) 實作.vbproj.GenerateResource.Cache

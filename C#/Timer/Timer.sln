@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.6.33829.357
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Timer", "Timer\Timer.csproj", "{B557C001-29F3-4EE5-9CDE-2FEF1733F121}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B557C001-29F3-4EE5-9CDE-2FEF1733F121}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B557C001-29F3-4EE5-9CDE-2FEF1733F121}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B557C001-29F3-4EE5-9CDE-2FEF1733F121}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B557C001-29F3-4EE5-9CDE-2FEF1733F121}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1B0AF20F-A2CC-4321-9FC7-1D03FE6381BA}
+	EndGlobalSection
+EndGlobal

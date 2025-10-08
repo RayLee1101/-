@@ -1,0 +1,10 @@
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q1\紅綠燈交通號志控制\紅綠燈交通號志控制\bin\Debug\紅綠燈交通號志控制.exe.config
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q1\紅綠燈交通號志控制\紅綠燈交通號志控制\bin\Debug\紅綠燈交通號志控制.exe
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q1\紅綠燈交通號志控制\紅綠燈交通號志控制\bin\Debug\紅綠燈交通號志控制.pdb
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q1\紅綠燈交通號志控制\紅綠燈交通號志控制\obj\Debug\紅綠燈交通號志控制.csproj.AssemblyReference.cache
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q1\紅綠燈交通號志控制\紅綠燈交通號志控制\obj\Debug\紅綠燈交通號志控制.Form1.resources
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q1\紅綠燈交通號志控制\紅綠燈交通號志控制\obj\Debug\紅綠燈交通號志控制.Properties.Resources.resources
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q1\紅綠燈交通號志控制\紅綠燈交通號志控制\obj\Debug\紅綠燈交通號志控制.csproj.GenerateResource.cache
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q1\紅綠燈交通號志控制\紅綠燈交通號志控制\obj\Debug\紅綠燈交通號志控制.csproj.CoreCompileInputs.cache
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q1\紅綠燈交通號志控制\紅綠燈交通號志控制\obj\Debug\紅綠燈交通號志控制.exe
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q1\紅綠燈交通號志控制\紅綠燈交通號志控制\obj\Debug\紅綠燈交通號志控制.pdb

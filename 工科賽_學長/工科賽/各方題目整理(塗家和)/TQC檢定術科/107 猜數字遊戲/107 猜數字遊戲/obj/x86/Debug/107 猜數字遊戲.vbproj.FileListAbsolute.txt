@@ -1,0 +1,9 @@
+F:\TQC術科\107 猜數字遊戲\107 猜數字遊戲\bin\Debug\107 猜數字遊戲.exe
+F:\TQC術科\107 猜數字遊戲\107 猜數字遊戲\bin\Debug\107 猜數字遊戲.pdb
+F:\TQC術科\107 猜數字遊戲\107 猜數字遊戲\bin\Debug\107 猜數字遊戲.xml
+F:\TQC術科\107 猜數字遊戲\107 猜數字遊戲\obj\x86\Debug\_107_猜數字遊戲.Form1.resources
+F:\TQC術科\107 猜數字遊戲\107 猜數字遊戲\obj\x86\Debug\_107_猜數字遊戲.Resources.resources
+F:\TQC術科\107 猜數字遊戲\107 猜數字遊戲\obj\x86\Debug\107 猜數字遊戲.vbproj.GenerateResource.Cache
+F:\TQC術科\107 猜數字遊戲\107 猜數字遊戲\obj\x86\Debug\107 猜數字遊戲.exe
+F:\TQC術科\107 猜數字遊戲\107 猜數字遊戲\obj\x86\Debug\107 猜數字遊戲.xml
+F:\TQC術科\107 猜數字遊戲\107 猜數字遊戲\obj\x86\Debug\107 猜數字遊戲.pdb

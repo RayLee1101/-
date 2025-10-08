@@ -1,0 +1,25 @@
+C:\Users\STDA\AppData\Local\Temporary Projects\Funny Number\bin\Debug\Funny Number.exe
+C:\Users\STDA\AppData\Local\Temporary Projects\Funny Number\bin\Debug\Funny Number.pdb
+C:\Users\STDA\AppData\Local\Temporary Projects\Funny Number\bin\Debug\Funny Number.xml
+C:\Users\STDA\AppData\Local\Temporary Projects\Funny Number\obj\x86\Debug\Funny_Number.Resources.resources
+C:\Users\STDA\AppData\Local\Temporary Projects\Funny Number\obj\x86\Debug\Funny Number.vbproj.GenerateResource.Cache
+C:\Users\STDA\AppData\Local\Temporary Projects\Funny Number\obj\x86\Debug\Funny Number.exe
+C:\Users\STDA\AppData\Local\Temporary Projects\Funny Number\obj\x86\Debug\Funny Number.xml
+C:\Users\STDA\AppData\Local\Temporary Projects\Funny Number\obj\x86\Debug\Funny Number.pdb
+C:\Users\STDA\Desktop\Funny Number\Funny Number\obj\x86\Debug\Funny Number.exe
+C:\Users\STDA\Desktop\Funny Number\Funny Number\obj\x86\Debug\Funny Number.xml
+C:\Users\STDA\Desktop\Funny Number\Funny Number\obj\x86\Debug\Funny Number.pdb
+C:\Users\STDA\Desktop\Funny Number\Funny Number\bin\Debug\Funny Number.exe
+C:\Users\STDA\Desktop\Funny Number\Funny Number\bin\Debug\Funny Number.pdb
+C:\Users\STDA\Desktop\Funny Number\Funny Number\bin\Debug\Funny Number.xml
+C:\Users\STDA\Desktop\Funny Number\Funny Number\obj\x86\Debug\Funny_Number.Resources.resources
+C:\Users\STDA\Desktop\Funny Number\Funny Number\obj\x86\Debug\Funny Number.vbproj.GenerateResource.Cache
+D:\工科\金手培訓\Funny Number\Funny Number\obj\x86\Debug\Funny Number.exe
+D:\工科\金手培訓\Funny Number\Funny Number\obj\x86\Debug\Funny Number.xml
+D:\工科\金手培訓\Funny Number\Funny Number\obj\x86\Debug\Funny Number.pdb
+H:\工科\金手培訓\Funny Number\Funny Number\obj\x86\Debug\Funny Number.exe
+H:\工科\金手培訓\Funny Number\Funny Number\obj\x86\Debug\Funny Number.xml
+H:\工科\金手培訓\Funny Number\Funny Number\obj\x86\Debug\Funny Number.pdb
+H:\工科\金手培訓\Funny Number\Funny Number\obj\x86\Debug\ResolveAssemblyReference.cache
+H:\工科\金手培訓\Funny Number\Funny Number\obj\x86\Debug\Funny_Number.Resources.resources
+H:\工科\金手培訓\Funny Number\Funny Number\obj\x86\Debug\Funny Number.vbproj.GenerateResource.Cache

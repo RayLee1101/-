@@ -1,0 +1,18 @@
+C:\Users\user\AppData\Local\Temporary Projects\Q3\bin\Debug\Q3.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q3\bin\Debug\Q3.pdb
+C:\Users\user\AppData\Local\Temporary Projects\Q3\bin\Debug\Q3.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q3\obj\x86\Debug\Q3.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\Q3\obj\x86\Debug\Q3.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\Q3\obj\x86\Debug\Q3.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\Q3\obj\x86\Debug\Q3.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q3\obj\x86\Debug\Q3.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q3\obj\x86\Debug\Q3.pdb
+E:\各方題目整理(塗家和)\台北軟體設計(高中組)\94年\Q3\Q3\obj\x86\Debug\Q3.exe
+E:\各方題目整理(塗家和)\台北軟體設計(高中組)\94年\Q3\Q3\obj\x86\Debug\Q3.xml
+E:\各方題目整理(塗家和)\台北軟體設計(高中組)\94年\Q3\Q3\obj\x86\Debug\Q3.pdb
+E:\各方題目整理(塗家和)\台北軟體設計(高中組)\94年\Q3\Q3\bin\Debug\Q3.exe
+E:\各方題目整理(塗家和)\台北軟體設計(高中組)\94年\Q3\Q3\bin\Debug\Q3.pdb
+E:\各方題目整理(塗家和)\台北軟體設計(高中組)\94年\Q3\Q3\bin\Debug\Q3.xml
+E:\各方題目整理(塗家和)\台北軟體設計(高中組)\94年\Q3\Q3\obj\x86\Debug\Q3.Form1.resources
+E:\各方題目整理(塗家和)\台北軟體設計(高中組)\94年\Q3\Q3\obj\x86\Debug\Q3.Resources.resources
+E:\各方題目整理(塗家和)\台北軟體設計(高中組)\94年\Q3\Q3\obj\x86\Debug\Q3.vbproj.GenerateResource.Cache

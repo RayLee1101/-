@@ -1,0 +1,16 @@
+C:\Users\rayle\OneDrive\桌面\C#\Tree\Tree\Tree\bin\Debug\Tree.exe.config
+C:\Users\rayle\OneDrive\桌面\C#\Tree\Tree\Tree\bin\Debug\Tree.exe
+C:\Users\rayle\OneDrive\桌面\C#\Tree\Tree\Tree\bin\Debug\Tree.pdb
+C:\Users\rayle\OneDrive\桌面\C#\Tree\Tree\Tree\obj\Debug\Tree.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\C#\Tree\Tree\Tree\obj\Debug\Tree.csproj.SuggestedBindingRedirects.cache
+C:\Users\rayle\OneDrive\桌面\C#\Tree\Tree\Tree\obj\Debug\Tree.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\C#\Tree\Tree\Tree\obj\Debug\Tree.exe
+C:\Users\rayle\OneDrive\桌面\C#\Tree\Tree\Tree\obj\Debug\Tree.pdb
+C:\Users\rayle\OneDrive\桌面\C#\Tree\Tree\bin\Debug\Tree.exe.config
+C:\Users\rayle\OneDrive\桌面\C#\Tree\Tree\bin\Debug\Tree.exe
+C:\Users\rayle\OneDrive\桌面\C#\Tree\Tree\bin\Debug\Tree.pdb
+C:\Users\rayle\OneDrive\桌面\C#\Tree\Tree\obj\Debug\Tree.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\C#\Tree\Tree\obj\Debug\Tree.csproj.SuggestedBindingRedirects.cache
+C:\Users\rayle\OneDrive\桌面\C#\Tree\Tree\obj\Debug\Tree.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\C#\Tree\Tree\obj\Debug\Tree.exe
+C:\Users\rayle\OneDrive\桌面\C#\Tree\Tree\obj\Debug\Tree.pdb

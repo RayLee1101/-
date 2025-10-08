@@ -1,0 +1,15 @@
+C:\Users\user\AppData\Local\Temporary Projects\09_Q3\bin\Debug\09_Q3.exe
+C:\Users\user\AppData\Local\Temporary Projects\09_Q3\bin\Debug\09_Q3.pdb
+C:\Users\user\AppData\Local\Temporary Projects\09_Q3\obj\x86\Debug\_09_Q3.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\09_Q3\obj\x86\Debug\_09_Q3.Properties.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\09_Q3\obj\x86\Debug\09_Q3.csproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\09_Q3\obj\x86\Debug\09_Q3.exe
+C:\Users\user\AppData\Local\Temporary Projects\09_Q3\obj\x86\Debug\09_Q3.pdb
+C:\Users\user\Documents\Visual Studio 2010\Projects\09_Q3\09_Q3\obj\x86\Debug\09_Q3.exe
+C:\Users\user\Documents\Visual Studio 2010\Projects\09_Q3\09_Q3\obj\x86\Debug\09_Q3.pdb
+C:\Users\user\Documents\Visual Studio 2010\Projects\09_Q3\09_Q3\bin\Debug\09_Q3.exe
+C:\Users\user\Documents\Visual Studio 2010\Projects\09_Q3\09_Q3\bin\Debug\09_Q3.pdb
+C:\Users\user\Documents\Visual Studio 2010\Projects\09_Q3\09_Q3\obj\x86\Debug\_09_Q3.Form1.resources
+C:\Users\user\Documents\Visual Studio 2010\Projects\09_Q3\09_Q3\obj\x86\Debug\_09_Q3.Properties.Resources.resources
+C:\Users\user\Documents\Visual Studio 2010\Projects\09_Q3\09_Q3\obj\x86\Debug\09_Q3.csproj.GenerateResource.Cache
+C:\Users\user\Documents\Visual Studio 2010\Projects\09_Q3\09_Q3\obj\x86\Debug\09_Q3.csprojResolveAssemblyReference.cache

@@ -1,0 +1,7 @@
+\\Mac\Home\Desktop\工科賽\解題\復習\二元樹\二元樹\二元樹\bin\Debug\二元樹.exe.config
+\\Mac\Home\Desktop\工科賽\解題\復習\二元樹\二元樹\二元樹\bin\Debug\二元樹.exe
+\\Mac\Home\Desktop\工科賽\解題\復習\二元樹\二元樹\二元樹\bin\Debug\二元樹.pdb
+\\Mac\Home\Desktop\工科賽\解題\復習\二元樹\二元樹\二元樹\obj\Debug\二元樹.csproj.AssemblyReference.cache
+\\Mac\Home\Desktop\工科賽\解題\復習\二元樹\二元樹\二元樹\obj\Debug\二元樹.csproj.CoreCompileInputs.cache
+\\Mac\Home\Desktop\工科賽\解題\復習\二元樹\二元樹\二元樹\obj\Debug\二元樹.exe
+\\Mac\Home\Desktop\工科賽\解題\復習\二元樹\二元樹\二元樹\obj\Debug\二元樹.pdb

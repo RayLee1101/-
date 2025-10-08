@@ -1,0 +1,9 @@
+G:\TQC術科\參考\猜一猜\猜一猜\bin\Debug\猜一猜.exe
+G:\TQC術科\參考\猜一猜\猜一猜\bin\Debug\猜一猜.pdb
+G:\TQC術科\參考\猜一猜\猜一猜\bin\Debug\猜一猜.xml
+G:\TQC術科\參考\猜一猜\猜一猜\obj\x86\Debug\猜一猜.Form1.resources
+G:\TQC術科\參考\猜一猜\猜一猜\obj\x86\Debug\猜一猜.Resources.resources
+G:\TQC術科\參考\猜一猜\猜一猜\obj\x86\Debug\猜一猜.vbproj.GenerateResource.Cache
+G:\TQC術科\參考\猜一猜\猜一猜\obj\x86\Debug\猜一猜.exe
+G:\TQC術科\參考\猜一猜\猜一猜\obj\x86\Debug\猜一猜.xml
+G:\TQC術科\參考\猜一猜\猜一猜\obj\x86\Debug\猜一猜.pdb

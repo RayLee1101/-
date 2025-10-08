@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.32929.386
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "4X4井字遊戲", "4X4井字遊戲\4X4井字遊戲.csproj", "{D0676D6D-F7DE-45F1-8794-94883A1212FA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D0676D6D-F7DE-45F1-8794-94883A1212FA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D0676D6D-F7DE-45F1-8794-94883A1212FA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D0676D6D-F7DE-45F1-8794-94883A1212FA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D0676D6D-F7DE-45F1-8794-94883A1212FA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {382E73BB-1BB7-40EA-98D2-2CE2DDB54D6F}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,9 @@
+E:\各方題目整理(塗家和)\台北軟體設計(高中組)\96年\Q1\WindowsApplication1\bin\Debug\WindowsApplication1.exe
+E:\各方題目整理(塗家和)\台北軟體設計(高中組)\96年\Q1\WindowsApplication1\bin\Debug\WindowsApplication1.pdb
+E:\各方題目整理(塗家和)\台北軟體設計(高中組)\96年\Q1\WindowsApplication1\bin\Debug\WindowsApplication1.xml
+E:\各方題目整理(塗家和)\台北軟體設計(高中組)\96年\Q1\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Form1.resources
+E:\各方題目整理(塗家和)\台北軟體設計(高中組)\96年\Q1\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Resources.resources
+E:\各方題目整理(塗家和)\台北軟體設計(高中組)\96年\Q1\WindowsApplication1\obj\x86\Debug\WindowsApplication1.vbproj.GenerateResource.Cache
+E:\各方題目整理(塗家和)\台北軟體設計(高中組)\96年\Q1\WindowsApplication1\obj\x86\Debug\WindowsApplication1.exe
+E:\各方題目整理(塗家和)\台北軟體設計(高中組)\96年\Q1\WindowsApplication1\obj\x86\Debug\WindowsApplication1.xml
+E:\各方題目整理(塗家和)\台北軟體設計(高中組)\96年\Q1\WindowsApplication1\obj\x86\Debug\WindowsApplication1.pdb

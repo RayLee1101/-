@@ -1,0 +1,9 @@
+c:\users\user\documents\visual studio 2015\Projects\01_Q4\01_Q4\bin\Debug\01_Q4.exe.config
+C:\Users\user\documents\visual studio 2015\Projects\01_Q4\01_Q4\bin\Debug\01_Q4.exe
+C:\Users\user\documents\visual studio 2015\Projects\01_Q4\01_Q4\bin\Debug\01_Q4.pdb
+C:\Users\user\documents\visual studio 2015\Projects\01_Q4\01_Q4\obj\Debug\01_Q4.csprojResolveAssemblyReference.cache
+C:\Users\user\documents\visual studio 2015\Projects\01_Q4\01_Q4\obj\Debug\01_Q4.exe
+C:\Users\user\documents\visual studio 2015\Projects\01_Q4\01_Q4\obj\Debug\01_Q4.pdb
+D:\工科賽\工科解題\0928模擬賽\01_Q4\01_Q4\bin\Debug\01_Q4.exe.config
+D:\工科賽\工科解題\0928模擬賽\01_Q4\01_Q4\obj\Debug\01_Q4.exe
+D:\工科賽\工科解題\0928模擬賽\01_Q4\01_Q4\obj\Debug\01_Q4.pdb

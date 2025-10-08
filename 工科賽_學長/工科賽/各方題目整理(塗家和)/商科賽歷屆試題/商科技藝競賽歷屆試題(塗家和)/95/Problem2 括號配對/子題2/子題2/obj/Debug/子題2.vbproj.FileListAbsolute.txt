@@ -1,0 +1,11 @@
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem1\子題2\子題2\子題2\bin\Debug\子題2.exe.config
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem1\子題2\子題2\子題2\bin\Debug\子題2.exe
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem1\子題2\子題2\子題2\bin\Debug\子題2.pdb
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem1\子題2\子題2\子題2\bin\Debug\子題2.xml
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem1\子題2\子題2\子題2\obj\Debug\子題2.vbprojResolveAssemblyReference.cache
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem1\子題2\子題2\子題2\obj\Debug\子題2.Form1.resources
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem1\子題2\子題2\子題2\obj\Debug\子題2.Resources.resources
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem1\子題2\子題2\子題2\obj\Debug\子題2.vbproj.GenerateResource.Cache
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem1\子題2\子題2\子題2\obj\Debug\子題2.exe
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem1\子題2\子題2\子題2\obj\Debug\子題2.xml
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem1\子題2\子題2\子題2\obj\Debug\子題2.pdb

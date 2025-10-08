@@ -1,0 +1,10 @@
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\104\Q5\2D Convolution\2D Convolution\bin\Debug\2D Convolution.exe.config
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\104\Q5\2D Convolution\2D Convolution\bin\Debug\2D Convolution.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\104\Q5\2D Convolution\2D Convolution\bin\Debug\2D Convolution.pdb
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\104\Q5\2D Convolution\2D Convolution\obj\Debug\2D Convolution.csproj.AssemblyReference.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\104\Q5\2D Convolution\2D Convolution\obj\Debug\_2D_Convolution.Form1.resources
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\104\Q5\2D Convolution\2D Convolution\obj\Debug\_2D_Convolution.Properties.Resources.resources
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\104\Q5\2D Convolution\2D Convolution\obj\Debug\2D Convolution.csproj.GenerateResource.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\104\Q5\2D Convolution\2D Convolution\obj\Debug\2D Convolution.csproj.CoreCompileInputs.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\104\Q5\2D Convolution\2D Convolution\obj\Debug\2D Convolution.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\104\Q5\2D Convolution\2D Convolution\obj\Debug\2D Convolution.pdb

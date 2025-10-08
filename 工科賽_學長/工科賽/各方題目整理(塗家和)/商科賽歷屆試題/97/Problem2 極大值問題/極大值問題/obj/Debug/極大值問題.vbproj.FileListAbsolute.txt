@@ -1,0 +1,22 @@
+C:\Users\User\Desktop\極大值問題\極大值問題\bin\Debug\極大值問題.exe.config
+C:\Users\User\Desktop\極大值問題\極大值問題\bin\Debug\極大值問題.exe
+C:\Users\User\Desktop\極大值問題\極大值問題\bin\Debug\極大值問題.pdb
+C:\Users\User\Desktop\極大值問題\極大值問題\bin\Debug\極大值問題.xml
+C:\Users\User\Desktop\極大值問題\極大值問題\obj\Debug\極大值問題.vbprojResolveAssemblyReference.cache
+C:\Users\User\Desktop\極大值問題\極大值問題\obj\Debug\極大值問題.Form1.resources
+C:\Users\User\Desktop\極大值問題\極大值問題\obj\Debug\極大值問題.Resources.resources
+C:\Users\User\Desktop\極大值問題\極大值問題\obj\Debug\極大值問題.vbproj.GenerateResource.Cache
+C:\Users\User\Desktop\極大值問題\極大值問題\obj\Debug\極大值問題.exe
+C:\Users\User\Desktop\極大值問題\極大值問題\obj\Debug\極大值問題.xml
+C:\Users\User\Desktop\極大值問題\極大值問題\obj\Debug\極大值問題.pdb
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem2 極大值問題\極大值問題\bin\Debug\極大值問題.exe.config
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem2 極大值問題\極大值問題\obj\Debug\極大值問題.exe
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem2 極大值問題\極大值問題\obj\Debug\極大值問題.xml
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem2 極大值問題\極大值問題\obj\Debug\極大值問題.pdb
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem2 極大值問題\極大值問題\bin\Debug\極大值問題.exe
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem2 極大值問題\極大值問題\bin\Debug\極大值問題.pdb
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem2 極大值問題\極大值問題\bin\Debug\極大值問題.xml
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem2 極大值問題\極大值問題\obj\Debug\極大值問題.vbprojResolveAssemblyReference.cache
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem2 極大值問題\極大值問題\obj\Debug\極大值問題.Form1.resources
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem2 極大值問題\極大值問題\obj\Debug\極大值問題.Resources.resources
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem2 極大值問題\極大值問題\obj\Debug\極大值問題.vbproj.GenerateResource.Cache

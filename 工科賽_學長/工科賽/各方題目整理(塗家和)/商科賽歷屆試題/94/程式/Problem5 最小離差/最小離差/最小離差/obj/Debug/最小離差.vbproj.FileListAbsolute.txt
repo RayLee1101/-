@@ -1,0 +1,11 @@
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem5 最小離差\最小離差\最小離差\bin\Debug\最小離差.exe.config
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem5 最小離差\最小離差\最小離差\bin\Debug\最小離差.exe
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem5 最小離差\最小離差\最小離差\bin\Debug\最小離差.pdb
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem5 最小離差\最小離差\最小離差\bin\Debug\最小離差.xml
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem5 最小離差\最小離差\最小離差\obj\Debug\最小離差.vbprojResolveAssemblyReference.cache
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem5 最小離差\最小離差\最小離差\obj\Debug\最小離差.Form1.resources
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem5 最小離差\最小離差\最小離差\obj\Debug\最小離差.Resources.resources
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem5 最小離差\最小離差\最小離差\obj\Debug\最小離差.vbproj.GenerateResource.Cache
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem5 最小離差\最小離差\最小離差\obj\Debug\最小離差.exe
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem5 最小離差\最小離差\最小離差\obj\Debug\最小離差.xml
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem5 最小離差\最小離差\最小離差\obj\Debug\最小離差.pdb

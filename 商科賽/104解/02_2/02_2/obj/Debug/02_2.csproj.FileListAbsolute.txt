@@ -1,0 +1,7 @@
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\商科賽\104解\02_2\02_2\bin\Debug\02_2.exe.config
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\商科賽\104解\02_2\02_2\bin\Debug\02_2.exe
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\商科賽\104解\02_2\02_2\bin\Debug\02_2.pdb
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\商科賽\104解\02_2\02_2\obj\Debug\02_2.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\商科賽\104解\02_2\02_2\obj\Debug\02_2.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\商科賽\104解\02_2\02_2\obj\Debug\02_2.exe
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\商科賽\104解\02_2\02_2\obj\Debug\02_2.pdb

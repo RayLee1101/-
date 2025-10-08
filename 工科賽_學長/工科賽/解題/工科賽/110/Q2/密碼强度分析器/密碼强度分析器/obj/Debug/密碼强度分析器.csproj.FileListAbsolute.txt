@@ -1,0 +1,10 @@
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q2\密碼强度分析器\密碼强度分析器\bin\Debug\密碼强度分析器.exe.config
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q2\密碼强度分析器\密碼强度分析器\bin\Debug\密碼强度分析器.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q2\密碼强度分析器\密碼强度分析器\bin\Debug\密碼强度分析器.pdb
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q2\密碼强度分析器\密碼强度分析器\obj\Debug\密碼强度分析器.csproj.AssemblyReference.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q2\密碼强度分析器\密碼强度分析器\obj\Debug\密碼强度分析器.Form1.resources
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q2\密碼强度分析器\密碼强度分析器\obj\Debug\密碼强度分析器.Properties.Resources.resources
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q2\密碼强度分析器\密碼强度分析器\obj\Debug\密碼强度分析器.csproj.GenerateResource.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q2\密碼强度分析器\密碼强度分析器\obj\Debug\密碼强度分析器.csproj.CoreCompileInputs.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q2\密碼强度分析器\密碼强度分析器\obj\Debug\密碼强度分析器.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q2\密碼强度分析器\密碼强度分析器\obj\Debug\密碼强度分析器.pdb

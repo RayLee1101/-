@@ -1,0 +1,11 @@
+C:\Users\user\AppData\Local\Temporary Projects\Q13\bin\Debug\Q13.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q13\bin\Debug\Q13.pdb
+C:\Users\user\AppData\Local\Temporary Projects\Q13\bin\Debug\Q13.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q13\obj\x86\Debug\Q13.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\Q13\obj\x86\Debug\Q13.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\Q13\obj\x86\Debug\Q13.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q13\obj\x86\Debug\Q13.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q13\obj\x86\Debug\Q13.pdb
+F:\麗山經典\Q13\Q13\obj\x86\Debug\Q13.exe
+F:\麗山經典\Q13\Q13\obj\x86\Debug\Q13.xml
+F:\麗山經典\Q13\Q13\obj\x86\Debug\Q13.pdb

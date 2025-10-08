@@ -1,0 +1,7 @@
+C:\Users\rayle\OneDrive\桌面\C#\所有排列組合\所有排列組合\bin\Debug\所有排列組合.exe.config
+C:\Users\rayle\OneDrive\桌面\C#\所有排列組合\所有排列組合\bin\Debug\所有排列組合.exe
+C:\Users\rayle\OneDrive\桌面\C#\所有排列組合\所有排列組合\bin\Debug\所有排列組合.pdb
+C:\Users\rayle\OneDrive\桌面\C#\所有排列組合\所有排列組合\obj\Debug\所有排列組合.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\C#\所有排列組合\所有排列組合\obj\Debug\所有排列組合.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\C#\所有排列組合\所有排列組合\obj\Debug\所有排列組合.exe
+C:\Users\rayle\OneDrive\桌面\C#\所有排列組合\所有排列組合\obj\Debug\所有排列組合.pdb

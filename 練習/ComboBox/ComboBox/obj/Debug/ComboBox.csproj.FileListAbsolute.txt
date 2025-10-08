@@ -1,0 +1,10 @@
+C:\Users\rayle\OneDrive\桌面\C#\ComboBox\ComboBox\bin\Debug\ComboBox.exe.config
+C:\Users\rayle\OneDrive\桌面\C#\ComboBox\ComboBox\bin\Debug\ComboBox.exe
+C:\Users\rayle\OneDrive\桌面\C#\ComboBox\ComboBox\bin\Debug\ComboBox.pdb
+C:\Users\rayle\OneDrive\桌面\C#\ComboBox\ComboBox\obj\Debug\ComboBox.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\C#\ComboBox\ComboBox\obj\Debug\ComboBox.Form1.resources
+C:\Users\rayle\OneDrive\桌面\C#\ComboBox\ComboBox\obj\Debug\ComboBox.Properties.Resources.resources
+C:\Users\rayle\OneDrive\桌面\C#\ComboBox\ComboBox\obj\Debug\ComboBox.csproj.GenerateResource.cache
+C:\Users\rayle\OneDrive\桌面\C#\ComboBox\ComboBox\obj\Debug\ComboBox.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\C#\ComboBox\ComboBox\obj\Debug\ComboBox.exe
+C:\Users\rayle\OneDrive\桌面\C#\ComboBox\ComboBox\obj\Debug\ComboBox.pdb

@@ -1,0 +1,10 @@
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q1\H-Trunk Tree Connection System\H-Trunk Tree Connection System\bin\Debug\H-Trunk Tree Connection System.exe.config
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q1\H-Trunk Tree Connection System\H-Trunk Tree Connection System\bin\Debug\H-Trunk Tree Connection System.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q1\H-Trunk Tree Connection System\H-Trunk Tree Connection System\bin\Debug\H-Trunk Tree Connection System.pdb
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q1\H-Trunk Tree Connection System\H-Trunk Tree Connection System\obj\Debug\H-Trunk Tree Connection System.csproj.AssemblyReference.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q1\H-Trunk Tree Connection System\H-Trunk Tree Connection System\obj\Debug\H_Trunk_Tree_Connection_System.Form1.resources
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q1\H-Trunk Tree Connection System\H-Trunk Tree Connection System\obj\Debug\H_Trunk_Tree_Connection_System.Properties.Resources.resources
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q1\H-Trunk Tree Connection System\H-Trunk Tree Connection System\obj\Debug\H-Trunk Tree Connection System.csproj.GenerateResource.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q1\H-Trunk Tree Connection System\H-Trunk Tree Connection System\obj\Debug\H-Trunk Tree Connection System.csproj.CoreCompileInputs.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q1\H-Trunk Tree Connection System\H-Trunk Tree Connection System\obj\Debug\H-Trunk Tree Connection System.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q1\H-Trunk Tree Connection System\H-Trunk Tree Connection System\obj\Debug\H-Trunk Tree Connection System.pdb

@@ -1,0 +1,10 @@
+\\Mac\Home\Desktop\Engineering-competition\工科賽\108\Q1\自動販賣機程式\自動販賣機程式\bin\Debug\自動販賣機程式.exe.config
+\\Mac\Home\Desktop\Engineering-competition\工科賽\108\Q1\自動販賣機程式\自動販賣機程式\bin\Debug\自動販賣機程式.exe
+\\Mac\Home\Desktop\Engineering-competition\工科賽\108\Q1\自動販賣機程式\自動販賣機程式\bin\Debug\自動販賣機程式.pdb
+\\Mac\Home\Desktop\Engineering-competition\工科賽\108\Q1\自動販賣機程式\自動販賣機程式\obj\Debug\自動販賣機程式.csproj.AssemblyReference.cache
+\\Mac\Home\Desktop\Engineering-competition\工科賽\108\Q1\自動販賣機程式\自動販賣機程式\obj\Debug\自動販賣機程式.Form1.resources
+\\Mac\Home\Desktop\Engineering-competition\工科賽\108\Q1\自動販賣機程式\自動販賣機程式\obj\Debug\自動販賣機程式.Properties.Resources.resources
+\\Mac\Home\Desktop\Engineering-competition\工科賽\108\Q1\自動販賣機程式\自動販賣機程式\obj\Debug\自動販賣機程式.csproj.GenerateResource.cache
+\\Mac\Home\Desktop\Engineering-competition\工科賽\108\Q1\自動販賣機程式\自動販賣機程式\obj\Debug\自動販賣機程式.csproj.CoreCompileInputs.cache
+\\Mac\Home\Desktop\Engineering-competition\工科賽\108\Q1\自動販賣機程式\自動販賣機程式\obj\Debug\自動販賣機程式.exe
+\\Mac\Home\Desktop\Engineering-competition\工科賽\108\Q1\自動販賣機程式\自動販賣機程式\obj\Debug\自動販賣機程式.pdb

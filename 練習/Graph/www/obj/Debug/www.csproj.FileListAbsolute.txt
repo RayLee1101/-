@@ -1,0 +1,7 @@
+C:\Users\rayle\OneDrive\桌面\C#\Graph\www\bin\Debug\www.exe.config
+C:\Users\rayle\OneDrive\桌面\C#\Graph\www\bin\Debug\www.exe
+C:\Users\rayle\OneDrive\桌面\C#\Graph\www\bin\Debug\www.pdb
+C:\Users\rayle\OneDrive\桌面\C#\Graph\www\obj\Debug\www.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\C#\Graph\www\obj\Debug\www.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\C#\Graph\www\obj\Debug\www.exe
+C:\Users\rayle\OneDrive\桌面\C#\Graph\www\obj\Debug\www.pdb

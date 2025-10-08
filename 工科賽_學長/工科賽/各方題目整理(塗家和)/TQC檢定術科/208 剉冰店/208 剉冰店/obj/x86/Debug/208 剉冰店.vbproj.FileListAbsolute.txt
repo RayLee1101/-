@@ -1,0 +1,18 @@
+C:\Users\user\AppData\Local\Temporary Projects\208 剉冰店\bin\Debug\208 剉冰店.exe
+C:\Users\user\AppData\Local\Temporary Projects\208 剉冰店\bin\Debug\208 剉冰店.pdb
+C:\Users\user\AppData\Local\Temporary Projects\208 剉冰店\bin\Debug\208 剉冰店.xml
+C:\Users\user\AppData\Local\Temporary Projects\208 剉冰店\obj\x86\Debug\_208_剉冰店.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\208 剉冰店\obj\x86\Debug\_208_剉冰店.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\208 剉冰店\obj\x86\Debug\208 剉冰店.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\208 剉冰店\obj\x86\Debug\208 剉冰店.exe
+C:\Users\user\AppData\Local\Temporary Projects\208 剉冰店\obj\x86\Debug\208 剉冰店.xml
+C:\Users\user\AppData\Local\Temporary Projects\208 剉冰店\obj\x86\Debug\208 剉冰店.pdb
+F:\TQC術科\208 剉冰店\208 剉冰店\obj\x86\Debug\208 剉冰店.exe
+F:\TQC術科\208 剉冰店\208 剉冰店\obj\x86\Debug\208 剉冰店.xml
+F:\TQC術科\208 剉冰店\208 剉冰店\obj\x86\Debug\208 剉冰店.pdb
+F:\TQC術科\208 剉冰店\208 剉冰店\bin\Debug\208 剉冰店.exe
+F:\TQC術科\208 剉冰店\208 剉冰店\bin\Debug\208 剉冰店.pdb
+F:\TQC術科\208 剉冰店\208 剉冰店\bin\Debug\208 剉冰店.xml
+F:\TQC術科\208 剉冰店\208 剉冰店\obj\x86\Debug\_208_剉冰店.Form1.resources
+F:\TQC術科\208 剉冰店\208 剉冰店\obj\x86\Debug\_208_剉冰店.Resources.resources
+F:\TQC術科\208 剉冰店\208 剉冰店\obj\x86\Debug\208 剉冰店.vbproj.GenerateResource.Cache

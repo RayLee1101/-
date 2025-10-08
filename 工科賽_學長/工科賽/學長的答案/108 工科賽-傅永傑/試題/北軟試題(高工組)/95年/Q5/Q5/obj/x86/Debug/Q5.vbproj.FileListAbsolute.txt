@@ -1,0 +1,9 @@
+F:\軟體設計競賽試題\北軟測驗\高工組\95年\Q5\Q5\bin\Debug\Q5.exe
+F:\軟體設計競賽試題\北軟測驗\高工組\95年\Q5\Q5\bin\Debug\Q5.pdb
+F:\軟體設計競賽試題\北軟測驗\高工組\95年\Q5\Q5\bin\Debug\Q5.xml
+F:\軟體設計競賽試題\北軟測驗\高工組\95年\Q5\Q5\obj\x86\Debug\Q5.Form1.resources
+F:\軟體設計競賽試題\北軟測驗\高工組\95年\Q5\Q5\obj\x86\Debug\Q5.Resources.resources
+F:\軟體設計競賽試題\北軟測驗\高工組\95年\Q5\Q5\obj\x86\Debug\Q5.vbproj.GenerateResource.Cache
+F:\軟體設計競賽試題\北軟測驗\高工組\95年\Q5\Q5\obj\x86\Debug\Q5.exe
+F:\軟體設計競賽試題\北軟測驗\高工組\95年\Q5\Q5\obj\x86\Debug\Q5.xml
+F:\軟體設計競賽試題\北軟測驗\高工組\95年\Q5\Q5\obj\x86\Debug\Q5.pdb

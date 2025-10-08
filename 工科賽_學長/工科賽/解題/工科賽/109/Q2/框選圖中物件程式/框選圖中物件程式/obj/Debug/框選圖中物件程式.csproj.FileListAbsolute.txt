@@ -1,0 +1,7 @@
+\\Mac\Home\Desktop\Engineering-competition\工科賽\109\Q2\框選圖中物件程式\框選圖中物件程式\bin\Debug\框選圖中物件程式.exe.config
+\\Mac\Home\Desktop\Engineering-competition\工科賽\109\Q2\框選圖中物件程式\框選圖中物件程式\bin\Debug\框選圖中物件程式.exe
+\\Mac\Home\Desktop\Engineering-competition\工科賽\109\Q2\框選圖中物件程式\框選圖中物件程式\bin\Debug\框選圖中物件程式.pdb
+\\Mac\Home\Desktop\Engineering-competition\工科賽\109\Q2\框選圖中物件程式\框選圖中物件程式\obj\Debug\框選圖中物件程式.csproj.AssemblyReference.cache
+\\Mac\Home\Desktop\Engineering-competition\工科賽\109\Q2\框選圖中物件程式\框選圖中物件程式\obj\Debug\框選圖中物件程式.csproj.CoreCompileInputs.cache
+\\Mac\Home\Desktop\Engineering-competition\工科賽\109\Q2\框選圖中物件程式\框選圖中物件程式\obj\Debug\框選圖中物件程式.exe
+\\Mac\Home\Desktop\Engineering-competition\工科賽\109\Q2\框選圖中物件程式\框選圖中物件程式\obj\Debug\框選圖中物件程式.pdb

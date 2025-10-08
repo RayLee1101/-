@@ -1,0 +1,9 @@
+D:\工科賽\解題\北軟解題\105\north_105_1\north_105_1\bin\Debug\north_105_1.exe.config
+D:\工科賽\解題\北軟解題\105\north_105_1\north_105_1\bin\Debug\north_105_1.exe
+D:\工科賽\解題\北軟解題\105\north_105_1\north_105_1\bin\Debug\north_105_1.pdb
+D:\工科賽\解題\北軟解題\105\north_105_1\north_105_1\obj\Debug\north_105_1.csprojResolveAssemblyReference.cache
+D:\工科賽\解題\北軟解題\105\north_105_1\north_105_1\obj\Debug\north_105_1.Form1.resources
+D:\工科賽\解題\北軟解題\105\north_105_1\north_105_1\obj\Debug\north_105_1.Properties.Resources.resources
+D:\工科賽\解題\北軟解題\105\north_105_1\north_105_1\obj\Debug\north_105_1.csproj.GenerateResource.Cache
+D:\工科賽\解題\北軟解題\105\north_105_1\north_105_1\obj\Debug\north_105_1.exe
+D:\工科賽\解題\北軟解題\105\north_105_1\north_105_1\obj\Debug\north_105_1.pdb

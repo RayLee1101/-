@@ -1,0 +1,7 @@
+D:\高中三年\工科賽-程式設計\工科賽程式設計作答檔\95\Q5\Q5\bin\Debug\Q5.exe.config
+D:\高中三年\工科賽-程式設計\工科賽程式設計作答檔\95\Q5\Q5\bin\Debug\Q5.exe
+D:\高中三年\工科賽-程式設計\工科賽程式設計作答檔\95\Q5\Q5\bin\Debug\Q5.pdb
+D:\高中三年\工科賽-程式設計\工科賽程式設計作答檔\95\Q5\Q5\obj\Debug\Q5.csproj.AssemblyReference.cache
+D:\高中三年\工科賽-程式設計\工科賽程式設計作答檔\95\Q5\Q5\obj\Debug\Q5.csproj.CoreCompileInputs.cache
+D:\高中三年\工科賽-程式設計\工科賽程式設計作答檔\95\Q5\Q5\obj\Debug\Q5.exe
+D:\高中三年\工科賽-程式設計\工科賽程式設計作答檔\95\Q5\Q5\obj\Debug\Q5.pdb

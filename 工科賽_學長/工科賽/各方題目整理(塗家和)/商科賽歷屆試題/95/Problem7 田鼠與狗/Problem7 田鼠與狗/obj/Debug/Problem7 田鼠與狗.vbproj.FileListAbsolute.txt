@@ -1,0 +1,11 @@
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem7 田鼠與狗\Problem7 田鼠與狗\bin\Debug\Problem7 田鼠與狗.exe.config
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem7 田鼠與狗\Problem7 田鼠與狗\bin\Debug\Problem7 田鼠與狗.exe
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem7 田鼠與狗\Problem7 田鼠與狗\obj\Debug\Problem7 田鼠與狗.vbprojResolveAssemblyReference.cache
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem7 田鼠與狗\Problem7 田鼠與狗\obj\Debug\Problem7_田鼠與狗.Form1.resources
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem7 田鼠與狗\Problem7 田鼠與狗\obj\Debug\Problem7_田鼠與狗.Resources.resources
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem7 田鼠與狗\Problem7 田鼠與狗\obj\Debug\Problem7 田鼠與狗.vbproj.GenerateResource.Cache
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem7 田鼠與狗\Problem7 田鼠與狗\obj\Debug\Problem7 田鼠與狗.xml
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem7 田鼠與狗\Problem7 田鼠與狗\obj\Debug\Problem7 田鼠與狗.pdb
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem7 田鼠與狗\Problem7 田鼠與狗\bin\Debug\Problem7 田鼠與狗.pdb
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem7 田鼠與狗\Problem7 田鼠與狗\bin\Debug\Problem7 田鼠與狗.xml
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem7 田鼠與狗\Problem7 田鼠與狗\obj\Debug\Problem7 田鼠與狗.exe

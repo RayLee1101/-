@@ -1,0 +1,10 @@
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q1\星形繪製\星形繪製\bin\Debug\星形繪製.exe.config
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q1\星形繪製\星形繪製\bin\Debug\星形繪製.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q1\星形繪製\星形繪製\bin\Debug\星形繪製.pdb
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q1\星形繪製\星形繪製\obj\Debug\星形繪製.csproj.AssemblyReference.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q1\星形繪製\星形繪製\obj\Debug\星形繪製.Form1.resources
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q1\星形繪製\星形繪製\obj\Debug\星形繪製.Properties.Resources.resources
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q1\星形繪製\星形繪製\obj\Debug\星形繪製.csproj.GenerateResource.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q1\星形繪製\星形繪製\obj\Debug\星形繪製.csproj.CoreCompileInputs.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q1\星形繪製\星形繪製\obj\Debug\星形繪製.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q1\星形繪製\星形繪製\obj\Debug\星形繪製.pdb

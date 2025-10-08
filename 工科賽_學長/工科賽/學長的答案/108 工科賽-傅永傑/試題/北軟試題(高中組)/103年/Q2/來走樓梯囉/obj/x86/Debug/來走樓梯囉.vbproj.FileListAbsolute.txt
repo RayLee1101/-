@@ -1,0 +1,11 @@
+C:\Users\user\AppData\Local\Temporary Projects\來走樓梯囉\bin\Debug\來走樓梯囉.exe
+C:\Users\user\AppData\Local\Temporary Projects\來走樓梯囉\bin\Debug\來走樓梯囉.pdb
+C:\Users\user\AppData\Local\Temporary Projects\來走樓梯囉\bin\Debug\來走樓梯囉.xml
+C:\Users\user\AppData\Local\Temporary Projects\來走樓梯囉\obj\x86\Debug\來走樓梯囉.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\來走樓梯囉\obj\x86\Debug\來走樓梯囉.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\來走樓梯囉\obj\x86\Debug\來走樓梯囉.exe
+C:\Users\user\AppData\Local\Temporary Projects\來走樓梯囉\obj\x86\Debug\來走樓梯囉.xml
+C:\Users\user\AppData\Local\Temporary Projects\來走樓梯囉\obj\x86\Debug\來走樓梯囉.pdb
+C:\Users\user\Desktop\來走樓梯囉\來走樓梯囉\obj\x86\Debug\來走樓梯囉.exe
+C:\Users\user\Desktop\來走樓梯囉\來走樓梯囉\obj\x86\Debug\來走樓梯囉.xml
+C:\Users\user\Desktop\來走樓梯囉\來走樓梯囉\obj\x86\Debug\來走樓梯囉.pdb

@@ -1,0 +1,11 @@
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem3 時針和分針的夾角\Problem3 時針和分針的夾角\bin\Debug\Problem3 時針和分針的夾角.exe.config
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem3 時針和分針的夾角\Problem3 時針和分針的夾角\bin\Debug\Problem3 時針和分針的夾角.exe
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem3 時針和分針的夾角\Problem3 時針和分針的夾角\bin\Debug\Problem3 時針和分針的夾角.pdb
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem3 時針和分針的夾角\Problem3 時針和分針的夾角\bin\Debug\Problem3 時針和分針的夾角.xml
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem3 時針和分針的夾角\Problem3 時針和分針的夾角\obj\Debug\Problem3 時針和分針的夾角.vbprojResolveAssemblyReference.cache
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem3 時針和分針的夾角\Problem3 時針和分針的夾角\obj\Debug\Problem3_時針和分針的夾角.Form1.resources
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem3 時針和分針的夾角\Problem3 時針和分針的夾角\obj\Debug\Problem3_時針和分針的夾角.Resources.resources
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem3 時針和分針的夾角\Problem3 時針和分針的夾角\obj\Debug\Problem3 時針和分針的夾角.vbproj.GenerateResource.Cache
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem3 時針和分針的夾角\Problem3 時針和分針的夾角\obj\Debug\Problem3 時針和分針的夾角.exe
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem3 時針和分針的夾角\Problem3 時針和分針的夾角\obj\Debug\Problem3 時針和分針的夾角.xml
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem3 時針和分針的夾角\Problem3 時針和分針的夾角\obj\Debug\Problem3 時針和分針的夾角.pdb

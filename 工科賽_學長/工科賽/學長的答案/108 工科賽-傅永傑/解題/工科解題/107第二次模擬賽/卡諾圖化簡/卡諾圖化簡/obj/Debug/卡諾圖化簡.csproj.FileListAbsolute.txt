@@ -1,0 +1,9 @@
+D:\工科賽\解題\工科解題\107第二次模擬賽\卡諾圖化簡\卡諾圖化簡\bin\Debug\卡諾圖化簡.exe.config
+D:\工科賽\解題\工科解題\107第二次模擬賽\卡諾圖化簡\卡諾圖化簡\bin\Debug\卡諾圖化簡.exe
+D:\工科賽\解題\工科解題\107第二次模擬賽\卡諾圖化簡\卡諾圖化簡\bin\Debug\卡諾圖化簡.pdb
+D:\工科賽\解題\工科解題\107第二次模擬賽\卡諾圖化簡\卡諾圖化簡\obj\Debug\卡諾圖化簡.csprojResolveAssemblyReference.cache
+D:\工科賽\解題\工科解題\107第二次模擬賽\卡諾圖化簡\卡諾圖化簡\obj\Debug\卡諾圖化簡.Form1.resources
+D:\工科賽\解題\工科解題\107第二次模擬賽\卡諾圖化簡\卡諾圖化簡\obj\Debug\卡諾圖化簡.Properties.Resources.resources
+D:\工科賽\解題\工科解題\107第二次模擬賽\卡諾圖化簡\卡諾圖化簡\obj\Debug\卡諾圖化簡.csproj.GenerateResource.Cache
+D:\工科賽\解題\工科解題\107第二次模擬賽\卡諾圖化簡\卡諾圖化簡\obj\Debug\卡諾圖化簡.exe
+D:\工科賽\解題\工科解題\107第二次模擬賽\卡諾圖化簡\卡諾圖化簡\obj\Debug\卡諾圖化簡.pdb

@@ -1,0 +1,23 @@
+C:\Users\user\AppData\Local\Temporary Projects\Q4\bin\Debug\Q4.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q4\bin\Debug\Q4.pdb
+C:\Users\user\AppData\Local\Temporary Projects\Q4\bin\Debug\Q4.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q4\obj\x86\Debug\Q4.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\Q4\obj\x86\Debug\Q4.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\Q4\obj\x86\Debug\Q4.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\Q4\obj\x86\Debug\Q4.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q4\obj\x86\Debug\Q4.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q4\obj\x86\Debug\Q4.pdb
+F:\工科\97\Q4\Q4\obj\x86\Debug\Q4.exe
+F:\工科\97\Q4\Q4\obj\x86\Debug\Q4.xml
+F:\工科\97\Q4\Q4\obj\x86\Debug\Q4.pdb
+F:\工科\97\Q4\Q4\bin\Debug\Q4.exe
+F:\工科\97\Q4\Q4\bin\Debug\Q4.pdb
+F:\工科\97\Q4\Q4\bin\Debug\Q4.xml
+F:\工科\97\Q4\Q4\obj\x86\Debug\Q4.Form1.resources
+F:\工科\97\Q4\Q4\obj\x86\Debug\Q4.Resources.resources
+F:\工科\97\Q4\Q4\obj\x86\Debug\Q4.vbproj.GenerateResource.Cache
+G:\工科\97\Q4\Q4\obj\x86\Debug\Q4.exe
+G:\工科\97\Q4\Q4\obj\x86\Debug\Q4.xml
+G:\工科\97\Q4\Q4\obj\x86\Debug\Q4.pdb
+F:\工科\97\Q4\Q4\obj\x86\Debug\Interop.AccessibilityCplAdminLib.dll
+F:\工科\97\Q4\Q4\obj\x86\Debug\Q4.vbproj.ResolveComReference.cache

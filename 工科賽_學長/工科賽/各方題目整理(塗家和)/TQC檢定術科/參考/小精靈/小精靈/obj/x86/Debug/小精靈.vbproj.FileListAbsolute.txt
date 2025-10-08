@@ -1,0 +1,9 @@
+C:\Users\user\AppData\Local\Temporary Projects\小精靈\bin\Debug\小精靈.exe
+C:\Users\user\AppData\Local\Temporary Projects\小精靈\bin\Debug\小精靈.pdb
+C:\Users\user\AppData\Local\Temporary Projects\小精靈\bin\Debug\小精靈.xml
+C:\Users\user\AppData\Local\Temporary Projects\小精靈\obj\x86\Debug\小精靈.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\小精靈\obj\x86\Debug\小精靈.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\小精靈\obj\x86\Debug\小精靈.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\小精靈\obj\x86\Debug\小精靈.exe
+C:\Users\user\AppData\Local\Temporary Projects\小精靈\obj\x86\Debug\小精靈.xml
+C:\Users\user\AppData\Local\Temporary Projects\小精靈\obj\x86\Debug\小精靈.pdb

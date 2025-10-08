@@ -1,0 +1,11 @@
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem3 分數相加\分數相加\分數相加\bin\Debug\分數相加.exe.config
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem3 分數相加\分數相加\分數相加\bin\Debug\分數相加.exe
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem3 分數相加\分數相加\分數相加\bin\Debug\分數相加.pdb
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem3 分數相加\分數相加\分數相加\bin\Debug\分數相加.xml
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem3 分數相加\分數相加\分數相加\obj\Debug\分數相加.vbprojResolveAssemblyReference.cache
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem3 分數相加\分數相加\分數相加\obj\Debug\分數相加.Form1.resources
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem3 分數相加\分數相加\分數相加\obj\Debug\分數相加.Resources.resources
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem3 分數相加\分數相加\分數相加\obj\Debug\分數相加.vbproj.GenerateResource.Cache
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem3 分數相加\分數相加\分數相加\obj\Debug\分數相加.exe
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem3 分數相加\分數相加\分數相加\obj\Debug\分數相加.xml
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem3 分數相加\分數相加\分數相加\obj\Debug\分數相加.pdb

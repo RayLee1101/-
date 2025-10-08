@@ -1,0 +1,9 @@
+D:\工科賽\解題\其他解題\可移動智慧盤\可移動智慧盤\bin\Debug\可移動智慧盤.exe.config
+D:\工科賽\解題\其他解題\可移動智慧盤\可移動智慧盤\bin\Debug\可移動智慧盤.exe
+D:\工科賽\解題\其他解題\可移動智慧盤\可移動智慧盤\bin\Debug\可移動智慧盤.pdb
+D:\工科賽\解題\其他解題\可移動智慧盤\可移動智慧盤\obj\Debug\可移動智慧盤.csprojResolveAssemblyReference.cache
+D:\工科賽\解題\其他解題\可移動智慧盤\可移動智慧盤\obj\Debug\可移動智慧盤.Form1.resources
+D:\工科賽\解題\其他解題\可移動智慧盤\可移動智慧盤\obj\Debug\可移動智慧盤.Properties.Resources.resources
+D:\工科賽\解題\其他解題\可移動智慧盤\可移動智慧盤\obj\Debug\可移動智慧盤.csproj.GenerateResource.Cache
+D:\工科賽\解題\其他解題\可移動智慧盤\可移動智慧盤\obj\Debug\可移動智慧盤.exe
+D:\工科賽\解題\其他解題\可移動智慧盤\可移動智慧盤\obj\Debug\可移動智慧盤.pdb

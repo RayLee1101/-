@@ -1,0 +1,21 @@
+C:\Users\User\AppData\Local\Temporary Projects\迷宮遊戲\bin\Debug\迷宮遊戲.exe
+C:\Users\User\AppData\Local\Temporary Projects\迷宮遊戲\bin\Debug\迷宮遊戲.pdb
+C:\Users\User\AppData\Local\Temporary Projects\迷宮遊戲\bin\Debug\迷宮遊戲.xml
+C:\Users\User\AppData\Local\Temporary Projects\迷宮遊戲\obj\x86\Debug\迷宮遊戲.Form1.resources
+C:\Users\User\AppData\Local\Temporary Projects\迷宮遊戲\obj\x86\Debug\迷宮遊戲.Resources.resources
+C:\Users\User\AppData\Local\Temporary Projects\迷宮遊戲\obj\x86\Debug\迷宮遊戲.vbproj.GenerateResource.Cache
+C:\Users\User\AppData\Local\Temporary Projects\迷宮遊戲\obj\x86\Debug\迷宮遊戲.exe
+C:\Users\User\AppData\Local\Temporary Projects\迷宮遊戲\obj\x86\Debug\迷宮遊戲.xml
+C:\Users\User\AppData\Local\Temporary Projects\迷宮遊戲\obj\x86\Debug\迷宮遊戲.pdb
+C:\Users\User\Desktop\迷宮遊戲\迷宮遊戲\obj\x86\Debug\迷宮遊戲.exe
+C:\Users\User\Desktop\迷宮遊戲\迷宮遊戲\obj\x86\Debug\迷宮遊戲.xml
+C:\Users\User\Desktop\迷宮遊戲\迷宮遊戲\obj\x86\Debug\迷宮遊戲.pdb
+C:\Users\User\Desktop\迷宮遊戲\迷宮遊戲\bin\Debug\迷宮遊戲.exe
+C:\Users\User\Desktop\迷宮遊戲\迷宮遊戲\bin\Debug\迷宮遊戲.pdb
+C:\Users\User\Desktop\迷宮遊戲\迷宮遊戲\bin\Debug\迷宮遊戲.xml
+C:\Users\User\Desktop\迷宮遊戲\迷宮遊戲\obj\x86\Debug\迷宮遊戲.Form1.resources
+C:\Users\User\Desktop\迷宮遊戲\迷宮遊戲\obj\x86\Debug\迷宮遊戲.Resources.resources
+C:\Users\User\Desktop\迷宮遊戲\迷宮遊戲\obj\x86\Debug\迷宮遊戲.vbproj.GenerateResource.Cache
+F:\工科\101\迷宮遊戲\迷宮遊戲\obj\x86\Debug\迷宮遊戲.exe
+F:\工科\101\迷宮遊戲\迷宮遊戲\obj\x86\Debug\迷宮遊戲.xml
+F:\工科\101\迷宮遊戲\迷宮遊戲\obj\x86\Debug\迷宮遊戲.pdb

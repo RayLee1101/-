@@ -1,0 +1,12 @@
+C:\Users\STDA\AppData\Local\Temporary Projects\Q4\bin\Debug\Q4.exe
+C:\Users\STDA\AppData\Local\Temporary Projects\Q4\bin\Debug\Q4.pdb
+C:\Users\STDA\AppData\Local\Temporary Projects\Q4\bin\Debug\Q4.xml
+C:\Users\STDA\AppData\Local\Temporary Projects\Q4\obj\x86\Debug\Q4.Form1.resources
+C:\Users\STDA\AppData\Local\Temporary Projects\Q4\obj\x86\Debug\Q4.Resources.resources
+C:\Users\STDA\AppData\Local\Temporary Projects\Q4\obj\x86\Debug\Q4.vbproj.GenerateResource.Cache
+C:\Users\STDA\AppData\Local\Temporary Projects\Q4\obj\x86\Debug\Q4.exe
+C:\Users\STDA\AppData\Local\Temporary Projects\Q4\obj\x86\Debug\Q4.xml
+C:\Users\STDA\AppData\Local\Temporary Projects\Q4\obj\x86\Debug\Q4.pdb
+C:\Users\STDA\Desktop\Q4\Q4\obj\x86\Debug\Q4.exe
+C:\Users\STDA\Desktop\Q4\Q4\obj\x86\Debug\Q4.xml
+C:\Users\STDA\Desktop\Q4\Q4\obj\x86\Debug\Q4.pdb

@@ -1,0 +1,11 @@
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem5 聯集\Problem5 聯集\bin\Debug\Problem5 聯集.exe.config
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem5 聯集\Problem5 聯集\bin\Debug\Problem5 聯集.exe
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem5 聯集\Problem5 聯集\bin\Debug\Problem5 聯集.pdb
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem5 聯集\Problem5 聯集\bin\Debug\Problem5 聯集.xml
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem5 聯集\Problem5 聯集\obj\Debug\Problem5 聯集.vbprojResolveAssemblyReference.cache
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem5 聯集\Problem5 聯集\obj\Debug\Problem5_聯集.Form1.resources
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem5 聯集\Problem5 聯集\obj\Debug\Problem5_聯集.Resources.resources
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem5 聯集\Problem5 聯集\obj\Debug\Problem5 聯集.vbproj.GenerateResource.Cache
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem5 聯集\Problem5 聯集\obj\Debug\Problem5 聯集.exe
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem5 聯集\Problem5 聯集\obj\Debug\Problem5 聯集.xml
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem5 聯集\Problem5 聯集\obj\Debug\Problem5 聯集.pdb

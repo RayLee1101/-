@@ -1,0 +1,12 @@
+\\Mac\Home\Desktop\Engineering-competition\工科賽\Other\四則運算\四則運算\四則運算\obj\Debug\四則運算.csproj.AssemblyReference.cache
+\\Mac\Home\Desktop\Engineering-competition\工科賽\Other\四則運算\四則運算\四則運算\obj\Debug\四則運算.Form1.resources
+\\Mac\Home\Desktop\Engineering-competition\工科賽\Other\四則運算\四則運算\四則運算\obj\Debug\四則運算.Properties.Resources.resources
+\\Mac\Home\Desktop\Engineering-competition\工科賽\Other\四則運算\四則運算\四則運算\obj\Debug\四則運算.csproj.GenerateResource.cache
+\\Mac\Home\Desktop\Engineering-competition\工科賽\Other\四則運算\四則運算\四則運算\obj\Debug\四則運算.csproj.CoreCompileInputs.cache
+\\Mac\Home\Desktop\Engineering-competition\工科賽\Other\四則運算\四則運算\四則運算\bin\Debug\四則運算.exe.config
+\\Mac\Home\Desktop\Engineering-competition\工科賽\Other\四則運算\四則運算\四則運算\bin\Debug\四則運算.exe
+\\Mac\Home\Desktop\Engineering-competition\工科賽\Other\四則運算\四則運算\四則運算\bin\Debug\四則運算.pdb
+\\Mac\Home\Desktop\Engineering-competition\工科賽\Other\四則運算\四則運算\四則運算\obj\Debug\四則運算.exe
+\\Mac\Home\Desktop\Engineering-competition\工科賽\Other\四則運算\四則運算\四則運算\obj\Debug\四則運算.pdb
+\\Mac\Home\Desktop\Engineering-competition\工科賽\Other\四則運算\四則運算\四則運算\obj\Debug\Interop.MSScriptControl.dll
+\\Mac\Home\Desktop\Engineering-competition\工科賽\Other\四則運算\四則運算\四則運算\obj\Debug\四則運算.csproj.ResolveComReference.cache

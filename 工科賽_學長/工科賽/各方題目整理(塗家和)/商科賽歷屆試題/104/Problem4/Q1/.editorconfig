@@ -1,0 +1,4 @@
+﻿[*.vb]
+
+# BC42105: 函式在所有程式碼路徑上皆不會傳回值
+dotnet_diagnostic.BC42105.severity = none

@@ -1,0 +1,38 @@
+C:\Users\user\AppData\Local\Temporary Projects\螢幕保護裝置實做\bin\Debug\螢幕保護裝置實做.exe
+C:\Users\user\AppData\Local\Temporary Projects\螢幕保護裝置實做\bin\Debug\螢幕保護裝置實做.pdb
+C:\Users\user\AppData\Local\Temporary Projects\螢幕保護裝置實做\bin\Debug\螢幕保護裝置實做.xml
+C:\Users\user\AppData\Local\Temporary Projects\螢幕保護裝置實做\obj\x86\Debug\螢幕保護裝置實做.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\螢幕保護裝置實做\obj\x86\Debug\螢幕保護裝置實做.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\螢幕保護裝置實做\obj\x86\Debug\螢幕保護裝置實做.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\螢幕保護裝置實做\obj\x86\Debug\螢幕保護裝置實做.exe
+C:\Users\user\AppData\Local\Temporary Projects\螢幕保護裝置實做\obj\x86\Debug\螢幕保護裝置實做.xml
+C:\Users\user\AppData\Local\Temporary Projects\螢幕保護裝置實做\obj\x86\Debug\螢幕保護裝置實做.pdb
+C:\Users\user\Desktop\螢幕保護裝置實做\螢幕保護裝置實做\obj\x86\Debug\螢幕保護裝置實做.exe
+C:\Users\user\Desktop\螢幕保護裝置實做\螢幕保護裝置實做\obj\x86\Debug\螢幕保護裝置實做.xml
+C:\Users\user\Desktop\螢幕保護裝置實做\螢幕保護裝置實做\obj\x86\Debug\螢幕保護裝置實做.pdb
+C:\Users\user\Desktop\螢幕保護裝置實做\螢幕保護裝置實做\bin\Debug\螢幕保護裝置實做.exe
+C:\Users\user\Desktop\螢幕保護裝置實做\螢幕保護裝置實做\bin\Debug\螢幕保護裝置實做.pdb
+C:\Users\user\Desktop\螢幕保護裝置實做\螢幕保護裝置實做\bin\Debug\螢幕保護裝置實做.xml
+C:\Users\user\Desktop\螢幕保護裝置實做\螢幕保護裝置實做\obj\x86\Debug\螢幕保護裝置實做.Form1.resources
+C:\Users\user\Desktop\螢幕保護裝置實做\螢幕保護裝置實做\obj\x86\Debug\螢幕保護裝置實做.Resources.resources
+C:\Users\user\Desktop\螢幕保護裝置實做\螢幕保護裝置實做\obj\x86\Debug\螢幕保護裝置實做.vbproj.GenerateResource.Cache
+E:\工科賽準備歷史\其他\螢幕保護裝置實做\螢幕保護裝置實做\obj\x86\Debug\螢幕保護裝置實做.exe
+E:\工科賽準備歷史\其他\螢幕保護裝置實做\螢幕保護裝置實做\obj\x86\Debug\螢幕保護裝置實做.xml
+E:\工科賽準備歷史\其他\螢幕保護裝置實做\螢幕保護裝置實做\obj\x86\Debug\螢幕保護裝置實做.pdb
+E:\工科賽準備歷史\其他\螢幕保護裝置實做\螢幕保護裝置實做\bin\Debug\螢幕保護裝置實做.exe
+E:\工科賽準備歷史\其他\螢幕保護裝置實做\螢幕保護裝置實做\bin\Debug\螢幕保護裝置實做.pdb
+E:\工科賽準備歷史\其他\螢幕保護裝置實做\螢幕保護裝置實做\bin\Debug\螢幕保護裝置實做.xml
+E:\工科賽準備歷史\其他\螢幕保護裝置實做\螢幕保護裝置實做\obj\x86\Debug\螢幕保護裝置實做.Form1.resources
+E:\工科賽準備歷史\其他\螢幕保護裝置實做\螢幕保護裝置實做\obj\x86\Debug\螢幕保護裝置實做.Form2.resources
+E:\工科賽準備歷史\其他\螢幕保護裝置實做\螢幕保護裝置實做\obj\x86\Debug\螢幕保護裝置實做.Resources.resources
+E:\工科賽準備歷史\其他\螢幕保護裝置實做\螢幕保護裝置實做\obj\x86\Debug\螢幕保護裝置實做.vbproj.GenerateResource.Cache
+E:\各方題目整理(塗家和)\其他\螢幕保護裝置實做\螢幕保護裝置實做\obj\x86\Debug\螢幕保護裝置實做.exe
+E:\各方題目整理(塗家和)\其他\螢幕保護裝置實做\螢幕保護裝置實做\obj\x86\Debug\螢幕保護裝置實做.xml
+E:\各方題目整理(塗家和)\其他\螢幕保護裝置實做\螢幕保護裝置實做\obj\x86\Debug\螢幕保護裝置實做.pdb
+E:\各方題目整理(塗家和)\其他\螢幕保護裝置實做\螢幕保護裝置實做\bin\Debug\螢幕保護裝置實做.exe
+E:\各方題目整理(塗家和)\其他\螢幕保護裝置實做\螢幕保護裝置實做\bin\Debug\螢幕保護裝置實做.pdb
+E:\各方題目整理(塗家和)\其他\螢幕保護裝置實做\螢幕保護裝置實做\bin\Debug\螢幕保護裝置實做.xml
+E:\各方題目整理(塗家和)\其他\螢幕保護裝置實做\螢幕保護裝置實做\obj\x86\Debug\螢幕保護裝置實做.Form1.resources
+E:\各方題目整理(塗家和)\其他\螢幕保護裝置實做\螢幕保護裝置實做\obj\x86\Debug\螢幕保護裝置實做.Form2.resources
+E:\各方題目整理(塗家和)\其他\螢幕保護裝置實做\螢幕保護裝置實做\obj\x86\Debug\螢幕保護裝置實做.Resources.resources
+E:\各方題目整理(塗家和)\其他\螢幕保護裝置實做\螢幕保護裝置實做\obj\x86\Debug\螢幕保護裝置實做.vbproj.GenerateResource.Cache

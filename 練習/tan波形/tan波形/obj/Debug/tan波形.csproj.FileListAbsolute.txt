@@ -1,0 +1,10 @@
+C:\Users\rayle\OneDrive\桌面\C#\tan波形\tan波形\bin\Debug\tan波形.exe.config
+C:\Users\rayle\OneDrive\桌面\C#\tan波形\tan波形\bin\Debug\tan波形.exe
+C:\Users\rayle\OneDrive\桌面\C#\tan波形\tan波形\bin\Debug\tan波形.pdb
+C:\Users\rayle\OneDrive\桌面\C#\tan波形\tan波形\obj\Debug\tan波形.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\C#\tan波形\tan波形\obj\Debug\tan波形.Form1.resources
+C:\Users\rayle\OneDrive\桌面\C#\tan波形\tan波形\obj\Debug\tan波形.Properties.Resources.resources
+C:\Users\rayle\OneDrive\桌面\C#\tan波形\tan波形\obj\Debug\tan波形.csproj.GenerateResource.cache
+C:\Users\rayle\OneDrive\桌面\C#\tan波形\tan波形\obj\Debug\tan波形.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\C#\tan波形\tan波形\obj\Debug\tan波形.exe
+C:\Users\rayle\OneDrive\桌面\C#\tan波形\tan波形\obj\Debug\tan波形.pdb

@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\仇胤年\11_Q4\11_Q4\11_Q4\bin\Debug\11_Q4.exe
+C:\Users\user\Desktop\仇胤年\11_Q4\11_Q4\11_Q4\bin\Debug\11_Q4.pdb
+C:\Users\user\Desktop\仇胤年\11_Q4\11_Q4\11_Q4\obj\x86\Debug\_11_Q4.Form1.resources
+C:\Users\user\Desktop\仇胤年\11_Q4\11_Q4\11_Q4\obj\x86\Debug\_11_Q4.Properties.Resources.resources
+C:\Users\user\Desktop\仇胤年\11_Q4\11_Q4\11_Q4\obj\x86\Debug\11_Q4.csproj.GenerateResource.Cache
+C:\Users\user\Desktop\仇胤年\11_Q4\11_Q4\11_Q4\obj\x86\Debug\11_Q4.exe
+C:\Users\user\Desktop\仇胤年\11_Q4\11_Q4\11_Q4\obj\x86\Debug\11_Q4.pdb

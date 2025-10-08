@@ -1,0 +1,10 @@
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\105\Q2\圖中人物身高體寬量測程式\圖中人物身高體寬量測程式\bin\Debug\圖中人物身高體寬量測程式.exe.config
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\105\Q2\圖中人物身高體寬量測程式\圖中人物身高體寬量測程式\bin\Debug\圖中人物身高體寬量測程式.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\105\Q2\圖中人物身高體寬量測程式\圖中人物身高體寬量測程式\bin\Debug\圖中人物身高體寬量測程式.pdb
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\105\Q2\圖中人物身高體寬量測程式\圖中人物身高體寬量測程式\obj\Debug\圖中人物身高體寬量測程式.csproj.AssemblyReference.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\105\Q2\圖中人物身高體寬量測程式\圖中人物身高體寬量測程式\obj\Debug\圖中人物身高體寬量測程式.Form1.resources
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\105\Q2\圖中人物身高體寬量測程式\圖中人物身高體寬量測程式\obj\Debug\圖中人物身高體寬量測程式.Properties.Resources.resources
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\105\Q2\圖中人物身高體寬量測程式\圖中人物身高體寬量測程式\obj\Debug\圖中人物身高體寬量測程式.csproj.GenerateResource.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\105\Q2\圖中人物身高體寬量測程式\圖中人物身高體寬量測程式\obj\Debug\圖中人物身高體寬量測程式.csproj.CoreCompileInputs.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\105\Q2\圖中人物身高體寬量測程式\圖中人物身高體寬量測程式\obj\Debug\圖中人物身高體寬量測程式.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\105\Q2\圖中人物身高體寬量測程式\圖中人物身高體寬量測程式\obj\Debug\圖中人物身高體寬量測程式.pdb

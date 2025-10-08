@@ -1,0 +1,11 @@
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem7 正多邊形的面積\Problem7 正多邊形的面積\bin\Debug\Problem7 正多邊形的面積.exe.config
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem7 正多邊形的面積\Problem7 正多邊形的面積\bin\Debug\Problem7 正多邊形的面積.exe
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem7 正多邊形的面積\Problem7 正多邊形的面積\bin\Debug\Problem7 正多邊形的面積.pdb
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem7 正多邊形的面積\Problem7 正多邊形的面積\bin\Debug\Problem7 正多邊形的面積.xml
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem7 正多邊形的面積\Problem7 正多邊形的面積\obj\Debug\Problem7_正多邊形的面積.Resources.resources
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem7 正多邊形的面積\Problem7 正多邊形的面積\obj\Debug\Problem7 正多邊形的面積.vbproj.GenerateResource.Cache
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem7 正多邊形的面積\Problem7 正多邊形的面積\obj\Debug\Problem7 正多邊形的面積.exe
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem7 正多邊形的面積\Problem7 正多邊形的面積\obj\Debug\Problem7 正多邊形的面積.xml
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem7 正多邊形的面積\Problem7 正多邊形的面積\obj\Debug\Problem7 正多邊形的面積.pdb
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem7 正多邊形的面積\Problem7 正多邊形的面積\obj\Debug\Problem7_正多邊形的面積.Form1.resources
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem7 正多邊形的面積\Problem7 正多邊形的面積\obj\Debug\Problem7 正多邊形的面積.vbprojResolveAssemblyReference.cache

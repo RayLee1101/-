@@ -1,0 +1,8 @@
+C:\Users\rayle\OneDrive\桌面\工科賽_歷屆\111解\05\05\bin\Debug\05.exe.config
+C:\Users\rayle\OneDrive\桌面\工科賽_歷屆\111解\05\05\bin\Debug\05.exe
+C:\Users\rayle\OneDrive\桌面\工科賽_歷屆\111解\05\05\bin\Debug\05.pdb
+C:\Users\rayle\OneDrive\桌面\工科賽_歷屆\111解\05\05\obj\Debug\05.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\工科賽_歷屆\111解\05\05\obj\Debug\05.csproj.SuggestedBindingRedirects.cache
+C:\Users\rayle\OneDrive\桌面\工科賽_歷屆\111解\05\05\obj\Debug\05.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\工科賽_歷屆\111解\05\05\obj\Debug\05.exe
+C:\Users\rayle\OneDrive\桌面\工科賽_歷屆\111解\05\05\obj\Debug\05.pdb

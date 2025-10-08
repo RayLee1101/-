@@ -1,0 +1,7 @@
+C:\Users\rayle\OneDrive\桌面\C#\LINQ\LINQ\bin\Debug\LINQ.exe.config
+C:\Users\rayle\OneDrive\桌面\C#\LINQ\LINQ\bin\Debug\LINQ.exe
+C:\Users\rayle\OneDrive\桌面\C#\LINQ\LINQ\bin\Debug\LINQ.pdb
+C:\Users\rayle\OneDrive\桌面\C#\LINQ\LINQ\obj\Debug\LINQ.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\C#\LINQ\LINQ\obj\Debug\LINQ.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\C#\LINQ\LINQ\obj\Debug\LINQ.exe
+C:\Users\rayle\OneDrive\桌面\C#\LINQ\LINQ\obj\Debug\LINQ.pdb

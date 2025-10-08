@@ -1,0 +1,11 @@
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem4 借盤子\Problem4 借盤子\bin\Debug\Problem4 借盤子.exe.config
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem4 借盤子\Problem4 借盤子\bin\Debug\Problem4 借盤子.exe
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem4 借盤子\Problem4 借盤子\bin\Debug\Problem4 借盤子.pdb
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem4 借盤子\Problem4 借盤子\bin\Debug\Problem4 借盤子.xml
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem4 借盤子\Problem4 借盤子\obj\Debug\Problem4 借盤子.vbprojResolveAssemblyReference.cache
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem4 借盤子\Problem4 借盤子\obj\Debug\Problem4_借盤子.Form1.resources
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem4 借盤子\Problem4 借盤子\obj\Debug\Problem4_借盤子.Resources.resources
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem4 借盤子\Problem4 借盤子\obj\Debug\Problem4 借盤子.vbproj.GenerateResource.Cache
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem4 借盤子\Problem4 借盤子\obj\Debug\Problem4 借盤子.exe
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem4 借盤子\Problem4 借盤子\obj\Debug\Problem4 借盤子.xml
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem4 借盤子\Problem4 借盤子\obj\Debug\Problem4 借盤子.pdb

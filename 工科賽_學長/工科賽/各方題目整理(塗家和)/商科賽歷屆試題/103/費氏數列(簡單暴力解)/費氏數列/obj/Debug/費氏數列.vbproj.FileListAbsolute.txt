@@ -1,0 +1,11 @@
+C:\Users\User\Desktop\費氏數列\費氏數列\bin\Debug\費氏數列.exe.config
+C:\Users\User\Desktop\費氏數列\費氏數列\bin\Debug\費氏數列.exe
+C:\Users\User\Desktop\費氏數列\費氏數列\bin\Debug\費氏數列.pdb
+C:\Users\User\Desktop\費氏數列\費氏數列\bin\Debug\費氏數列.xml
+C:\Users\User\Desktop\費氏數列\費氏數列\obj\Debug\費氏數列.vbprojResolveAssemblyReference.cache
+C:\Users\User\Desktop\費氏數列\費氏數列\obj\Debug\費氏數列.Form1.resources
+C:\Users\User\Desktop\費氏數列\費氏數列\obj\Debug\費氏數列.Resources.resources
+C:\Users\User\Desktop\費氏數列\費氏數列\obj\Debug\費氏數列.vbproj.GenerateResource.Cache
+C:\Users\User\Desktop\費氏數列\費氏數列\obj\Debug\費氏數列.exe
+C:\Users\User\Desktop\費氏數列\費氏數列\obj\Debug\費氏數列.xml
+C:\Users\User\Desktop\費氏數列\費氏數列\obj\Debug\費氏數列.pdb

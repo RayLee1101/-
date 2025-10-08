@@ -1,0 +1,11 @@
+C:\Users\User\Desktop\商科100年\Pb3\子體1\子體1\bin\Debug\子體1.exe.config
+C:\Users\User\Desktop\商科100年\Pb3\子體1\子體1\bin\Debug\子體1.exe
+C:\Users\User\Desktop\商科100年\Pb3\子體1\子體1\bin\Debug\子體1.pdb
+C:\Users\User\Desktop\商科100年\Pb3\子體1\子體1\bin\Debug\子體1.xml
+C:\Users\User\Desktop\商科100年\Pb3\子體1\子體1\obj\Debug\子體1.vbprojResolveAssemblyReference.cache
+C:\Users\User\Desktop\商科100年\Pb3\子體1\子體1\obj\Debug\子體1.Form1.resources
+C:\Users\User\Desktop\商科100年\Pb3\子體1\子體1\obj\Debug\子體1.Resources.resources
+C:\Users\User\Desktop\商科100年\Pb3\子體1\子體1\obj\Debug\子體1.vbproj.GenerateResource.Cache
+C:\Users\User\Desktop\商科100年\Pb3\子體1\子體1\obj\Debug\子體1.exe
+C:\Users\User\Desktop\商科100年\Pb3\子體1\子體1\obj\Debug\子體1.xml
+C:\Users\User\Desktop\商科100年\Pb3\子體1\子體1\obj\Debug\子體1.pdb

@@ -1,0 +1,10 @@
+D:\塗家和\工科\103\試題四\試題四\bin\Debug\試題四.exe.config
+D:\塗家和\工科\103\試題四\試題四\bin\Debug\試題四.exe
+D:\塗家和\工科\103\試題四\試題四\bin\Debug\試題四.pdb
+D:\塗家和\工科\103\試題四\試題四\bin\Debug\試題四.xml
+D:\塗家和\工科\103\試題四\試題四\obj\Debug\試題四.vbprojResolveAssemblyReference.cache
+D:\塗家和\工科\103\試題四\試題四\obj\Debug\試題四.Resources.resources
+D:\塗家和\工科\103\試題四\試題四\obj\Debug\試題四.vbproj.GenerateResource.Cache
+D:\塗家和\工科\103\試題四\試題四\obj\Debug\試題四.exe
+D:\塗家和\工科\103\試題四\試題四\obj\Debug\試題四.xml
+D:\塗家和\工科\103\試題四\試題四\obj\Debug\試題四.pdb

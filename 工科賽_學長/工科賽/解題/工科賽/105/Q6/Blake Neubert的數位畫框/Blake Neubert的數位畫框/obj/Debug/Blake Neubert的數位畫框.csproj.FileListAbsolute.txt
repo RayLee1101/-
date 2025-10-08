@@ -1,0 +1,10 @@
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\105\Q6\Blake Neubert的數位畫框\Blake Neubert的數位畫框\bin\Debug\Blake Neubert的數位畫框.exe.config
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\105\Q6\Blake Neubert的數位畫框\Blake Neubert的數位畫框\bin\Debug\Blake Neubert的數位畫框.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\105\Q6\Blake Neubert的數位畫框\Blake Neubert的數位畫框\bin\Debug\Blake Neubert的數位畫框.pdb
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\105\Q6\Blake Neubert的數位畫框\Blake Neubert的數位畫框\obj\Debug\Blake Neubert的數位畫框.csproj.AssemblyReference.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\105\Q6\Blake Neubert的數位畫框\Blake Neubert的數位畫框\obj\Debug\Blake_Neubert的數位畫框.Form1.resources
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\105\Q6\Blake Neubert的數位畫框\Blake Neubert的數位畫框\obj\Debug\Blake_Neubert的數位畫框.Properties.Resources.resources
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\105\Q6\Blake Neubert的數位畫框\Blake Neubert的數位畫框\obj\Debug\Blake Neubert的數位畫框.csproj.GenerateResource.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\105\Q6\Blake Neubert的數位畫框\Blake Neubert的數位畫框\obj\Debug\Blake Neubert的數位畫框.csproj.CoreCompileInputs.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\105\Q6\Blake Neubert的數位畫框\Blake Neubert的數位畫框\obj\Debug\Blake Neubert的數位畫框.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\105\Q6\Blake Neubert的數位畫框\Blake Neubert的數位畫框\obj\Debug\Blake Neubert的數位畫框.pdb

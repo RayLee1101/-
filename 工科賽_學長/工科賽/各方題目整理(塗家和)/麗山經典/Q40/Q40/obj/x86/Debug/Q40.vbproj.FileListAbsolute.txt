@@ -1,0 +1,11 @@
+C:\Users\user\AppData\Local\Temporary Projects\Q40\bin\Debug\Q40.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q40\bin\Debug\Q40.pdb
+C:\Users\user\AppData\Local\Temporary Projects\Q40\bin\Debug\Q40.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q40\obj\x86\Debug\Q40.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\Q40\obj\x86\Debug\Q40.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\Q40\obj\x86\Debug\Q40.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q40\obj\x86\Debug\Q40.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q40\obj\x86\Debug\Q40.pdb
+F:\麗山經典\Q40\Q40\obj\x86\Debug\Q40.exe
+F:\麗山經典\Q40\Q40\obj\x86\Debug\Q40.xml
+F:\麗山經典\Q40\Q40\obj\x86\Debug\Q40.pdb

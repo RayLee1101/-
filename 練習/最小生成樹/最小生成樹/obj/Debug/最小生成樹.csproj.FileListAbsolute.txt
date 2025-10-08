@@ -1,0 +1,2 @@
+C:\Users\rayle\OneDrive\桌面\C#\最小生成樹\最小生成樹\obj\Debug\最小生成樹.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\C#\最小生成樹\最小生成樹\obj\Debug\最小生成樹.csproj.CoreCompileInputs.cache

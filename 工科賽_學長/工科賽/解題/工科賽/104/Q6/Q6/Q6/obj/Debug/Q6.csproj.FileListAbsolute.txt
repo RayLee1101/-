@@ -1,0 +1,10 @@
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\104\Q6\Q6\Q6\bin\Debug\Q6.exe.config
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\104\Q6\Q6\Q6\bin\Debug\Q6.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\104\Q6\Q6\Q6\bin\Debug\Q6.pdb
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\104\Q6\Q6\Q6\obj\Debug\Q6.csproj.AssemblyReference.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\104\Q6\Q6\Q6\obj\Debug\Q6.Form1.resources
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\104\Q6\Q6\Q6\obj\Debug\Q6.Properties.Resources.resources
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\104\Q6\Q6\Q6\obj\Debug\Q6.csproj.GenerateResource.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\104\Q6\Q6\Q6\obj\Debug\Q6.csproj.CoreCompileInputs.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\104\Q6\Q6\Q6\obj\Debug\Q6.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\104\Q6\Q6\Q6\obj\Debug\Q6.pdb

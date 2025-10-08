@@ -1,0 +1,11 @@
+C:\Users\User\Desktop\102\Problem1\子題2\子題2\bin\Debug\子題2.exe.config
+C:\Users\User\Desktop\102\Problem1\子題2\子題2\obj\Debug\子題2.vbprojResolveAssemblyReference.cache
+C:\Users\User\Desktop\102\Problem1\子題2\子題2\obj\Debug\子題2.Form1.resources
+C:\Users\User\Desktop\102\Problem1\子題2\子題2\obj\Debug\子題2.Resources.resources
+C:\Users\User\Desktop\102\Problem1\子題2\子題2\obj\Debug\子題2.vbproj.GenerateResource.Cache
+C:\Users\User\Desktop\102\Problem1\子題2\子題2\obj\Debug\子題2.xml
+C:\Users\User\Desktop\102\Problem1\子題2\子題2\bin\Debug\子題2.exe
+C:\Users\User\Desktop\102\Problem1\子題2\子題2\bin\Debug\子題2.pdb
+C:\Users\User\Desktop\102\Problem1\子題2\子題2\bin\Debug\子題2.xml
+C:\Users\User\Desktop\102\Problem1\子題2\子題2\obj\Debug\子題2.exe
+C:\Users\User\Desktop\102\Problem1\子題2\子題2\obj\Debug\子題2.pdb

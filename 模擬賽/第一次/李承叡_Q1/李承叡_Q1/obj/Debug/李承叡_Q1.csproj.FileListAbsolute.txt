@@ -1,0 +1,11 @@
+C:\李承叡_Contest\李承叡_Q1\李承叡_Q1\bin\Debug\李承叡_Q1.exe.config
+C:\李承叡_Contest\李承叡_Q1\李承叡_Q1\bin\Debug\李承叡_Q1.exe
+C:\李承叡_Contest\李承叡_Q1\李承叡_Q1\bin\Debug\李承叡_Q1.pdb
+C:\李承叡_Contest\李承叡_Q1\李承叡_Q1\obj\Debug\李承叡_Q1.csproj.AssemblyReference.cache
+C:\李承叡_Contest\李承叡_Q1\李承叡_Q1\obj\Debug\李承叡_Q1.csproj.SuggestedBindingRedirects.cache
+C:\李承叡_Contest\李承叡_Q1\李承叡_Q1\obj\Debug\李承叡_Q1.Form1.resources
+C:\李承叡_Contest\李承叡_Q1\李承叡_Q1\obj\Debug\李承叡_Q1.Properties.Resources.resources
+C:\李承叡_Contest\李承叡_Q1\李承叡_Q1\obj\Debug\李承叡_Q1.csproj.GenerateResource.cache
+C:\李承叡_Contest\李承叡_Q1\李承叡_Q1\obj\Debug\李承叡_Q1.csproj.CoreCompileInputs.cache
+C:\李承叡_Contest\李承叡_Q1\李承叡_Q1\obj\Debug\李承叡_Q1.exe
+C:\李承叡_Contest\李承叡_Q1\李承叡_Q1\obj\Debug\李承叡_Q1.pdb

@@ -1,0 +1,13 @@
+F:\TQC術科\203 班級資料管理\203 班級資料管理\bin\Debug\203 班級資料管理.exe
+F:\TQC術科\203 班級資料管理\203 班級資料管理\bin\Debug\203 班級資料管理.pdb
+F:\TQC術科\203 班級資料管理\203 班級資料管理\bin\Debug\203 班級資料管理.xml
+F:\TQC術科\203 班級資料管理\203 班級資料管理\obj\x86\Debug\_203_班級資料管理.Resources.resources
+F:\TQC術科\203 班級資料管理\203 班級資料管理\obj\x86\Debug\203 班級資料管理.vbproj.GenerateResource.Cache
+F:\TQC術科\203 班級資料管理\203 班級資料管理\obj\x86\Debug\203 班級資料管理.exe
+F:\TQC術科\203 班級資料管理\203 班級資料管理\obj\x86\Debug\203 班級資料管理.xml
+F:\TQC術科\203 班級資料管理\203 班級資料管理\obj\x86\Debug\203 班級資料管理.pdb
+F:\TQC術科\203 班級資料管理\203 班級資料管理\obj\x86\Debug\_203_班級資料管理.Form1.resources
+F:\TQC術科\203 班級資料管理\203 班級資料管理\obj\x86\Debug\_203_班級資料管理.Form2.resources
+E:\各方題目整理(塗家和)\TQC檢定術科\203 班級資料管理\203 班級資料管理\obj\x86\Debug\203 班級資料管理.exe
+E:\各方題目整理(塗家和)\TQC檢定術科\203 班級資料管理\203 班級資料管理\obj\x86\Debug\203 班級資料管理.xml
+E:\各方題目整理(塗家和)\TQC檢定術科\203 班級資料管理\203 班級資料管理\obj\x86\Debug\203 班級資料管理.pdb

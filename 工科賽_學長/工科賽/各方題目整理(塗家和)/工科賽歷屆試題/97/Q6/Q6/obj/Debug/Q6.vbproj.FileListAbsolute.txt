@@ -1,0 +1,20 @@
+C:\Users\user\AppData\Local\Temporary Projects\Q6\bin\Debug\Q6.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q6\bin\Debug\Q6.pdb
+C:\Users\user\AppData\Local\Temporary Projects\Q6\bin\Debug\Q6.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q6\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\user\AppData\Local\Temporary Projects\Q6\obj\Debug\Q6.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\Q6\obj\Debug\Q6.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\Q6\obj\Debug\Q6.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\Q6\obj\Debug\Q6.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q6\obj\Debug\Q6.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q6\obj\Debug\Q6.pdb
+F:\工科\97\Q6\Q6\obj\Debug\Q6.exe
+F:\工科\97\Q6\Q6\obj\Debug\Q6.xml
+F:\工科\97\Q6\Q6\obj\Debug\Q6.pdb
+F:\工科\97\Q6\Q6\bin\Debug\Q6.exe
+F:\工科\97\Q6\Q6\bin\Debug\Q6.pdb
+F:\工科\97\Q6\Q6\bin\Debug\Q6.xml
+F:\工科\97\Q6\Q6\obj\Debug\ResolveAssemblyReference.cache
+F:\工科\97\Q6\Q6\obj\Debug\Q6.Form1.resources
+F:\工科\97\Q6\Q6\obj\Debug\Q6.Resources.resources
+F:\工科\97\Q6\Q6\obj\Debug\Q6.vbproj.GenerateResource.Cache

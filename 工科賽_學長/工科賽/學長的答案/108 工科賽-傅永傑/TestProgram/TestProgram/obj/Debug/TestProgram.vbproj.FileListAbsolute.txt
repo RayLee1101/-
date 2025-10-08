@@ -1,0 +1,10 @@
+D:\工科賽\TestProgram\TestProgram\bin\Debug\TestProgram.exe.config
+D:\工科賽\TestProgram\TestProgram\bin\Debug\TestProgram.exe
+D:\工科賽\TestProgram\TestProgram\bin\Debug\TestProgram.pdb
+D:\工科賽\TestProgram\TestProgram\bin\Debug\TestProgram.xml
+D:\工科賽\TestProgram\TestProgram\obj\Debug\TestProgram.vbprojResolveAssemblyReference.cache
+D:\工科賽\TestProgram\TestProgram\obj\Debug\TestProgram.Resources.resources
+D:\工科賽\TestProgram\TestProgram\obj\Debug\TestProgram.vbproj.GenerateResource.Cache
+D:\工科賽\TestProgram\TestProgram\obj\Debug\TestProgram.exe
+D:\工科賽\TestProgram\TestProgram\obj\Debug\TestProgram.xml
+D:\工科賽\TestProgram\TestProgram\obj\Debug\TestProgram.pdb

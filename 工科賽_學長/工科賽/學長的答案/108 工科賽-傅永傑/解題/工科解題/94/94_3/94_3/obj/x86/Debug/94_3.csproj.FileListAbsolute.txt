@@ -1,0 +1,4 @@
+C:\Users\user\AppData\Local\Temporary Projects\94_3\bin\Debug\94_3.exe
+C:\Users\user\AppData\Local\Temporary Projects\94_3\bin\Debug\94_3.pdb
+C:\Users\user\AppData\Local\Temporary Projects\94_3\obj\x86\Debug\94_3.exe
+C:\Users\user\AppData\Local\Temporary Projects\94_3\obj\x86\Debug\94_3.pdb

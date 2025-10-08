@@ -1,0 +1,11 @@
+E:\工科\104\Q5\Q5\bin\Debug\Q5.exe
+E:\工科\104\Q5\Q5\bin\Debug\Q5.pdb
+E:\工科\104\Q5\Q5\bin\Debug\Q5.xml
+E:\工科\104\Q5\Q5\obj\x86\Debug\ResolveAssemblyReference.cache
+E:\工科\104\Q5\Q5\obj\x86\Debug\Q5.Form1.resources
+E:\工科\104\Q5\Q5\obj\x86\Debug\Q5.Resources.resources
+E:\工科\104\Q5\Q5\obj\x86\Debug\GenerateResource.read.1.tlog
+E:\工科\104\Q5\Q5\obj\x86\Debug\GenerateResource.write.1.tlog
+E:\工科\104\Q5\Q5\obj\x86\Debug\Q5.exe
+E:\工科\104\Q5\Q5\obj\x86\Debug\Q5.xml
+E:\工科\104\Q5\Q5\obj\x86\Debug\Q5.pdb

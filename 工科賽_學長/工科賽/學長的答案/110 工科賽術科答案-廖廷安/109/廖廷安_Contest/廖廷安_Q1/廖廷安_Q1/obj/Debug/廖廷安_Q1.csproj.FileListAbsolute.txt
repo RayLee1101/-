@@ -1,0 +1,10 @@
+C:\Users\Ann\Desktop\工科賽程式設計作答檔\109\廖廷安_Q1\廖廷安_Q1\bin\Debug\廖廷安_Q1.exe.config
+C:\Users\Ann\Desktop\工科賽程式設計作答檔\109\廖廷安_Q1\廖廷安_Q1\bin\Debug\廖廷安_Q1.exe
+C:\Users\Ann\Desktop\工科賽程式設計作答檔\109\廖廷安_Q1\廖廷安_Q1\bin\Debug\廖廷安_Q1.pdb
+C:\Users\Ann\Desktop\工科賽程式設計作答檔\109\廖廷安_Q1\廖廷安_Q1\obj\Debug\廖廷安_Q1.csprojAssemblyReference.cache
+C:\Users\Ann\Desktop\工科賽程式設計作答檔\109\廖廷安_Q1\廖廷安_Q1\obj\Debug\廖廷安_Q1.Form1.resources
+C:\Users\Ann\Desktop\工科賽程式設計作答檔\109\廖廷安_Q1\廖廷安_Q1\obj\Debug\廖廷安_Q1.Properties.Resources.resources
+C:\Users\Ann\Desktop\工科賽程式設計作答檔\109\廖廷安_Q1\廖廷安_Q1\obj\Debug\廖廷安_Q1.csproj.GenerateResource.cache
+C:\Users\Ann\Desktop\工科賽程式設計作答檔\109\廖廷安_Q1\廖廷安_Q1\obj\Debug\廖廷安_Q1.csproj.CoreCompileInputs.cache
+C:\Users\Ann\Desktop\工科賽程式設計作答檔\109\廖廷安_Q1\廖廷安_Q1\obj\Debug\廖廷安_Q1.exe
+C:\Users\Ann\Desktop\工科賽程式設計作答檔\109\廖廷安_Q1\廖廷安_Q1\obj\Debug\廖廷安_Q1.pdb

@@ -1,0 +1,10 @@
+C:\Users\rayle\OneDrive\桌面\C#\箭頭\箭頭\bin\Debug\箭頭.exe.config
+C:\Users\rayle\OneDrive\桌面\C#\箭頭\箭頭\bin\Debug\箭頭.exe
+C:\Users\rayle\OneDrive\桌面\C#\箭頭\箭頭\bin\Debug\箭頭.pdb
+C:\Users\rayle\OneDrive\桌面\C#\箭頭\箭頭\obj\Debug\箭頭.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\C#\箭頭\箭頭\obj\Debug\箭頭.Form1.resources
+C:\Users\rayle\OneDrive\桌面\C#\箭頭\箭頭\obj\Debug\箭頭.Properties.Resources.resources
+C:\Users\rayle\OneDrive\桌面\C#\箭頭\箭頭\obj\Debug\箭頭.csproj.GenerateResource.cache
+C:\Users\rayle\OneDrive\桌面\C#\箭頭\箭頭\obj\Debug\箭頭.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\C#\箭頭\箭頭\obj\Debug\箭頭.exe
+C:\Users\rayle\OneDrive\桌面\C#\箭頭\箭頭\obj\Debug\箭頭.pdb

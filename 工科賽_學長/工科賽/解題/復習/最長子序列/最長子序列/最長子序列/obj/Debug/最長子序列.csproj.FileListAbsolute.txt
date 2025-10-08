@@ -1,0 +1,7 @@
+\\Mac\Home\Desktop\工科賽\解題\復習\最長子序列\最長子序列\最長子序列\bin\Debug\最長子序列.exe.config
+\\Mac\Home\Desktop\工科賽\解題\復習\最長子序列\最長子序列\最長子序列\bin\Debug\最長子序列.exe
+\\Mac\Home\Desktop\工科賽\解題\復習\最長子序列\最長子序列\最長子序列\bin\Debug\最長子序列.pdb
+\\Mac\Home\Desktop\工科賽\解題\復習\最長子序列\最長子序列\最長子序列\obj\Debug\最長子序列.csproj.AssemblyReference.cache
+\\Mac\Home\Desktop\工科賽\解題\復習\最長子序列\最長子序列\最長子序列\obj\Debug\最長子序列.csproj.CoreCompileInputs.cache
+\\Mac\Home\Desktop\工科賽\解題\復習\最長子序列\最長子序列\最長子序列\obj\Debug\最長子序列.exe
+\\Mac\Home\Desktop\工科賽\解題\復習\最長子序列\最長子序列\最長子序列\obj\Debug\最長子序列.pdb

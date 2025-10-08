@@ -1,0 +1,11 @@
+D:\塗家和\工科\103\試題五\試題五\bin\Debug\試題五.exe.config
+D:\塗家和\工科\103\試題五\試題五\bin\Debug\試題五.exe
+D:\塗家和\工科\103\試題五\試題五\bin\Debug\試題五.pdb
+D:\塗家和\工科\103\試題五\試題五\bin\Debug\試題五.xml
+D:\塗家和\工科\103\試題五\試題五\obj\Debug\試題五.vbprojResolveAssemblyReference.cache
+D:\塗家和\工科\103\試題五\試題五\obj\Debug\試題五.Form1.resources
+D:\塗家和\工科\103\試題五\試題五\obj\Debug\試題五.Resources.resources
+D:\塗家和\工科\103\試題五\試題五\obj\Debug\試題五.vbproj.GenerateResource.Cache
+D:\塗家和\工科\103\試題五\試題五\obj\Debug\試題五.exe
+D:\塗家和\工科\103\試題五\試題五\obj\Debug\試題五.xml
+D:\塗家和\工科\103\試題五\試題五\obj\Debug\試題五.pdb

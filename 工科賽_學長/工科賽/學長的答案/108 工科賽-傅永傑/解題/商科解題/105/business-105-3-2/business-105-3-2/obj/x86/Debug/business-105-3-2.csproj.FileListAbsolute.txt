@@ -1,0 +1,7 @@
+C:\Users\user\documents\visual studio 2010\Projects\business-105-3-2\business-105-3-2\bin\Debug\business-105-3-2.exe
+C:\Users\user\documents\visual studio 2010\Projects\business-105-3-2\business-105-3-2\bin\Debug\business-105-3-2.pdb
+C:\Users\user\documents\visual studio 2010\Projects\business-105-3-2\business-105-3-2\obj\x86\Debug\business_105_3_2.Form1.resources
+C:\Users\user\documents\visual studio 2010\Projects\business-105-3-2\business-105-3-2\obj\x86\Debug\business_105_3_2.Properties.Resources.resources
+C:\Users\user\documents\visual studio 2010\Projects\business-105-3-2\business-105-3-2\obj\x86\Debug\business-105-3-2.csproj.GenerateResource.Cache
+C:\Users\user\documents\visual studio 2010\Projects\business-105-3-2\business-105-3-2\obj\x86\Debug\business-105-3-2.exe
+C:\Users\user\documents\visual studio 2010\Projects\business-105-3-2\business-105-3-2\obj\x86\Debug\business-105-3-2.pdb

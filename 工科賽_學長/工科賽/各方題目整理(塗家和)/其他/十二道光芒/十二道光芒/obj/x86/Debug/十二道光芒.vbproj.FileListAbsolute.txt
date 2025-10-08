@@ -1,0 +1,44 @@
+C:\Users\user\AppData\Local\Temporary Projects\十二道光芒\bin\Debug\十二道光芒.exe
+C:\Users\user\AppData\Local\Temporary Projects\十二道光芒\bin\Debug\十二道光芒.pdb
+C:\Users\user\AppData\Local\Temporary Projects\十二道光芒\bin\Debug\十二道光芒.xml
+C:\Users\user\AppData\Local\Temporary Projects\十二道光芒\obj\x86\Debug\十二道光芒.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\十二道光芒\obj\x86\Debug\十二道光芒.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\十二道光芒\obj\x86\Debug\十二道光芒.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\十二道光芒\obj\x86\Debug\十二道光芒.exe
+C:\Users\user\AppData\Local\Temporary Projects\十二道光芒\obj\x86\Debug\十二道光芒.xml
+C:\Users\user\AppData\Local\Temporary Projects\十二道光芒\obj\x86\Debug\十二道光芒.pdb
+C:\Users\user\Desktop\十二道光芒\十二道光芒\obj\x86\Debug\十二道光芒.exe
+C:\Users\user\Desktop\十二道光芒\十二道光芒\obj\x86\Debug\十二道光芒.xml
+C:\Users\user\Desktop\十二道光芒\十二道光芒\obj\x86\Debug\十二道光芒.pdb
+C:\Users\user\Desktop\十二道光芒\十二道光芒\bin\Debug\十二道光芒.exe
+C:\Users\user\Desktop\十二道光芒\十二道光芒\bin\Debug\十二道光芒.pdb
+C:\Users\user\Desktop\十二道光芒\十二道光芒\bin\Debug\十二道光芒.xml
+C:\Users\user\Desktop\十二道光芒\十二道光芒\obj\x86\Debug\十二道光芒.Form1.resources
+C:\Users\user\Desktop\十二道光芒\十二道光芒\obj\x86\Debug\十二道光芒.Resources.resources
+C:\Users\user\Desktop\十二道光芒\十二道光芒\obj\x86\Debug\十二道光芒.vbproj.GenerateResource.Cache
+E:\各方題目整理(塗家和)\其他\十二道光芒\十二道光芒\obj\x86\Debug\十二道光芒.exe
+E:\各方題目整理(塗家和)\其他\十二道光芒\十二道光芒\obj\x86\Debug\十二道光芒.xml
+E:\各方題目整理(塗家和)\其他\十二道光芒\十二道光芒\obj\x86\Debug\十二道光芒.pdb
+C:\Users\a1596\Desktop\工科賽\各方題目整理(塗家和)\其他\十二道光芒\十二道光芒\bin\Debug\十二道光芒.exe
+C:\Users\a1596\Desktop\工科賽\各方題目整理(塗家和)\其他\十二道光芒\十二道光芒\bin\Debug\十二道光芒.pdb
+C:\Users\a1596\Desktop\工科賽\各方題目整理(塗家和)\其他\十二道光芒\十二道光芒\bin\Debug\十二道光芒.xml
+C:\Users\a1596\Desktop\工科賽\各方題目整理(塗家和)\其他\十二道光芒\十二道光芒\obj\x86\Debug\十二道光芒.vbproj.AssemblyReference.cache
+C:\Users\a1596\Desktop\工科賽\各方題目整理(塗家和)\其他\十二道光芒\十二道光芒\obj\x86\Debug\十二道光芒.Form1.resources
+C:\Users\a1596\Desktop\工科賽\各方題目整理(塗家和)\其他\十二道光芒\十二道光芒\obj\x86\Debug\十二道光芒.Resources.resources
+C:\Users\a1596\Desktop\工科賽\各方題目整理(塗家和)\其他\十二道光芒\十二道光芒\obj\x86\Debug\十二道光芒.vbproj.GenerateResource.cache
+C:\Users\a1596\Desktop\工科賽\各方題目整理(塗家和)\其他\十二道光芒\十二道光芒\obj\x86\Debug\十二道光芒.vbproj.CoreCompileInputs.cache
+C:\Users\a1596\Desktop\工科賽\各方題目整理(塗家和)\其他\十二道光芒\十二道光芒\obj\x86\Debug\十二道光芒.exe
+C:\Users\a1596\Desktop\工科賽\各方題目整理(塗家和)\其他\十二道光芒\十二道光芒\obj\x86\Debug\十二道光芒.xml
+C:\Users\a1596\Desktop\工科賽\各方題目整理(塗家和)\其他\十二道光芒\十二道光芒\obj\x86\Debug\十二道光芒.pdb
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\各方題目整理(塗家和)\其他\十二道光芒\十二道光芒\bin\Debug\十二道光芒.exe.config
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\各方題目整理(塗家和)\其他\十二道光芒\十二道光芒\bin\Debug\十二道光芒.exe
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\各方題目整理(塗家和)\其他\十二道光芒\十二道光芒\bin\Debug\十二道光芒.pdb
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\各方題目整理(塗家和)\其他\十二道光芒\十二道光芒\bin\Debug\十二道光芒.xml
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\各方題目整理(塗家和)\其他\十二道光芒\十二道光芒\obj\x86\Debug\十二道光芒.vbproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\各方題目整理(塗家和)\其他\十二道光芒\十二道光芒\obj\x86\Debug\十二道光芒.Form1.resources
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\各方題目整理(塗家和)\其他\十二道光芒\十二道光芒\obj\x86\Debug\十二道光芒.Resources.resources
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\各方題目整理(塗家和)\其他\十二道光芒\十二道光芒\obj\x86\Debug\十二道光芒.vbproj.GenerateResource.cache
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\各方題目整理(塗家和)\其他\十二道光芒\十二道光芒\obj\x86\Debug\十二道光芒.vbproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\各方題目整理(塗家和)\其他\十二道光芒\十二道光芒\obj\x86\Debug\十二道光芒.exe
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\各方題目整理(塗家和)\其他\十二道光芒\十二道光芒\obj\x86\Debug\十二道光芒.xml
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\各方題目整理(塗家和)\其他\十二道光芒\十二道光芒\obj\x86\Debug\十二道光芒.pdb

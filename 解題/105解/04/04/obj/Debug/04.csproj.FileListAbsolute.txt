@@ -1,0 +1,11 @@
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽題目\解題\105解\04\04\bin\Debug\04.exe.config
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽題目\解題\105解\04\04\bin\Debug\04.exe
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽題目\解題\105解\04\04\bin\Debug\04.pdb
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽題目\解題\105解\04\04\obj\Debug\04.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽題目\解題\105解\04\04\obj\Debug\04.csproj.SuggestedBindingRedirects.cache
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽題目\解題\105解\04\04\obj\Debug\_04.Form1.resources
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽題目\解題\105解\04\04\obj\Debug\_04.Properties.Resources.resources
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽題目\解題\105解\04\04\obj\Debug\04.csproj.GenerateResource.cache
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽題目\解題\105解\04\04\obj\Debug\04.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽題目\解題\105解\04\04\obj\Debug\04.exe
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽題目\解題\105解\04\04\obj\Debug\04.pdb

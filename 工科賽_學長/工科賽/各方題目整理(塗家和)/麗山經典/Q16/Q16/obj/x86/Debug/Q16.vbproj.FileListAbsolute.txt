@@ -1,0 +1,11 @@
+C:\Users\user\AppData\Local\Temporary Projects\Q16\bin\Debug\Q16.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q16\bin\Debug\Q16.pdb
+C:\Users\user\AppData\Local\Temporary Projects\Q16\bin\Debug\Q16.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q16\obj\x86\Debug\Q16.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\Q16\obj\x86\Debug\Q16.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\Q16\obj\x86\Debug\Q16.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q16\obj\x86\Debug\Q16.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q16\obj\x86\Debug\Q16.pdb
+C:\Users\user\Desktop\麗山經典\Q16\Q16\obj\x86\Debug\Q16.exe
+C:\Users\user\Desktop\麗山經典\Q16\Q16\obj\x86\Debug\Q16.xml
+C:\Users\user\Desktop\麗山經典\Q16\Q16\obj\x86\Debug\Q16.pdb

@@ -1,0 +1,18 @@
+C:\Users\user\AppData\Local\Temporary Projects\104 使用者帳號管理\bin\Debug\104 使用者帳號管理.exe
+C:\Users\user\AppData\Local\Temporary Projects\104 使用者帳號管理\bin\Debug\104 使用者帳號管理.pdb
+C:\Users\user\AppData\Local\Temporary Projects\104 使用者帳號管理\bin\Debug\104 使用者帳號管理.xml
+C:\Users\user\AppData\Local\Temporary Projects\104 使用者帳號管理\obj\x86\Debug\_104_使用者帳號管理.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\104 使用者帳號管理\obj\x86\Debug\_104_使用者帳號管理.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\104 使用者帳號管理\obj\x86\Debug\104 使用者帳號管理.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\104 使用者帳號管理\obj\x86\Debug\104 使用者帳號管理.exe
+C:\Users\user\AppData\Local\Temporary Projects\104 使用者帳號管理\obj\x86\Debug\104 使用者帳號管理.xml
+C:\Users\user\AppData\Local\Temporary Projects\104 使用者帳號管理\obj\x86\Debug\104 使用者帳號管理.pdb
+F:\TQC術科\104 使用者帳號管理\104 使用者帳號管理\obj\x86\Debug\104 使用者帳號管理.exe
+F:\TQC術科\104 使用者帳號管理\104 使用者帳號管理\obj\x86\Debug\104 使用者帳號管理.xml
+F:\TQC術科\104 使用者帳號管理\104 使用者帳號管理\obj\x86\Debug\104 使用者帳號管理.pdb
+F:\TQC術科\104 使用者帳號管理\104 使用者帳號管理\bin\Debug\104 使用者帳號管理.exe
+F:\TQC術科\104 使用者帳號管理\104 使用者帳號管理\bin\Debug\104 使用者帳號管理.pdb
+F:\TQC術科\104 使用者帳號管理\104 使用者帳號管理\bin\Debug\104 使用者帳號管理.xml
+F:\TQC術科\104 使用者帳號管理\104 使用者帳號管理\obj\x86\Debug\_104_使用者帳號管理.Form1.resources
+F:\TQC術科\104 使用者帳號管理\104 使用者帳號管理\obj\x86\Debug\_104_使用者帳號管理.Resources.resources
+F:\TQC術科\104 使用者帳號管理\104 使用者帳號管理\obj\x86\Debug\104 使用者帳號管理.vbproj.GenerateResource.Cache

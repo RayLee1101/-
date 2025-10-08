@@ -1,0 +1,7 @@
+C:\Users\a1596\Desktop\Engineering-competition\商科賽\102\Problem 2\Q1\數學問題\數學問題\bin\Debug\數學問題.exe.config
+C:\Users\a1596\Desktop\Engineering-competition\商科賽\102\Problem 2\Q1\數學問題\數學問題\bin\Debug\數學問題.exe
+C:\Users\a1596\Desktop\Engineering-competition\商科賽\102\Problem 2\Q1\數學問題\數學問題\bin\Debug\數學問題.pdb
+C:\Users\a1596\Desktop\Engineering-competition\商科賽\102\Problem 2\Q1\數學問題\數學問題\obj\Debug\數學問題.csproj.AssemblyReference.cache
+C:\Users\a1596\Desktop\Engineering-competition\商科賽\102\Problem 2\Q1\數學問題\數學問題\obj\Debug\數學問題.csproj.CoreCompileInputs.cache
+C:\Users\a1596\Desktop\Engineering-competition\商科賽\102\Problem 2\Q1\數學問題\數學問題\obj\Debug\數學問題.exe
+C:\Users\a1596\Desktop\Engineering-competition\商科賽\102\Problem 2\Q1\數學問題\數學問題\obj\Debug\數學問題.pdb

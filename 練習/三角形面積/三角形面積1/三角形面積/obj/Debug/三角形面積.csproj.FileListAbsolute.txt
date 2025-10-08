@@ -1,0 +1,15 @@
+C:\Users\rayle\OneDrive\桌面\C#\三角形面積\三角形面積\bin\Debug\三角形面積.exe.config
+C:\Users\rayle\OneDrive\桌面\C#\三角形面積\三角形面積\bin\Debug\三角形面積.exe
+C:\Users\rayle\OneDrive\桌面\C#\三角形面積\三角形面積\bin\Debug\三角形面積.pdb
+C:\Users\rayle\OneDrive\桌面\C#\三角形面積\三角形面積\obj\Debug\三角形面積.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\C#\三角形面積\三角形面積\obj\Debug\三角形面積.csproj.SuggestedBindingRedirects.cache
+C:\Users\rayle\OneDrive\桌面\C#\三角形面積\三角形面積\obj\Debug\三角形面積.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\C#\三角形面積\三角形面積\obj\Debug\三角形面積.exe
+C:\Users\rayle\OneDrive\桌面\C#\三角形面積\三角形面積\obj\Debug\三角形面積.pdb
+C:\Users\rayle\OneDrive\桌面\C#\三角形面積1\三角形面積\bin\Debug\三角形面積.exe.config
+C:\Users\rayle\OneDrive\桌面\C#\三角形面積1\三角形面積\bin\Debug\三角形面積.exe
+C:\Users\rayle\OneDrive\桌面\C#\三角形面積1\三角形面積\bin\Debug\三角形面積.pdb
+C:\Users\rayle\OneDrive\桌面\C#\三角形面積1\三角形面積\obj\Debug\三角形面積.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\C#\三角形面積1\三角形面積\obj\Debug\三角形面積.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\C#\三角形面積1\三角形面積\obj\Debug\三角形面積.exe
+C:\Users\rayle\OneDrive\桌面\C#\三角形面積1\三角形面積\obj\Debug\三角形面積.pdb

@@ -1,0 +1,10 @@
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q3\簡易圖片編輯工具\簡易圖片編輯工具\bin\Debug\簡易圖片編輯工具.exe.config
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q3\簡易圖片編輯工具\簡易圖片編輯工具\bin\Debug\簡易圖片編輯工具.exe
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q3\簡易圖片編輯工具\簡易圖片編輯工具\bin\Debug\簡易圖片編輯工具.pdb
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q3\簡易圖片編輯工具\簡易圖片編輯工具\obj\Debug\簡易圖片編輯工具.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q3\簡易圖片編輯工具\簡易圖片編輯工具\obj\Debug\簡易圖片編輯工具.Form1.resources
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q3\簡易圖片編輯工具\簡易圖片編輯工具\obj\Debug\簡易圖片編輯工具.Properties.Resources.resources
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q3\簡易圖片編輯工具\簡易圖片編輯工具\obj\Debug\簡易圖片編輯工具.csproj.GenerateResource.cache
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q3\簡易圖片編輯工具\簡易圖片編輯工具\obj\Debug\簡易圖片編輯工具.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q3\簡易圖片編輯工具\簡易圖片編輯工具\obj\Debug\簡易圖片編輯工具.exe
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q3\簡易圖片編輯工具\簡易圖片編輯工具\obj\Debug\簡易圖片編輯工具.pdb

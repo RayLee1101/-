@@ -1,0 +1,18 @@
+C:\Users\STDA\AppData\Local\Temporary Projects\p31\bin\Debug\p31.exe
+C:\Users\STDA\AppData\Local\Temporary Projects\p31\bin\Debug\p31.pdb
+C:\Users\STDA\AppData\Local\Temporary Projects\p31\bin\Debug\p31.xml
+C:\Users\STDA\AppData\Local\Temporary Projects\p31\obj\x86\Debug\p31.Form1.resources
+C:\Users\STDA\AppData\Local\Temporary Projects\p31\obj\x86\Debug\p31.Resources.resources
+C:\Users\STDA\AppData\Local\Temporary Projects\p31\obj\x86\Debug\p31.vbproj.GenerateResource.Cache
+C:\Users\STDA\AppData\Local\Temporary Projects\p31\obj\x86\Debug\p31.exe
+C:\Users\STDA\AppData\Local\Temporary Projects\p31\obj\x86\Debug\p31.xml
+C:\Users\STDA\AppData\Local\Temporary Projects\p31\obj\x86\Debug\p31.pdb
+C:\Users\STDA\Desktop\p31\p31\obj\x86\Debug\p31.exe
+C:\Users\STDA\Desktop\p31\p31\obj\x86\Debug\p31.xml
+C:\Users\STDA\Desktop\p31\p31\obj\x86\Debug\p31.pdb
+C:\Users\STDA\Desktop\p31\p31\bin\Debug\p31.exe
+C:\Users\STDA\Desktop\p31\p31\bin\Debug\p31.pdb
+C:\Users\STDA\Desktop\p31\p31\bin\Debug\p31.xml
+C:\Users\STDA\Desktop\p31\p31\obj\x86\Debug\p31.Form1.resources
+C:\Users\STDA\Desktop\p31\p31\obj\x86\Debug\p31.Resources.resources
+C:\Users\STDA\Desktop\p31\p31\obj\x86\Debug\p31.vbproj.GenerateResource.Cache

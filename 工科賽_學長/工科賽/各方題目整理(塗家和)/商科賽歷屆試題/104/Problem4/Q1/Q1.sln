@@ -1,0 +1,30 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.32929.386
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Q1", "Q1\Q1.vbproj", "{686A587B-C1CD-4431-859C-D1C93E7169BA}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{5A362E7A-B093-4BFA-B717-AFDFA77FDE53}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{686A587B-C1CD-4431-859C-D1C93E7169BA}.Debug|x86.ActiveCfg = Debug|x86
+		{686A587B-C1CD-4431-859C-D1C93E7169BA}.Debug|x86.Build.0 = Debug|x86
+		{686A587B-C1CD-4431-859C-D1C93E7169BA}.Release|x86.ActiveCfg = Release|x86
+		{686A587B-C1CD-4431-859C-D1C93E7169BA}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8A0B517E-388C-4088-97E6-22473029A3D6}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,9 @@
+F:\TQC術科\206 簡易的檔案的操作\206 簡易的檔案的操作\bin\Debug\206 簡易的檔案的操作.exe
+F:\TQC術科\206 簡易的檔案的操作\206 簡易的檔案的操作\bin\Debug\206 簡易的檔案的操作.pdb
+F:\TQC術科\206 簡易的檔案的操作\206 簡易的檔案的操作\bin\Debug\206 簡易的檔案的操作.xml
+F:\TQC術科\206 簡易的檔案的操作\206 簡易的檔案的操作\obj\x86\Debug\_206_簡易的檔案的操作.Form1.resources
+F:\TQC術科\206 簡易的檔案的操作\206 簡易的檔案的操作\obj\x86\Debug\_206_簡易的檔案的操作.Resources.resources
+F:\TQC術科\206 簡易的檔案的操作\206 簡易的檔案的操作\obj\x86\Debug\206 簡易的檔案的操作.vbproj.GenerateResource.Cache
+F:\TQC術科\206 簡易的檔案的操作\206 簡易的檔案的操作\obj\x86\Debug\206 簡易的檔案的操作.exe
+F:\TQC術科\206 簡易的檔案的操作\206 簡易的檔案的操作\obj\x86\Debug\206 簡易的檔案的操作.xml
+F:\TQC術科\206 簡易的檔案的操作\206 簡易的檔案的操作\obj\x86\Debug\206 簡易的檔案的操作.pdb

@@ -1,0 +1,9 @@
+C:\Users\user\AppData\Local\Temporary Projects\大數測是\bin\Debug\大數測是.exe
+C:\Users\user\AppData\Local\Temporary Projects\大數測是\bin\Debug\大數測是.pdb
+C:\Users\user\AppData\Local\Temporary Projects\大數測是\bin\Debug\大數測是.xml
+C:\Users\user\AppData\Local\Temporary Projects\大數測是\obj\x86\Debug\大數測是.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\大數測是\obj\x86\Debug\大數測是.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\大數測是\obj\x86\Debug\大數測是.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\大數測是\obj\x86\Debug\大數測是.exe
+C:\Users\user\AppData\Local\Temporary Projects\大數測是\obj\x86\Debug\大數測是.xml
+C:\Users\user\AppData\Local\Temporary Projects\大數測是\obj\x86\Debug\大數測是.pdb

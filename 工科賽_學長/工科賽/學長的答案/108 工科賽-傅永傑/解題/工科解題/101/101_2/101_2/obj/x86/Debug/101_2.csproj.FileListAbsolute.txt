@@ -1,0 +1,4 @@
+C:\Users\user\AppData\Local\Temporary Projects\101_2\bin\Debug\101_2.exe
+C:\Users\user\AppData\Local\Temporary Projects\101_2\bin\Debug\101_2.pdb
+C:\Users\user\AppData\Local\Temporary Projects\101_2\obj\x86\Debug\101_2.exe
+C:\Users\user\AppData\Local\Temporary Projects\101_2\obj\x86\Debug\101_2.pdb

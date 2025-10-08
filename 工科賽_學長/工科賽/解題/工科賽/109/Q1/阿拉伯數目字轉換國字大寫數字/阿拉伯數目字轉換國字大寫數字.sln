@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.33027.164
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "阿拉伯數目字轉換國字大寫數字", "阿拉伯數目字轉換國字大寫數字\阿拉伯數目字轉換國字大寫數字.csproj", "{D91DA2F4-A168-4E6A-8C7E-DA37BADBDCCC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D91DA2F4-A168-4E6A-8C7E-DA37BADBDCCC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D91DA2F4-A168-4E6A-8C7E-DA37BADBDCCC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D91DA2F4-A168-4E6A-8C7E-DA37BADBDCCC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D91DA2F4-A168-4E6A-8C7E-DA37BADBDCCC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {95280FEC-C0DE-408D-94B1-1188015B9B3F}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,11 @@
+D:\塗家和\工科\103\試題一\試題一\bin\Debug\試題一.exe.config
+D:\塗家和\工科\103\試題一\試題一\obj\Debug\試題一.vbprojResolveAssemblyReference.cache
+D:\塗家和\工科\103\試題一\試題一\obj\Debug\試題一.Form1.resources
+D:\塗家和\工科\103\試題一\試題一\obj\Debug\試題一.Resources.resources
+D:\塗家和\工科\103\試題一\試題一\obj\Debug\試題一.vbproj.GenerateResource.Cache
+D:\塗家和\工科\103\試題一\試題一\obj\Debug\試題一.xml
+D:\塗家和\工科\103\試題一\試題一\bin\Debug\試題一.exe
+D:\塗家和\工科\103\試題一\試題一\bin\Debug\試題一.pdb
+D:\塗家和\工科\103\試題一\試題一\bin\Debug\試題一.xml
+D:\塗家和\工科\103\試題一\試題一\obj\Debug\試題一.exe
+D:\塗家和\工科\103\試題一\試題一\obj\Debug\試題一.pdb

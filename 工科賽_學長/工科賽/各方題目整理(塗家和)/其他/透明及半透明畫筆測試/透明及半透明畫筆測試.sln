@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Basic Express 2010
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "透明及半透明畫筆測試", "透明及半透明畫筆測試\透明及半透明畫筆測試.vbproj", "{B240E306-0110-42C9-88A4-EDA31B3946AE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B240E306-0110-42C9-88A4-EDA31B3946AE}.Debug|x86.ActiveCfg = Debug|x86
+		{B240E306-0110-42C9-88A4-EDA31B3946AE}.Debug|x86.Build.0 = Debug|x86
+		{B240E306-0110-42C9-88A4-EDA31B3946AE}.Release|x86.ActiveCfg = Release|x86
+		{B240E306-0110-42C9-88A4-EDA31B3946AE}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

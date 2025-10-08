@@ -1,0 +1,8 @@
+F:\TQC術科\203 班級資料管理\表單2\bin\Debug\表單2.exe
+F:\TQC術科\203 班級資料管理\表單2\bin\Debug\表單2.pdb
+F:\TQC術科\203 班級資料管理\表單2\bin\Debug\表單2.xml
+F:\TQC術科\203 班級資料管理\表單2\obj\x86\Debug\表單2.Resources.resources
+F:\TQC術科\203 班級資料管理\表單2\obj\x86\Debug\表單2.vbproj.GenerateResource.Cache
+F:\TQC術科\203 班級資料管理\表單2\obj\x86\Debug\表單2.exe
+F:\TQC術科\203 班級資料管理\表單2\obj\x86\Debug\表單2.xml
+F:\TQC術科\203 班級資料管理\表單2\obj\x86\Debug\表單2.pdb

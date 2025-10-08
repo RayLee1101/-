@@ -1,0 +1,11 @@
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem 2 總和檢查\Problem 2 總和檢查\bin\Debug\Problem 2 總和檢查.exe.config
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem 2 總和檢查\Problem 2 總和檢查\bin\Debug\Problem 2 總和檢查.exe
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem 2 總和檢查\Problem 2 總和檢查\bin\Debug\Problem 2 總和檢查.pdb
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem 2 總和檢查\Problem 2 總和檢查\bin\Debug\Problem 2 總和檢查.xml
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem 2 總和檢查\Problem 2 總和檢查\obj\Debug\Problem 2 總和檢查.vbprojResolveAssemblyReference.cache
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem 2 總和檢查\Problem 2 總和檢查\obj\Debug\Problem_2_總和檢查.Form1.resources
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem 2 總和檢查\Problem 2 總和檢查\obj\Debug\Problem_2_總和檢查.Resources.resources
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem 2 總和檢查\Problem 2 總和檢查\obj\Debug\Problem 2 總和檢查.vbproj.GenerateResource.Cache
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem 2 總和檢查\Problem 2 總和檢查\obj\Debug\Problem 2 總和檢查.exe
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem 2 總和檢查\Problem 2 總和檢查\obj\Debug\Problem 2 總和檢查.xml
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem 2 總和檢查\Problem 2 總和檢查\obj\Debug\Problem 2 總和檢查.pdb

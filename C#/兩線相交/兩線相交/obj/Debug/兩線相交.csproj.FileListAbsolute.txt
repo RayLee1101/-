@@ -1,0 +1,7 @@
+D:\工科技藝競賽\C#\兩線相交\兩線相交\bin\Debug\兩線相交.exe.config
+D:\工科技藝競賽\C#\兩線相交\兩線相交\bin\Debug\兩線相交.exe
+D:\工科技藝競賽\C#\兩線相交\兩線相交\bin\Debug\兩線相交.pdb
+D:\工科技藝競賽\C#\兩線相交\兩線相交\obj\Debug\兩線相交.csproj.AssemblyReference.cache
+D:\工科技藝競賽\C#\兩線相交\兩線相交\obj\Debug\兩線相交.csproj.CoreCompileInputs.cache
+D:\工科技藝競賽\C#\兩線相交\兩線相交\obj\Debug\兩線相交.exe
+D:\工科技藝競賽\C#\兩線相交\兩線相交\obj\Debug\兩線相交.pdb

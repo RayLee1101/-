@@ -1,0 +1,10 @@
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\106\Q1\資料分群\資料分群\bin\Debug\資料分群.exe.config
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\106\Q1\資料分群\資料分群\bin\Debug\資料分群.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\106\Q1\資料分群\資料分群\bin\Debug\資料分群.pdb
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\106\Q1\資料分群\資料分群\obj\Debug\資料分群.csproj.AssemblyReference.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\106\Q1\資料分群\資料分群\obj\Debug\資料分群.Form1.resources
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\106\Q1\資料分群\資料分群\obj\Debug\資料分群.Properties.Resources.resources
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\106\Q1\資料分群\資料分群\obj\Debug\資料分群.csproj.GenerateResource.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\106\Q1\資料分群\資料分群\obj\Debug\資料分群.csproj.CoreCompileInputs.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\106\Q1\資料分群\資料分群\obj\Debug\資料分群.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\106\Q1\資料分群\資料分群\obj\Debug\資料分群.pdb

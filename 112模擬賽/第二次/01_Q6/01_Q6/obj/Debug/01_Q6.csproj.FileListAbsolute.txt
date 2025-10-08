@@ -1,0 +1,16 @@
+C:\Users\user\Desktop\李承叡\01_Q6\01_Q6\bin\Debug\01_Q6.exe.config
+C:\Users\user\Desktop\李承叡\01_Q6\01_Q6\bin\Debug\01_Q6.exe
+C:\Users\user\Desktop\李承叡\01_Q6\01_Q6\bin\Debug\01_Q6.pdb
+C:\Users\user\Desktop\李承叡\01_Q6\01_Q6\obj\Debug\01_Q6.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\李承叡\01_Q6\01_Q6\obj\Debug\01_Q6.csproj.SuggestedBindingRedirects.cache
+C:\Users\user\Desktop\李承叡\01_Q6\01_Q6\obj\Debug\01_Q6.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\李承叡\01_Q6\01_Q6\obj\Debug\01_Q6.exe
+C:\Users\user\Desktop\李承叡\01_Q6\01_Q6\obj\Debug\01_Q6.pdb
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\112模擬賽\第二次\01_Q6\01_Q6\bin\Debug\01_Q6.exe.config
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\112模擬賽\第二次\01_Q6\01_Q6\bin\Debug\01_Q6.exe
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\112模擬賽\第二次\01_Q6\01_Q6\bin\Debug\01_Q6.pdb
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\112模擬賽\第二次\01_Q6\01_Q6\obj\Debug\01_Q6.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\112模擬賽\第二次\01_Q6\01_Q6\obj\Debug\01_Q6.csproj.SuggestedBindingRedirects.cache
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\112模擬賽\第二次\01_Q6\01_Q6\obj\Debug\01_Q6.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\112模擬賽\第二次\01_Q6\01_Q6\obj\Debug\01_Q6.exe
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\112模擬賽\第二次\01_Q6\01_Q6\obj\Debug\01_Q6.pdb

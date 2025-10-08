@@ -1,0 +1,10 @@
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q3\文字搜尋及取代\文字搜尋及取代\bin\Debug\文字搜尋及取代.exe.config
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q3\文字搜尋及取代\文字搜尋及取代\bin\Debug\文字搜尋及取代.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q3\文字搜尋及取代\文字搜尋及取代\bin\Debug\文字搜尋及取代.pdb
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q3\文字搜尋及取代\文字搜尋及取代\obj\Debug\文字搜尋及取代.csproj.AssemblyReference.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q3\文字搜尋及取代\文字搜尋及取代\obj\Debug\文字搜尋及取代.Form1.resources
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q3\文字搜尋及取代\文字搜尋及取代\obj\Debug\文字搜尋及取代.Properties.Resources.resources
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q3\文字搜尋及取代\文字搜尋及取代\obj\Debug\文字搜尋及取代.csproj.GenerateResource.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q3\文字搜尋及取代\文字搜尋及取代\obj\Debug\文字搜尋及取代.csproj.CoreCompileInputs.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q3\文字搜尋及取代\文字搜尋及取代\obj\Debug\文字搜尋及取代.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q3\文字搜尋及取代\文字搜尋及取代\obj\Debug\文字搜尋及取代.pdb

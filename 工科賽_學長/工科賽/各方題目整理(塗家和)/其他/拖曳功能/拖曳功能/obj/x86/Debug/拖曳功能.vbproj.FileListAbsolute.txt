@@ -1,0 +1,18 @@
+C:\Users\user\AppData\Local\Temporary Projects\拖曳功能\bin\Debug\拖曳功能.exe
+C:\Users\user\AppData\Local\Temporary Projects\拖曳功能\bin\Debug\拖曳功能.pdb
+C:\Users\user\AppData\Local\Temporary Projects\拖曳功能\bin\Debug\拖曳功能.xml
+C:\Users\user\AppData\Local\Temporary Projects\拖曳功能\obj\x86\Debug\拖曳功能.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\拖曳功能\obj\x86\Debug\拖曳功能.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\拖曳功能\obj\x86\Debug\拖曳功能.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\拖曳功能\obj\x86\Debug\拖曳功能.exe
+C:\Users\user\AppData\Local\Temporary Projects\拖曳功能\obj\x86\Debug\拖曳功能.xml
+C:\Users\user\AppData\Local\Temporary Projects\拖曳功能\obj\x86\Debug\拖曳功能.pdb
+E:\各方題目整理(塗家和)\其他\拖曳功能\拖曳功能\obj\x86\Debug\拖曳功能.exe
+E:\各方題目整理(塗家和)\其他\拖曳功能\拖曳功能\obj\x86\Debug\拖曳功能.xml
+E:\各方題目整理(塗家和)\其他\拖曳功能\拖曳功能\obj\x86\Debug\拖曳功能.pdb
+E:\各方題目整理(塗家和)\其他\拖曳功能\拖曳功能\bin\Debug\拖曳功能.exe
+E:\各方題目整理(塗家和)\其他\拖曳功能\拖曳功能\bin\Debug\拖曳功能.pdb
+E:\各方題目整理(塗家和)\其他\拖曳功能\拖曳功能\bin\Debug\拖曳功能.xml
+E:\各方題目整理(塗家和)\其他\拖曳功能\拖曳功能\obj\x86\Debug\拖曳功能.Form1.resources
+E:\各方題目整理(塗家和)\其他\拖曳功能\拖曳功能\obj\x86\Debug\拖曳功能.Resources.resources
+E:\各方題目整理(塗家和)\其他\拖曳功能\拖曳功能\obj\x86\Debug\拖曳功能.vbproj.GenerateResource.Cache

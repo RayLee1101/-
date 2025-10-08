@@ -1,0 +1,9 @@
+C:\Users\STDA\Desktop\p42\p42\bin\Debug\p42.exe
+C:\Users\STDA\Desktop\p42\p42\bin\Debug\p42.pdb
+C:\Users\STDA\Desktop\p42\p42\bin\Debug\p42.xml
+C:\Users\STDA\Desktop\p42\p42\obj\x86\Debug\p42.Form1.resources
+C:\Users\STDA\Desktop\p42\p42\obj\x86\Debug\p42.Resources.resources
+C:\Users\STDA\Desktop\p42\p42\obj\x86\Debug\p42.vbproj.GenerateResource.Cache
+C:\Users\STDA\Desktop\p42\p42\obj\x86\Debug\p42.exe
+C:\Users\STDA\Desktop\p42\p42\obj\x86\Debug\p42.xml
+C:\Users\STDA\Desktop\p42\p42\obj\x86\Debug\p42.pdb

@@ -1,0 +1,9 @@
+C:\Users\rayle\OneDrive\桌面\C#\Bigteger\Bigteger\bin\Debug\Bigteger.exe.config
+C:\Users\rayle\OneDrive\桌面\C#\Bigteger\Bigteger\bin\Debug\Bigteger.exe
+C:\Users\rayle\OneDrive\桌面\C#\Bigteger\Bigteger\bin\Debug\Bigteger.pdb
+C:\Users\rayle\OneDrive\桌面\C#\Bigteger\Bigteger\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\rayle\OneDrive\桌面\C#\Bigteger\Bigteger\obj\Debug\Bigteger.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\C#\Bigteger\Bigteger\obj\Debug\Bigteger.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\C#\Bigteger\Bigteger\obj\Debug\Bigteger.csproj.CopyComplete
+C:\Users\rayle\OneDrive\桌面\C#\Bigteger\Bigteger\obj\Debug\Bigteger.exe
+C:\Users\rayle\OneDrive\桌面\C#\Bigteger\Bigteger\obj\Debug\Bigteger.pdb

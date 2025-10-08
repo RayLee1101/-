@@ -1,0 +1,8 @@
+C:\Users\user\AppData\Local\Temporary Projects\107_3\bin\Debug\107_3.exe
+C:\Users\user\AppData\Local\Temporary Projects\107_3\bin\Debug\107_3.pdb
+C:\Users\user\AppData\Local\Temporary Projects\107_3\obj\x86\Debug\107_3.exe
+C:\Users\user\AppData\Local\Temporary Projects\107_3\obj\x86\Debug\107_3.pdb
+C:\Users\user\Documents\Visual Studio 2010\Projects\107_3\107_3\obj\x86\Debug\107_3.exe
+C:\Users\user\Documents\Visual Studio 2010\Projects\107_3\107_3\obj\x86\Debug\107_3.pdb
+D:\工科賽\工科解題\107_3\107_3\obj\x86\Debug\107_3.exe
+D:\工科賽\工科解題\107_3\107_3\obj\x86\Debug\107_3.pdb

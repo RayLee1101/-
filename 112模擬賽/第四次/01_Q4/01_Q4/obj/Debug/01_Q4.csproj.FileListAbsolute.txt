@@ -1,0 +1,8 @@
+C:\Users\user\Desktop\第四次\01_Q4\01_Q4\bin\Debug\01_Q4.exe.config
+C:\Users\user\Desktop\第四次\01_Q4\01_Q4\bin\Debug\01_Q4.exe
+C:\Users\user\Desktop\第四次\01_Q4\01_Q4\bin\Debug\01_Q4.pdb
+C:\Users\user\Desktop\第四次\01_Q4\01_Q4\obj\Debug\01_Q4.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\第四次\01_Q4\01_Q4\obj\Debug\01_Q4.csproj.SuggestedBindingRedirects.cache
+C:\Users\user\Desktop\第四次\01_Q4\01_Q4\obj\Debug\01_Q4.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\第四次\01_Q4\01_Q4\obj\Debug\01_Q4.exe
+C:\Users\user\Desktop\第四次\01_Q4\01_Q4\obj\Debug\01_Q4.pdb

@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Basic Express 2010
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "繪二元樹", "繪二元樹\繪二元樹.vbproj", "{146B8438-C6E3-4426-800B-36CC57FA1706}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{146B8438-C6E3-4426-800B-36CC57FA1706}.Debug|x86.ActiveCfg = Debug|x86
+		{146B8438-C6E3-4426-800B-36CC57FA1706}.Debug|x86.Build.0 = Debug|x86
+		{146B8438-C6E3-4426-800B-36CC57FA1706}.Release|x86.ActiveCfg = Release|x86
+		{146B8438-C6E3-4426-800B-36CC57FA1706}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

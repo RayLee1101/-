@@ -1,0 +1,11 @@
+C:\Users\user\AppData\Local\Temporary Projects\Q49\bin\Debug\Q49.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q49\bin\Debug\Q49.pdb
+C:\Users\user\AppData\Local\Temporary Projects\Q49\bin\Debug\Q49.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q49\obj\x86\Debug\Q49.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\Q49\obj\x86\Debug\Q49.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\Q49\obj\x86\Debug\Q49.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q49\obj\x86\Debug\Q49.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q49\obj\x86\Debug\Q49.pdb
+F:\麗山經典\Q49\Q49\obj\x86\Debug\Q49.exe
+F:\麗山經典\Q49\Q49\obj\x86\Debug\Q49.xml
+F:\麗山經典\Q49\Q49\obj\x86\Debug\Q49.pdb

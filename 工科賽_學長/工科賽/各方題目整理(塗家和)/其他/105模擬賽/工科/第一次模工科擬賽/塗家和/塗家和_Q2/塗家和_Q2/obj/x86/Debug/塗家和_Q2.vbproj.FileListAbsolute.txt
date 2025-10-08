@@ -1,0 +1,9 @@
+C:\Users\STDA\Desktop\塗家和_Q2\塗家和_Q2\bin\Debug\塗家和_Q2.exe
+C:\Users\STDA\Desktop\塗家和_Q2\塗家和_Q2\bin\Debug\塗家和_Q2.pdb
+C:\Users\STDA\Desktop\塗家和_Q2\塗家和_Q2\bin\Debug\塗家和_Q2.xml
+C:\Users\STDA\Desktop\塗家和_Q2\塗家和_Q2\obj\x86\Debug\塗家和.Form1.resources
+C:\Users\STDA\Desktop\塗家和_Q2\塗家和_Q2\obj\x86\Debug\塗家和.Resources.resources
+C:\Users\STDA\Desktop\塗家和_Q2\塗家和_Q2\obj\x86\Debug\塗家和_Q2.vbproj.GenerateResource.Cache
+C:\Users\STDA\Desktop\塗家和_Q2\塗家和_Q2\obj\x86\Debug\塗家和_Q2.exe
+C:\Users\STDA\Desktop\塗家和_Q2\塗家和_Q2\obj\x86\Debug\塗家和_Q2.xml
+C:\Users\STDA\Desktop\塗家和_Q2\塗家和_Q2\obj\x86\Debug\塗家和_Q2.pdb

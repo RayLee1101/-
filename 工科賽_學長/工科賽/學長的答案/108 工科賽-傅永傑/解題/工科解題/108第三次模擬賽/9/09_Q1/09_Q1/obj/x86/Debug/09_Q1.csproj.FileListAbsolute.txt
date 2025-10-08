@@ -1,0 +1,17 @@
+C:\Users\user\AppData\Local\Temporary Projects\09_Q1\bin\Debug\09_Q1.exe
+C:\Users\user\AppData\Local\Temporary Projects\09_Q1\bin\Debug\09_Q1.pdb
+C:\Users\user\AppData\Local\Temporary Projects\09_Q1\obj\x86\Debug\_09_Q1.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\09_Q1\obj\x86\Debug\_09_Q1.Properties.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\09_Q1\obj\x86\Debug\09_Q1.csproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\09_Q1\obj\x86\Debug\09_Q1.exe
+C:\Users\user\AppData\Local\Temporary Projects\09_Q1\obj\x86\Debug\09_Q1.pdb
+C:\Users\user\Documents\Visual Studio 2010\Projects\09_Q1\09_Q1\obj\x86\Debug\09_Q1.exe
+C:\Users\user\Documents\Visual Studio 2010\Projects\09_Q1\09_Q1\obj\x86\Debug\09_Q1.pdb
+C:\Users\user\Documents\Visual Studio 2010\Projects\09_Q1\09_Q1\bin\Debug\09_Q1.exe
+C:\Users\user\Documents\Visual Studio 2010\Projects\09_Q1\09_Q1\bin\Debug\09_Q1.pdb
+C:\Users\user\Documents\Visual Studio 2010\Projects\09_Q1\09_Q1\obj\x86\Debug\_09_Q1.Form1.resources
+C:\Users\user\Documents\Visual Studio 2010\Projects\09_Q1\09_Q1\obj\x86\Debug\_09_Q1.Properties.Resources.resources
+C:\Users\user\Documents\Visual Studio 2010\Projects\09_Q1\09_Q1\obj\x86\Debug\09_Q1.csproj.GenerateResource.Cache
+C:\Users\user\Documents\Visual Studio 2010\Projects\09_Q1\09_Q1\obj\x86\Debug\09_Q1.csprojResolveAssemblyReference.cache
+D:\工科賽\工科解題\108第三次模擬賽\9\09_Q1\09_Q1\obj\x86\Debug\09_Q1.exe
+D:\工科賽\工科解題\108第三次模擬賽\9\09_Q1\09_Q1\obj\x86\Debug\09_Q1.pdb

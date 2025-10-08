@@ -1,0 +1,10 @@
+C:\Users\rayle\OneDrive\桌面\C#\newPictureBox\newPictureBox\bin\Debug\newPictureBox.exe.config
+C:\Users\rayle\OneDrive\桌面\C#\newPictureBox\newPictureBox\bin\Debug\newPictureBox.exe
+C:\Users\rayle\OneDrive\桌面\C#\newPictureBox\newPictureBox\bin\Debug\newPictureBox.pdb
+C:\Users\rayle\OneDrive\桌面\C#\newPictureBox\newPictureBox\obj\Debug\newPictureBox.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\C#\newPictureBox\newPictureBox\obj\Debug\newPictureBox.Form1.resources
+C:\Users\rayle\OneDrive\桌面\C#\newPictureBox\newPictureBox\obj\Debug\newPictureBox.Properties.Resources.resources
+C:\Users\rayle\OneDrive\桌面\C#\newPictureBox\newPictureBox\obj\Debug\newPictureBox.csproj.GenerateResource.cache
+C:\Users\rayle\OneDrive\桌面\C#\newPictureBox\newPictureBox\obj\Debug\newPictureBox.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\C#\newPictureBox\newPictureBox\obj\Debug\newPictureBox.exe
+C:\Users\rayle\OneDrive\桌面\C#\newPictureBox\newPictureBox\obj\Debug\newPictureBox.pdb

@@ -1,0 +1,18 @@
+c:\users\user\documents\visual studio 2015\Projects\103_5\103_5\bin\Debug\103_5.exe.config
+c:\users\user\documents\visual studio 2015\Projects\103_5\103_5\bin\Debug\103_5.exe
+c:\users\user\documents\visual studio 2015\Projects\103_5\103_5\bin\Debug\103_5.pdb
+c:\users\user\documents\visual studio 2015\Projects\103_5\103_5\obj\Debug\103_5.csprojResolveAssemblyReference.cache
+c:\users\user\documents\visual studio 2015\Projects\103_5\103_5\obj\Debug\_103_5.Form1.resources
+c:\users\user\documents\visual studio 2015\Projects\103_5\103_5\obj\Debug\_103_5.Properties.Resources.resources
+c:\users\user\documents\visual studio 2015\Projects\103_5\103_5\obj\Debug\103_5.csproj.GenerateResource.Cache
+c:\users\user\documents\visual studio 2015\Projects\103_5\103_5\obj\Debug\103_5.exe
+c:\users\user\documents\visual studio 2015\Projects\103_5\103_5\obj\Debug\103_5.pdb
+D:\工科賽\工科解題\103\103_5\103_5\bin\Debug\103_5.exe.config
+D:\工科賽\工科解題\103\103_5\103_5\obj\Debug\103_5.exe
+D:\工科賽\工科解題\103\103_5\103_5\obj\Debug\103_5.pdb
+D:\工科賽\工科解題\103\103_5\103_5\bin\Debug\103_5.exe
+D:\工科賽\工科解題\103\103_5\103_5\bin\Debug\103_5.pdb
+D:\工科賽\工科解題\103\103_5\103_5\obj\Debug\103_5.csprojResolveAssemblyReference.cache
+D:\工科賽\工科解題\103\103_5\103_5\obj\Debug\_103_5.Form1.resources
+D:\工科賽\工科解題\103\103_5\103_5\obj\Debug\_103_5.Properties.Resources.resources
+D:\工科賽\工科解題\103\103_5\103_5\obj\Debug\103_5.csproj.GenerateResource.Cache

@@ -1,0 +1,39 @@
+C:\Users\user\AppData\Local\Temporary Projects\最小成本\bin\Debug\最小成本.exe
+C:\Users\user\AppData\Local\Temporary Projects\最小成本\bin\Debug\最小成本.pdb
+C:\Users\user\AppData\Local\Temporary Projects\最小成本\bin\Debug\最小成本.xml
+C:\Users\user\AppData\Local\Temporary Projects\最小成本\obj\x86\Debug\最小成本.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\最小成本\obj\x86\Debug\最小成本.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\最小成本\obj\x86\Debug\最小成本.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\最小成本\obj\x86\Debug\最小成本.exe
+C:\Users\user\AppData\Local\Temporary Projects\最小成本\obj\x86\Debug\最小成本.xml
+C:\Users\user\AppData\Local\Temporary Projects\最小成本\obj\x86\Debug\最小成本.pdb
+E:\工科\102\最小成本\最小成本\obj\x86\Debug\最小成本.exe
+E:\工科\102\最小成本\最小成本\obj\x86\Debug\最小成本.xml
+E:\工科\102\最小成本\最小成本\obj\x86\Debug\最小成本.pdb
+E:\工科\102\最小成本\最小成本\bin\Debug\最小成本.exe
+E:\工科\102\最小成本\最小成本\bin\Debug\最小成本.pdb
+E:\工科\102\最小成本\最小成本\bin\Debug\最小成本.xml
+E:\工科\102\最小成本\最小成本\obj\x86\Debug\最小成本.Form1.resources
+E:\工科\102\最小成本\最小成本\obj\x86\Debug\最小成本.Resources.resources
+E:\工科\102\最小成本\最小成本\obj\x86\Debug\最小成本.vbproj.GenerateResource.Cache
+C:\Users\user\Desktop\最小成本\最小成本\obj\x86\Debug\最小成本.exe
+C:\Users\user\Desktop\最小成本\最小成本\obj\x86\Debug\最小成本.xml
+C:\Users\user\Desktop\最小成本\最小成本\obj\x86\Debug\最小成本.pdb
+C:\Users\user\Desktop\最小成本\最小成本\bin\Debug\最小成本.exe
+C:\Users\user\Desktop\最小成本\最小成本\bin\Debug\最小成本.pdb
+C:\Users\user\Desktop\最小成本\最小成本\bin\Debug\最小成本.xml
+C:\Users\user\Desktop\最小成本\最小成本\obj\x86\Debug\最小成本.Form1.resources
+C:\Users\user\Desktop\最小成本\最小成本\obj\x86\Debug\最小成本.Resources.resources
+C:\Users\user\Desktop\最小成本\最小成本\obj\x86\Debug\最小成本.vbproj.GenerateResource.Cache
+I:\工科\102\最小成本\最小成本\obj\x86\Debug\最小成本.exe
+I:\工科\102\最小成本\最小成本\obj\x86\Debug\最小成本.xml
+I:\工科\102\最小成本\最小成本\obj\x86\Debug\最小成本.pdb
+I:\工科\102\最小成本\最小成本\bin\Debug\最小成本.exe
+I:\工科\102\最小成本\最小成本\bin\Debug\最小成本.pdb
+I:\工科\102\最小成本\最小成本\bin\Debug\最小成本.xml
+I:\工科\102\最小成本\最小成本\obj\x86\Debug\最小成本.Form1.resources
+I:\工科\102\最小成本\最小成本\obj\x86\Debug\最小成本.Resources.resources
+I:\工科\102\最小成本\最小成本\obj\x86\Debug\最小成本.vbproj.GenerateResource.Cache
+F:\工科\102\最小成本\最小成本\obj\x86\Debug\最小成本.exe
+F:\工科\102\最小成本\最小成本\obj\x86\Debug\最小成本.xml
+F:\工科\102\最小成本\最小成本\obj\x86\Debug\最小成本.pdb

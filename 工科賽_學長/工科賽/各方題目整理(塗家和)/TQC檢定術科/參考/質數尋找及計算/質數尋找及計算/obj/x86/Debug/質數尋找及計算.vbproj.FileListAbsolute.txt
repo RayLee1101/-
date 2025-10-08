@@ -1,0 +1,12 @@
+C:\Users\user\AppData\Local\Temporary Projects\質數尋找及計算\bin\Debug\質數尋找及計算.exe
+C:\Users\user\AppData\Local\Temporary Projects\質數尋找及計算\bin\Debug\質數尋找及計算.pdb
+C:\Users\user\AppData\Local\Temporary Projects\質數尋找及計算\bin\Debug\質數尋找及計算.xml
+C:\Users\user\AppData\Local\Temporary Projects\質數尋找及計算\obj\x86\Debug\質數尋找及計算.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\質數尋找及計算\obj\x86\Debug\質數尋找及計算.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\質數尋找及計算\obj\x86\Debug\質數尋找及計算.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\質數尋找及計算\obj\x86\Debug\質數尋找及計算.exe
+C:\Users\user\AppData\Local\Temporary Projects\質數尋找及計算\obj\x86\Debug\質數尋找及計算.xml
+C:\Users\user\AppData\Local\Temporary Projects\質數尋找及計算\obj\x86\Debug\質數尋找及計算.pdb
+G:\TQC術科\參考\質數尋找及計算\質數尋找及計算\obj\x86\Debug\質數尋找及計算.exe
+G:\TQC術科\參考\質數尋找及計算\質數尋找及計算\obj\x86\Debug\質數尋找及計算.xml
+G:\TQC術科\參考\質數尋找及計算\質數尋找及計算\obj\x86\Debug\質數尋找及計算.pdb

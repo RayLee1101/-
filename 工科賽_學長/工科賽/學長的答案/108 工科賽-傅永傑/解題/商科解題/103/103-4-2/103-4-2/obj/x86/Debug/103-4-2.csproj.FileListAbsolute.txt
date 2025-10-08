@@ -1,0 +1,9 @@
+C:\Users\user\Documents\Visual Studio 2010\Projects\103-4-2\103-4-2\bin\Debug\103-4-2.exe
+C:\Users\user\Documents\Visual Studio 2010\Projects\103-4-2\103-4-2\bin\Debug\103-4-2.pdb
+C:\Users\user\Documents\Visual Studio 2010\Projects\103-4-2\103-4-2\obj\x86\Debug\_103_4_2.Form1.resources
+C:\Users\user\Documents\Visual Studio 2010\Projects\103-4-2\103-4-2\obj\x86\Debug\_103_4_2.Properties.Resources.resources
+C:\Users\user\Documents\Visual Studio 2010\Projects\103-4-2\103-4-2\obj\x86\Debug\103-4-2.csproj.GenerateResource.Cache
+C:\Users\user\Documents\Visual Studio 2010\Projects\103-4-2\103-4-2\obj\x86\Debug\103-4-2.exe
+C:\Users\user\Documents\Visual Studio 2010\Projects\103-4-2\103-4-2\obj\x86\Debug\103-4-2.pdb
+G:\工科賽\103-4-2\103-4-2\obj\x86\Debug\103-4-2.exe
+G:\工科賽\103-4-2\103-4-2\obj\x86\Debug\103-4-2.pdb

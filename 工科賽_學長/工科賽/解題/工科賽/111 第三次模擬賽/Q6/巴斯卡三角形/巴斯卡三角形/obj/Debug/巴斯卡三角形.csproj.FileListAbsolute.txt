@@ -1,0 +1,7 @@
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q6\巴斯卡三角形\巴斯卡三角形\bin\Debug\巴斯卡三角形.exe.config
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q6\巴斯卡三角形\巴斯卡三角形\bin\Debug\巴斯卡三角形.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q6\巴斯卡三角形\巴斯卡三角形\bin\Debug\巴斯卡三角形.pdb
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q6\巴斯卡三角形\巴斯卡三角形\obj\Debug\巴斯卡三角形.csproj.AssemblyReference.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q6\巴斯卡三角形\巴斯卡三角形\obj\Debug\巴斯卡三角形.csproj.CoreCompileInputs.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q6\巴斯卡三角形\巴斯卡三角形\obj\Debug\巴斯卡三角形.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q6\巴斯卡三角形\巴斯卡三角形\obj\Debug\巴斯卡三角形.pdb

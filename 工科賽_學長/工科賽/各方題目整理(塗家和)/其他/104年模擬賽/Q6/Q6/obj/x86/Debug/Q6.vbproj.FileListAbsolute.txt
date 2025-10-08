@@ -1,0 +1,18 @@
+C:\Users\user\AppData\Local\Temporary Projects\Q6\bin\Debug\Q6.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q6\bin\Debug\Q6.pdb
+C:\Users\user\AppData\Local\Temporary Projects\Q6\bin\Debug\Q6.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q6\obj\x86\Debug\Q6.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\Q6\obj\x86\Debug\Q6.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\Q6\obj\x86\Debug\Q6.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\Q6\obj\x86\Debug\Q6.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q6\obj\x86\Debug\Q6.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q6\obj\x86\Debug\Q6.pdb
+C:\Users\user\Desktop\104年模擬賽\Q6\Q6\obj\x86\Debug\Q6.exe
+C:\Users\user\Desktop\104年模擬賽\Q6\Q6\obj\x86\Debug\Q6.xml
+C:\Users\user\Desktop\104年模擬賽\Q6\Q6\obj\x86\Debug\Q6.pdb
+C:\Users\user\Desktop\104年模擬賽\Q6\Q6\bin\Debug\Q6.exe
+C:\Users\user\Desktop\104年模擬賽\Q6\Q6\bin\Debug\Q6.pdb
+C:\Users\user\Desktop\104年模擬賽\Q6\Q6\bin\Debug\Q6.xml
+C:\Users\user\Desktop\104年模擬賽\Q6\Q6\obj\x86\Debug\Q6.Form1.resources
+C:\Users\user\Desktop\104年模擬賽\Q6\Q6\obj\x86\Debug\Q6.Resources.resources
+C:\Users\user\Desktop\104年模擬賽\Q6\Q6\obj\x86\Debug\Q6.vbproj.GenerateResource.Cache

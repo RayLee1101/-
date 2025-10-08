@@ -1,0 +1,12 @@
+C:\Users\user\AppData\Local\Temporary Projects\直印\bin\Debug\直印.exe
+C:\Users\user\AppData\Local\Temporary Projects\直印\bin\Debug\直印.pdb
+C:\Users\user\AppData\Local\Temporary Projects\直印\bin\Debug\直印.xml
+C:\Users\user\AppData\Local\Temporary Projects\直印\obj\x86\Debug\直印.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\直印\obj\x86\Debug\直印.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\直印\obj\x86\Debug\直印.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\直印\obj\x86\Debug\直印.exe
+C:\Users\user\AppData\Local\Temporary Projects\直印\obj\x86\Debug\直印.xml
+C:\Users\user\AppData\Local\Temporary Projects\直印\obj\x86\Debug\直印.pdb
+G:\TQC術科\參考\直印\直印\obj\x86\Debug\直印.exe
+G:\TQC術科\參考\直印\直印\obj\x86\Debug\直印.xml
+G:\TQC術科\參考\直印\直印\obj\x86\Debug\直印.pdb

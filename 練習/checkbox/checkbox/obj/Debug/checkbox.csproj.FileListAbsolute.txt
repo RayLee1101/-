@@ -1,0 +1,10 @@
+C:\Users\rayle\OneDrive\桌面\C#\checkbox\checkbox\bin\Debug\checkbox.exe.config
+C:\Users\rayle\OneDrive\桌面\C#\checkbox\checkbox\bin\Debug\checkbox.exe
+C:\Users\rayle\OneDrive\桌面\C#\checkbox\checkbox\bin\Debug\checkbox.pdb
+C:\Users\rayle\OneDrive\桌面\C#\checkbox\checkbox\obj\Debug\checkbox.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\C#\checkbox\checkbox\obj\Debug\checkbox.Form1.resources
+C:\Users\rayle\OneDrive\桌面\C#\checkbox\checkbox\obj\Debug\checkbox.Properties.Resources.resources
+C:\Users\rayle\OneDrive\桌面\C#\checkbox\checkbox\obj\Debug\checkbox.csproj.GenerateResource.cache
+C:\Users\rayle\OneDrive\桌面\C#\checkbox\checkbox\obj\Debug\checkbox.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\C#\checkbox\checkbox\obj\Debug\checkbox.exe
+C:\Users\rayle\OneDrive\桌面\C#\checkbox\checkbox\obj\Debug\checkbox.pdb

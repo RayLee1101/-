@@ -1,0 +1,7 @@
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q5\求陣列的子陣列之和的最大值\求陣列的子陣列之和的最大值\bin\Debug\求陣列的子陣列之和的最大值.exe.config
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q5\求陣列的子陣列之和的最大值\求陣列的子陣列之和的最大值\bin\Debug\求陣列的子陣列之和的最大值.exe
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q5\求陣列的子陣列之和的最大值\求陣列的子陣列之和的最大值\bin\Debug\求陣列的子陣列之和的最大值.pdb
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q5\求陣列的子陣列之和的最大值\求陣列的子陣列之和的最大值\obj\Debug\求陣列的子陣列之和的最大值.csproj.AssemblyReference.cache
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q5\求陣列的子陣列之和的最大值\求陣列的子陣列之和的最大值\obj\Debug\求陣列的子陣列之和的最大值.csproj.CoreCompileInputs.cache
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q5\求陣列的子陣列之和的最大值\求陣列的子陣列之和的最大值\obj\Debug\求陣列的子陣列之和的最大值.exe
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q5\求陣列的子陣列之和的最大值\求陣列的子陣列之和的最大值\obj\Debug\求陣列的子陣列之和的最大值.pdb

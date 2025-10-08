@@ -1,0 +1,7 @@
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q5\二元搜尋樹的前序表示\二元搜尋樹的前序表示\bin\Debug\二元搜尋樹的前序表示.exe.config
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q5\二元搜尋樹的前序表示\二元搜尋樹的前序表示\bin\Debug\二元搜尋樹的前序表示.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q5\二元搜尋樹的前序表示\二元搜尋樹的前序表示\bin\Debug\二元搜尋樹的前序表示.pdb
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q5\二元搜尋樹的前序表示\二元搜尋樹的前序表示\obj\Debug\二元搜尋樹的前序表示.csproj.AssemblyReference.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q5\二元搜尋樹的前序表示\二元搜尋樹的前序表示\obj\Debug\二元搜尋樹的前序表示.csproj.CoreCompileInputs.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q5\二元搜尋樹的前序表示\二元搜尋樹的前序表示\obj\Debug\二元搜尋樹的前序表示.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q5\二元搜尋樹的前序表示\二元搜尋樹的前序表示\obj\Debug\二元搜尋樹的前序表示.pdb

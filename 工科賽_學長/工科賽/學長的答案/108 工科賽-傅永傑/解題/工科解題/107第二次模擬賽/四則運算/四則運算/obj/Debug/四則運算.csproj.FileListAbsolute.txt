@@ -1,0 +1,9 @@
+D:\工科賽\解題\工科解題\107第二次模擬賽\四則運算\四則運算\bin\Debug\四則運算.exe.config
+D:\工科賽\解題\工科解題\107第二次模擬賽\四則運算\四則運算\bin\Debug\四則運算.exe
+D:\工科賽\解題\工科解題\107第二次模擬賽\四則運算\四則運算\bin\Debug\四則運算.pdb
+D:\工科賽\解題\工科解題\107第二次模擬賽\四則運算\四則運算\obj\Debug\四則運算.csprojResolveAssemblyReference.cache
+D:\工科賽\解題\工科解題\107第二次模擬賽\四則運算\四則運算\obj\Debug\四則運算.Form1.resources
+D:\工科賽\解題\工科解題\107第二次模擬賽\四則運算\四則運算\obj\Debug\四則運算.Properties.Resources.resources
+D:\工科賽\解題\工科解題\107第二次模擬賽\四則運算\四則運算\obj\Debug\四則運算.csproj.GenerateResource.Cache
+D:\工科賽\解題\工科解題\107第二次模擬賽\四則運算\四則運算\obj\Debug\四則運算.exe
+D:\工科賽\解題\工科解題\107第二次模擬賽\四則運算\四則運算\obj\Debug\四則運算.pdb

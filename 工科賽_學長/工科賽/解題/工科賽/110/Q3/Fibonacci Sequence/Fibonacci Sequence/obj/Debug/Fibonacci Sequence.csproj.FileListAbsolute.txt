@@ -1,0 +1,7 @@
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q3\Fibonacci Sequence\Fibonacci Sequence\bin\Debug\Fibonacci Sequence.exe.config
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q3\Fibonacci Sequence\Fibonacci Sequence\bin\Debug\Fibonacci Sequence.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q3\Fibonacci Sequence\Fibonacci Sequence\bin\Debug\Fibonacci Sequence.pdb
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q3\Fibonacci Sequence\Fibonacci Sequence\obj\Debug\Fibonacci Sequence.csproj.AssemblyReference.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q3\Fibonacci Sequence\Fibonacci Sequence\obj\Debug\Fibonacci Sequence.csproj.CoreCompileInputs.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q3\Fibonacci Sequence\Fibonacci Sequence\obj\Debug\Fibonacci Sequence.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q3\Fibonacci Sequence\Fibonacci Sequence\obj\Debug\Fibonacci Sequence.pdb

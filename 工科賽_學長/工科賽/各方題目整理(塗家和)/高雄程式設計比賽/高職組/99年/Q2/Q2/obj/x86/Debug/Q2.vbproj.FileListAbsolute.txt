@@ -1,0 +1,11 @@
+C:\Users\user\AppData\Local\Temporary Projects\Q2\bin\Debug\Q2.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q2\bin\Debug\Q2.pdb
+C:\Users\user\AppData\Local\Temporary Projects\Q2\bin\Debug\Q2.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q2\obj\x86\Debug\Q2.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\Q2\obj\x86\Debug\Q2.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\Q2\obj\x86\Debug\Q2.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q2\obj\x86\Debug\Q2.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q2\obj\x86\Debug\Q2.pdb
+E:\高雄程式設計比賽\程式\99年\Q2\Q2\obj\x86\Debug\Q2.exe
+E:\高雄程式設計比賽\程式\99年\Q2\Q2\obj\x86\Debug\Q2.xml
+E:\高雄程式設計比賽\程式\99年\Q2\Q2\obj\x86\Debug\Q2.pdb

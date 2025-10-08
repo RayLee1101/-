@@ -1,0 +1,7 @@
+C:\Users\Ann\Desktop\工科賽-程式設計\工科賽程式設計作答檔\108\廖廷安_Contest\廖廷安_Q5\廖廷安_Q5\bin\Debug\廖廷安_Q5.exe.config
+C:\Users\Ann\Desktop\工科賽-程式設計\工科賽程式設計作答檔\108\廖廷安_Contest\廖廷安_Q5\廖廷安_Q5\bin\Debug\廖廷安_Q5.exe
+C:\Users\Ann\Desktop\工科賽-程式設計\工科賽程式設計作答檔\108\廖廷安_Contest\廖廷安_Q5\廖廷安_Q5\bin\Debug\廖廷安_Q5.pdb
+C:\Users\Ann\Desktop\工科賽-程式設計\工科賽程式設計作答檔\108\廖廷安_Contest\廖廷安_Q5\廖廷安_Q5\obj\Debug\廖廷安_Q5.csprojAssemblyReference.cache
+C:\Users\Ann\Desktop\工科賽-程式設計\工科賽程式設計作答檔\108\廖廷安_Contest\廖廷安_Q5\廖廷安_Q5\obj\Debug\廖廷安_Q5.csproj.CoreCompileInputs.cache
+C:\Users\Ann\Desktop\工科賽-程式設計\工科賽程式設計作答檔\108\廖廷安_Contest\廖廷安_Q5\廖廷安_Q5\obj\Debug\廖廷安_Q5.exe
+C:\Users\Ann\Desktop\工科賽-程式設計\工科賽程式設計作答檔\108\廖廷安_Contest\廖廷安_Q5\廖廷安_Q5\obj\Debug\廖廷安_Q5.pdb

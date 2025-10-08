@@ -1,0 +1,18 @@
+C:\Users\STDA\AppData\Local\Temporary Projects\p42\bin\Debug\p42.exe
+C:\Users\STDA\AppData\Local\Temporary Projects\p42\bin\Debug\p42.pdb
+C:\Users\STDA\AppData\Local\Temporary Projects\p42\bin\Debug\p42.xml
+C:\Users\STDA\AppData\Local\Temporary Projects\p42\obj\x86\Debug\p42.Form1.resources
+C:\Users\STDA\AppData\Local\Temporary Projects\p42\obj\x86\Debug\p42.Resources.resources
+C:\Users\STDA\AppData\Local\Temporary Projects\p42\obj\x86\Debug\p42.vbproj.GenerateResource.Cache
+C:\Users\STDA\AppData\Local\Temporary Projects\p42\obj\x86\Debug\p42.exe
+C:\Users\STDA\AppData\Local\Temporary Projects\p42\obj\x86\Debug\p42.xml
+C:\Users\STDA\AppData\Local\Temporary Projects\p42\obj\x86\Debug\p42.pdb
+C:\測試輸入檔\Problem4\2\p42\p42\obj\x86\Debug\p42.exe
+C:\測試輸入檔\Problem4\2\p42\p42\obj\x86\Debug\p42.xml
+C:\測試輸入檔\Problem4\2\p42\p42\obj\x86\Debug\p42.pdb
+C:\測試輸入檔\Problem4\2\p42\p42\bin\Debug\p42.exe
+C:\測試輸入檔\Problem4\2\p42\p42\bin\Debug\p42.pdb
+C:\測試輸入檔\Problem4\2\p42\p42\bin\Debug\p42.xml
+C:\測試輸入檔\Problem4\2\p42\p42\obj\x86\Debug\p42.Form1.resources
+C:\測試輸入檔\Problem4\2\p42\p42\obj\x86\Debug\p42.Resources.resources
+C:\測試輸入檔\Problem4\2\p42\p42\obj\x86\Debug\p42.vbproj.GenerateResource.Cache

@@ -1,0 +1,9 @@
+C:\Users\user\Desktop\隨機漫步\隨機漫步\bin\Debug\隨機漫步.exe
+C:\Users\user\Desktop\隨機漫步\隨機漫步\bin\Debug\隨機漫步.pdb
+C:\Users\user\Desktop\隨機漫步\隨機漫步\bin\Debug\隨機漫步.xml
+C:\Users\user\Desktop\隨機漫步\隨機漫步\obj\x86\Debug\隨機漫步.Form1.resources
+C:\Users\user\Desktop\隨機漫步\隨機漫步\obj\x86\Debug\隨機漫步.Resources.resources
+C:\Users\user\Desktop\隨機漫步\隨機漫步\obj\x86\Debug\隨機漫步.vbproj.GenerateResource.Cache
+C:\Users\user\Desktop\隨機漫步\隨機漫步\obj\x86\Debug\隨機漫步.exe
+C:\Users\user\Desktop\隨機漫步\隨機漫步\obj\x86\Debug\隨機漫步.xml
+C:\Users\user\Desktop\隨機漫步\隨機漫步\obj\x86\Debug\隨機漫步.pdb

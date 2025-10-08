@@ -1,0 +1,10 @@
+D:\高中三年\工科賽-程式設計\工科賽程式設計作答檔\100\Q6\Q6\bin\Debug\Q6.exe.config
+D:\高中三年\工科賽-程式設計\工科賽程式設計作答檔\100\Q6\Q6\bin\Debug\Q6.exe
+D:\高中三年\工科賽-程式設計\工科賽程式設計作答檔\100\Q6\Q6\bin\Debug\Q6.pdb
+D:\高中三年\工科賽-程式設計\工科賽程式設計作答檔\100\Q6\Q6\obj\Debug\Q6.csproj.AssemblyReference.cache
+D:\高中三年\工科賽-程式設計\工科賽程式設計作答檔\100\Q6\Q6\obj\Debug\Q6.Form1.resources
+D:\高中三年\工科賽-程式設計\工科賽程式設計作答檔\100\Q6\Q6\obj\Debug\Q6.Properties.Resources.resources
+D:\高中三年\工科賽-程式設計\工科賽程式設計作答檔\100\Q6\Q6\obj\Debug\Q6.csproj.GenerateResource.cache
+D:\高中三年\工科賽-程式設計\工科賽程式設計作答檔\100\Q6\Q6\obj\Debug\Q6.csproj.CoreCompileInputs.cache
+D:\高中三年\工科賽-程式設計\工科賽程式設計作答檔\100\Q6\Q6\obj\Debug\Q6.exe
+D:\高中三年\工科賽-程式設計\工科賽程式設計作答檔\100\Q6\Q6\obj\Debug\Q6.pdb

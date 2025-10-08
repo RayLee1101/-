@@ -1,0 +1,9 @@
+C:\測試輸入檔\Problem2\2\p22\p22\bin\Debug\p22.exe
+C:\測試輸入檔\Problem2\2\p22\p22\bin\Debug\p22.pdb
+C:\測試輸入檔\Problem2\2\p22\p22\bin\Debug\p22.xml
+C:\測試輸入檔\Problem2\2\p22\p22\obj\x86\Debug\p22.Form1.resources
+C:\測試輸入檔\Problem2\2\p22\p22\obj\x86\Debug\p22.Resources.resources
+C:\測試輸入檔\Problem2\2\p22\p22\obj\x86\Debug\p22.vbproj.GenerateResource.Cache
+C:\測試輸入檔\Problem2\2\p22\p22\obj\x86\Debug\p22.exe
+C:\測試輸入檔\Problem2\2\p22\p22\obj\x86\Debug\p22.xml
+C:\測試輸入檔\Problem2\2\p22\p22\obj\x86\Debug\p22.pdb

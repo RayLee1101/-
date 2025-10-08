@@ -1,0 +1,9 @@
+c:\users\user\documents\visual studio 2015\Projects\107_5\107_5\bin\Debug\107_5.exe.config
+c:\users\user\documents\visual studio 2015\Projects\107_5\107_5\bin\Debug\107_5.exe
+c:\users\user\documents\visual studio 2015\Projects\107_5\107_5\bin\Debug\107_5.pdb
+c:\users\user\documents\visual studio 2015\Projects\107_5\107_5\obj\Debug\107_5.csprojResolveAssemblyReference.cache
+c:\users\user\documents\visual studio 2015\Projects\107_5\107_5\obj\Debug\107_5.exe
+c:\users\user\documents\visual studio 2015\Projects\107_5\107_5\obj\Debug\107_5.pdb
+D:\工科賽\工科解題\107\107_5\107_5\bin\Debug\107_5.exe.config
+D:\工科賽\工科解題\107\107_5\107_5\obj\Debug\107_5.exe
+D:\工科賽\工科解題\107\107_5\107_5\obj\Debug\107_5.pdb

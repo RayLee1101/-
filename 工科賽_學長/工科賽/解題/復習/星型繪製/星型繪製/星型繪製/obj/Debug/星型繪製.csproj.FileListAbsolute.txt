@@ -1,0 +1,10 @@
+\\Mac\Home\Desktop\工科賽\解題\復習\星型繪製\星型繪製\星型繪製\bin\Debug\星型繪製.exe.config
+\\Mac\Home\Desktop\工科賽\解題\復習\星型繪製\星型繪製\星型繪製\bin\Debug\星型繪製.exe
+\\Mac\Home\Desktop\工科賽\解題\復習\星型繪製\星型繪製\星型繪製\bin\Debug\星型繪製.pdb
+\\Mac\Home\Desktop\工科賽\解題\復習\星型繪製\星型繪製\星型繪製\obj\Debug\星型繪製.csproj.AssemblyReference.cache
+\\Mac\Home\Desktop\工科賽\解題\復習\星型繪製\星型繪製\星型繪製\obj\Debug\星型繪製.Form1.resources
+\\Mac\Home\Desktop\工科賽\解題\復習\星型繪製\星型繪製\星型繪製\obj\Debug\星型繪製.Properties.Resources.resources
+\\Mac\Home\Desktop\工科賽\解題\復習\星型繪製\星型繪製\星型繪製\obj\Debug\星型繪製.csproj.GenerateResource.cache
+\\Mac\Home\Desktop\工科賽\解題\復習\星型繪製\星型繪製\星型繪製\obj\Debug\星型繪製.csproj.CoreCompileInputs.cache
+\\Mac\Home\Desktop\工科賽\解題\復習\星型繪製\星型繪製\星型繪製\obj\Debug\星型繪製.exe
+\\Mac\Home\Desktop\工科賽\解題\復習\星型繪製\星型繪製\星型繪製\obj\Debug\星型繪製.pdb

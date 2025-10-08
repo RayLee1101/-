@@ -1,0 +1,7 @@
+C:\Users\a1596\Desktop\Engineering-competition\商科賽\102\Problem 1\Q2\樂透\樂透\bin\Debug\樂透.exe.config
+C:\Users\a1596\Desktop\Engineering-competition\商科賽\102\Problem 1\Q2\樂透\樂透\bin\Debug\樂透.exe
+C:\Users\a1596\Desktop\Engineering-competition\商科賽\102\Problem 1\Q2\樂透\樂透\bin\Debug\樂透.pdb
+C:\Users\a1596\Desktop\Engineering-competition\商科賽\102\Problem 1\Q2\樂透\樂透\obj\Debug\樂透.csproj.AssemblyReference.cache
+C:\Users\a1596\Desktop\Engineering-competition\商科賽\102\Problem 1\Q2\樂透\樂透\obj\Debug\樂透.csproj.CoreCompileInputs.cache
+C:\Users\a1596\Desktop\Engineering-competition\商科賽\102\Problem 1\Q2\樂透\樂透\obj\Debug\樂透.exe
+C:\Users\a1596\Desktop\Engineering-competition\商科賽\102\Problem 1\Q2\樂透\樂透\obj\Debug\樂透.pdb

@@ -1,0 +1,9 @@
+C:\Users\Gui\Dropbox\AlgoritmoDeBuscaTurbo\AlgoritmoDeBuscaTurbo\AlgoritmoDeBuscaTurbo\bin\Debug\AlgoritmoDeBuscaTurbo.exe.config
+C:\Users\Gui\Dropbox\AlgoritmoDeBuscaTurbo\AlgoritmoDeBuscaTurbo\AlgoritmoDeBuscaTurbo\bin\Debug\AlgoritmoDeBuscaTurbo.exe
+C:\Users\Gui\Dropbox\AlgoritmoDeBuscaTurbo\AlgoritmoDeBuscaTurbo\AlgoritmoDeBuscaTurbo\bin\Debug\AlgoritmoDeBuscaTurbo.pdb
+C:\Users\Gui\Dropbox\AlgoritmoDeBuscaTurbo\AlgoritmoDeBuscaTurbo\AlgoritmoDeBuscaTurbo\obj\Debug\AlgoritmoDeBuscaTurbo.csprojResolveAssemblyReference.cache
+C:\Users\Gui\Dropbox\AlgoritmoDeBuscaTurbo\AlgoritmoDeBuscaTurbo\AlgoritmoDeBuscaTurbo\obj\Debug\AlgoritmoDeBuscaTurbo.exe
+C:\Users\Gui\Dropbox\AlgoritmoDeBuscaTurbo\AlgoritmoDeBuscaTurbo\AlgoritmoDeBuscaTurbo\obj\Debug\AlgoritmoDeBuscaTurbo.pdb
+D:\工科賽\找尋解答\8-Puzzle-Search-Problem-BFS-DFS-master\AlgoritmoDeBuscaTurbo\bin\Debug\AlgoritmoDeBuscaTurbo.exe.config
+D:\工科賽\找尋解答\8-Puzzle-Search-Problem-BFS-DFS-master\AlgoritmoDeBuscaTurbo\obj\Debug\AlgoritmoDeBuscaTurbo.exe
+D:\工科賽\找尋解答\8-Puzzle-Search-Problem-BFS-DFS-master\AlgoritmoDeBuscaTurbo\obj\Debug\AlgoritmoDeBuscaTurbo.pdb

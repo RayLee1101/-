@@ -1,0 +1,22 @@
+D:\商科技藝競賽歷屆試題(塗家和)\96\Problem 1 最長遞增子序列\Problem 1 最長遞增子序列\bin\Debug\Problem 1 最長遞增子序列.exe
+D:\商科技藝競賽歷屆試題(塗家和)\96\Problem 1 最長遞增子序列\Problem 1 最長遞增子序列\bin\Debug\Problem 1 最長遞增子序列.pdb
+D:\商科技藝競賽歷屆試題(塗家和)\96\Problem 1 最長遞增子序列\Problem 1 最長遞增子序列\bin\Debug\Problem 1 最長遞增子序列.xml
+D:\商科技藝競賽歷屆試題(塗家和)\96\Problem 1 最長遞增子序列\Problem 1 最長遞增子序列\obj\x86\Debug\Problem_1_最長遞增子序列.Form1.resources
+D:\商科技藝競賽歷屆試題(塗家和)\96\Problem 1 最長遞增子序列\Problem 1 最長遞增子序列\obj\x86\Debug\Problem_1_最長遞增子序列.Resources.resources
+D:\商科技藝競賽歷屆試題(塗家和)\96\Problem 1 最長遞增子序列\Problem 1 最長遞增子序列\obj\x86\Debug\Problem 1 最長遞增子序列.vbproj.GenerateResource.Cache
+D:\商科技藝競賽歷屆試題(塗家和)\96\Problem 1 最長遞增子序列\Problem 1 最長遞增子序列\obj\x86\Debug\Problem 1 最長遞增子序列.exe
+D:\商科技藝競賽歷屆試題(塗家和)\96\Problem 1 最長遞增子序列\Problem 1 最長遞增子序列\obj\x86\Debug\Problem 1 最長遞增子序列.xml
+D:\商科技藝競賽歷屆試題(塗家和)\96\Problem 1 最長遞增子序列\Problem 1 最長遞增子序列\obj\x86\Debug\Problem 1 最長遞增子序列.pdb
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem 1 最長遞增子序列\Problem 1 最長遞增子序列\obj\x86\Debug\Problem 1 最長遞增子序列.exe
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem 1 最長遞增子序列\Problem 1 最長遞增子序列\obj\x86\Debug\Problem 1 最長遞增子序列.xml
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem 1 最長遞增子序列\Problem 1 最長遞增子序列\obj\x86\Debug\Problem 1 最長遞增子序列.pdb
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem 1 最長遞增子序列\Problem 1 最長遞增子序列\bin\Debug\Problem 1 最長遞增子序列.exe
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem 1 最長遞增子序列\Problem 1 最長遞增子序列\bin\Debug\Problem 1 最長遞增子序列.pdb
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem 1 最長遞增子序列\Problem 1 最長遞增子序列\bin\Debug\Problem 1 最長遞增子序列.xml
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem 1 最長遞增子序列\Problem 1 最長遞增子序列\obj\x86\Debug\Problem 1 最長遞增子序列.vbprojResolveAssemblyReference.cache
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem 1 最長遞增子序列\Problem 1 最長遞增子序列\obj\x86\Debug\Problem_1_最長遞增子序列.Form1.resources
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem 1 最長遞增子序列\Problem 1 最長遞增子序列\obj\x86\Debug\Problem_1_最長遞增子序列.Resources.resources
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem 1 最長遞增子序列\Problem 1 最長遞增子序列\obj\x86\Debug\Problem 1 最長遞增子序列.vbproj.GenerateResource.Cache
+F:\商科技藝競賽歷屆試題(塗家和)\96\Problem 1 最長遞增子序列\Problem 1 最長遞增子序列\obj\x86\Debug\Problem 1 最長遞增子序列.exe
+F:\商科技藝競賽歷屆試題(塗家和)\96\Problem 1 最長遞增子序列\Problem 1 最長遞增子序列\obj\x86\Debug\Problem 1 最長遞增子序列.xml
+F:\商科技藝競賽歷屆試題(塗家和)\96\Problem 1 最長遞增子序列\Problem 1 最長遞增子序列\obj\x86\Debug\Problem 1 最長遞增子序列.pdb

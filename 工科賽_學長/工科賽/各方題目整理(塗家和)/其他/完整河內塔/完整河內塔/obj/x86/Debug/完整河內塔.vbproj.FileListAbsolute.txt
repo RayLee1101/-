@@ -1,0 +1,21 @@
+C:\Users\user\AppData\Local\Temporary Projects\完整河內塔\bin\Debug\完整河內塔.exe
+C:\Users\user\AppData\Local\Temporary Projects\完整河內塔\bin\Debug\完整河內塔.pdb
+C:\Users\user\AppData\Local\Temporary Projects\完整河內塔\bin\Debug\完整河內塔.xml
+C:\Users\user\AppData\Local\Temporary Projects\完整河內塔\obj\x86\Debug\完整河內塔.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\完整河內塔\obj\x86\Debug\完整河內塔.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\完整河內塔\obj\x86\Debug\完整河內塔.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\完整河內塔\obj\x86\Debug\完整河內塔.exe
+C:\Users\user\AppData\Local\Temporary Projects\完整河內塔\obj\x86\Debug\完整河內塔.xml
+C:\Users\user\AppData\Local\Temporary Projects\完整河內塔\obj\x86\Debug\完整河內塔.pdb
+C:\Users\user\Desktop\完整河內塔\完整河內塔\obj\x86\Debug\完整河內塔.exe
+C:\Users\user\Desktop\完整河內塔\完整河內塔\obj\x86\Debug\完整河內塔.xml
+C:\Users\user\Desktop\完整河內塔\完整河內塔\obj\x86\Debug\完整河內塔.pdb
+C:\Users\user\Desktop\完整河內塔\完整河內塔\bin\Debug\完整河內塔.exe
+C:\Users\user\Desktop\完整河內塔\完整河內塔\bin\Debug\完整河內塔.pdb
+C:\Users\user\Desktop\完整河內塔\完整河內塔\bin\Debug\完整河內塔.xml
+C:\Users\user\Desktop\完整河內塔\完整河內塔\obj\x86\Debug\完整河內塔.Form1.resources
+C:\Users\user\Desktop\完整河內塔\完整河內塔\obj\x86\Debug\完整河內塔.Resources.resources
+C:\Users\user\Desktop\完整河內塔\完整河內塔\obj\x86\Debug\完整河內塔.vbproj.GenerateResource.Cache
+E:\工科賽準備歷史\其他\完整河內塔\完整河內塔\obj\x86\Debug\完整河內塔.exe
+E:\工科賽準備歷史\其他\完整河內塔\完整河內塔\obj\x86\Debug\完整河內塔.xml
+E:\工科賽準備歷史\其他\完整河內塔\完整河內塔\obj\x86\Debug\完整河內塔.pdb

@@ -1,0 +1,8 @@
+F:\麗山經典\Q8\Q8\bin\Debug\Q8.exe
+F:\麗山經典\Q8\Q8\bin\Debug\Q8.pdb
+F:\麗山經典\Q8\Q8\bin\Debug\Q8.xml
+F:\麗山經典\Q8\Q8\obj\x86\Debug\Q8.Resources.resources
+F:\麗山經典\Q8\Q8\obj\x86\Debug\Q8.vbproj.GenerateResource.Cache
+F:\麗山經典\Q8\Q8\obj\x86\Debug\Q8.exe
+F:\麗山經典\Q8\Q8\obj\x86\Debug\Q8.xml
+F:\麗山經典\Q8\Q8\obj\x86\Debug\Q8.pdb

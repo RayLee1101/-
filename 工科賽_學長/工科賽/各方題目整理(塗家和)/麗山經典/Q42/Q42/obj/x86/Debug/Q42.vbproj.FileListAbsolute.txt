@@ -1,0 +1,11 @@
+C:\Users\user\AppData\Local\Temporary Projects\Q42\bin\Debug\Q42.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q42\bin\Debug\Q42.pdb
+C:\Users\user\AppData\Local\Temporary Projects\Q42\bin\Debug\Q42.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q42\obj\x86\Debug\Q42.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\Q42\obj\x86\Debug\Q42.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\Q42\obj\x86\Debug\Q42.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q42\obj\x86\Debug\Q42.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q42\obj\x86\Debug\Q42.pdb
+F:\麗山經典\Q42\Q42\obj\x86\Debug\Q42.exe
+F:\麗山經典\Q42\Q42\obj\x86\Debug\Q42.xml
+F:\麗山經典\Q42\Q42\obj\x86\Debug\Q42.pdb

@@ -1,0 +1,12 @@
+C:\Users\STDA\Desktop\林鼎傑_Q6\林鼎傑_Q6\bin\Debug\林鼎傑_Q6.exe
+C:\Users\STDA\Desktop\林鼎傑_Q6\林鼎傑_Q6\bin\Debug\林鼎傑_Q6.pdb
+C:\Users\STDA\Desktop\林鼎傑_Q6\林鼎傑_Q6\bin\Debug\林鼎傑_Q6.xml
+C:\Users\STDA\Desktop\林鼎傑_Q6\林鼎傑_Q6\obj\x86\Debug\林鼎傑_Q6.Form1.resources
+C:\Users\STDA\Desktop\林鼎傑_Q6\林鼎傑_Q6\obj\x86\Debug\林鼎傑_Q6.Resources.resources
+C:\Users\STDA\Desktop\林鼎傑_Q6\林鼎傑_Q6\obj\x86\Debug\林鼎傑_Q6.vbproj.GenerateResource.Cache
+C:\Users\STDA\Desktop\林鼎傑_Q6\林鼎傑_Q6\obj\x86\Debug\林鼎傑_Q6.exe
+C:\Users\STDA\Desktop\林鼎傑_Q6\林鼎傑_Q6\obj\x86\Debug\林鼎傑_Q6.xml
+C:\Users\STDA\Desktop\林鼎傑_Q6\林鼎傑_Q6\obj\x86\Debug\林鼎傑_Q6.pdb
+F:\第一次模擬賽\第一次模擬賽(智光)\林鼎傑_Q6\林鼎傑_Q6\obj\x86\Debug\林鼎傑_Q6.exe
+F:\第一次模擬賽\第一次模擬賽(智光)\林鼎傑_Q6\林鼎傑_Q6\obj\x86\Debug\林鼎傑_Q6.xml
+F:\第一次模擬賽\第一次模擬賽(智光)\林鼎傑_Q6\林鼎傑_Q6\obj\x86\Debug\林鼎傑_Q6.pdb

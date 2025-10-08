@@ -1,0 +1,11 @@
+G:\商科技藝競賽歷屆試題(塗家和)\97\文字繞圈圈\文字繞圈圈\bin\Debug\文字繞圈圈.exe.config
+G:\商科技藝競賽歷屆試題(塗家和)\97\文字繞圈圈\文字繞圈圈\bin\Debug\文字繞圈圈.exe
+G:\商科技藝競賽歷屆試題(塗家和)\97\文字繞圈圈\文字繞圈圈\bin\Debug\文字繞圈圈.pdb
+G:\商科技藝競賽歷屆試題(塗家和)\97\文字繞圈圈\文字繞圈圈\bin\Debug\文字繞圈圈.xml
+G:\商科技藝競賽歷屆試題(塗家和)\97\文字繞圈圈\文字繞圈圈\obj\Debug\文字繞圈圈.vbprojResolveAssemblyReference.cache
+G:\商科技藝競賽歷屆試題(塗家和)\97\文字繞圈圈\文字繞圈圈\obj\Debug\文字繞圈圈.Form1.resources
+G:\商科技藝競賽歷屆試題(塗家和)\97\文字繞圈圈\文字繞圈圈\obj\Debug\文字繞圈圈.Resources.resources
+G:\商科技藝競賽歷屆試題(塗家和)\97\文字繞圈圈\文字繞圈圈\obj\Debug\文字繞圈圈.vbproj.GenerateResource.Cache
+G:\商科技藝競賽歷屆試題(塗家和)\97\文字繞圈圈\文字繞圈圈\obj\Debug\文字繞圈圈.exe
+G:\商科技藝競賽歷屆試題(塗家和)\97\文字繞圈圈\文字繞圈圈\obj\Debug\文字繞圈圈.xml
+G:\商科技藝競賽歷屆試題(塗家和)\97\文字繞圈圈\文字繞圈圈\obj\Debug\文字繞圈圈.pdb

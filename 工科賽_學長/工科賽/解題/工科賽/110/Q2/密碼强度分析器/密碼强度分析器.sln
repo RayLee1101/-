@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.32929.386
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "密碼强度分析器", "密碼强度分析器\密碼强度分析器.csproj", "{AB06997D-2F69-44AC-89E1-ED48C0E673A8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AB06997D-2F69-44AC-89E1-ED48C0E673A8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AB06997D-2F69-44AC-89E1-ED48C0E673A8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AB06997D-2F69-44AC-89E1-ED48C0E673A8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AB06997D-2F69-44AC-89E1-ED48C0E673A8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {140548B7-AAB1-4236-9155-AAB14F23E3A5}
+	EndGlobalSection
+EndGlobal

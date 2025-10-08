@@ -1,0 +1,6 @@
+D:\工科賽\解題\工科解題\107第四次模擬賽\Base32編碼程式\Base32編碼程式\bin\Debug\Base32編碼程式.exe.config
+D:\工科賽\解題\工科解題\107第四次模擬賽\Base32編碼程式\Base32編碼程式\bin\Debug\Base32編碼程式.exe
+D:\工科賽\解題\工科解題\107第四次模擬賽\Base32編碼程式\Base32編碼程式\bin\Debug\Base32編碼程式.pdb
+D:\工科賽\解題\工科解題\107第四次模擬賽\Base32編碼程式\Base32編碼程式\obj\Debug\Base32編碼程式.csprojResolveAssemblyReference.cache
+D:\工科賽\解題\工科解題\107第四次模擬賽\Base32編碼程式\Base32編碼程式\obj\Debug\Base32編碼程式.exe
+D:\工科賽\解題\工科解題\107第四次模擬賽\Base32編碼程式\Base32編碼程式\obj\Debug\Base32編碼程式.pdb

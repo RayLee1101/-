@@ -1,0 +1,18 @@
+C:\Users\user\AppData\Local\Temporary Projects\透明及半透明畫筆測試\bin\Debug\透明及半透明畫筆測試.exe
+C:\Users\user\AppData\Local\Temporary Projects\透明及半透明畫筆測試\bin\Debug\透明及半透明畫筆測試.pdb
+C:\Users\user\AppData\Local\Temporary Projects\透明及半透明畫筆測試\bin\Debug\透明及半透明畫筆測試.xml
+C:\Users\user\AppData\Local\Temporary Projects\透明及半透明畫筆測試\obj\x86\Debug\透明及半透明畫筆測試.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\透明及半透明畫筆測試\obj\x86\Debug\透明及半透明畫筆測試.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\透明及半透明畫筆測試\obj\x86\Debug\透明及半透明畫筆測試.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\透明及半透明畫筆測試\obj\x86\Debug\透明及半透明畫筆測試.exe
+C:\Users\user\AppData\Local\Temporary Projects\透明及半透明畫筆測試\obj\x86\Debug\透明及半透明畫筆測試.xml
+C:\Users\user\AppData\Local\Temporary Projects\透明及半透明畫筆測試\obj\x86\Debug\透明及半透明畫筆測試.pdb
+E:\各方題目整理(塗家和)\其他\透明及半透明畫筆測試\透明及半透明畫筆測試\obj\x86\Debug\透明及半透明畫筆測試.exe
+E:\各方題目整理(塗家和)\其他\透明及半透明畫筆測試\透明及半透明畫筆測試\obj\x86\Debug\透明及半透明畫筆測試.xml
+E:\各方題目整理(塗家和)\其他\透明及半透明畫筆測試\透明及半透明畫筆測試\obj\x86\Debug\透明及半透明畫筆測試.pdb
+E:\各方題目整理(塗家和)\其他\透明及半透明畫筆測試\透明及半透明畫筆測試\bin\Debug\透明及半透明畫筆測試.exe
+E:\各方題目整理(塗家和)\其他\透明及半透明畫筆測試\透明及半透明畫筆測試\bin\Debug\透明及半透明畫筆測試.pdb
+E:\各方題目整理(塗家和)\其他\透明及半透明畫筆測試\透明及半透明畫筆測試\bin\Debug\透明及半透明畫筆測試.xml
+E:\各方題目整理(塗家和)\其他\透明及半透明畫筆測試\透明及半透明畫筆測試\obj\x86\Debug\透明及半透明畫筆測試.Form1.resources
+E:\各方題目整理(塗家和)\其他\透明及半透明畫筆測試\透明及半透明畫筆測試\obj\x86\Debug\透明及半透明畫筆測試.Resources.resources
+E:\各方題目整理(塗家和)\其他\透明及半透明畫筆測試\透明及半透明畫筆測試\obj\x86\Debug\透明及半透明畫筆測試.vbproj.GenerateResource.Cache

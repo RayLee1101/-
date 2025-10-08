@@ -1,0 +1,18 @@
+C:\Users\user\AppData\Local\Temporary Projects\209 影片出租\bin\Debug\209 影片出租.exe
+C:\Users\user\AppData\Local\Temporary Projects\209 影片出租\bin\Debug\209 影片出租.pdb
+C:\Users\user\AppData\Local\Temporary Projects\209 影片出租\bin\Debug\209 影片出租.xml
+C:\Users\user\AppData\Local\Temporary Projects\209 影片出租\obj\x86\Debug\_209_影片出租.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\209 影片出租\obj\x86\Debug\_209_影片出租.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\209 影片出租\obj\x86\Debug\209 影片出租.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\209 影片出租\obj\x86\Debug\209 影片出租.exe
+C:\Users\user\AppData\Local\Temporary Projects\209 影片出租\obj\x86\Debug\209 影片出租.xml
+C:\Users\user\AppData\Local\Temporary Projects\209 影片出租\obj\x86\Debug\209 影片出租.pdb
+F:\TQC術科\209 影片出租\209 影片出租\obj\x86\Debug\209 影片出租.exe
+F:\TQC術科\209 影片出租\209 影片出租\obj\x86\Debug\209 影片出租.xml
+F:\TQC術科\209 影片出租\209 影片出租\obj\x86\Debug\209 影片出租.pdb
+F:\TQC術科\209 影片出租\209 影片出租\bin\Debug\209 影片出租.exe
+F:\TQC術科\209 影片出租\209 影片出租\bin\Debug\209 影片出租.pdb
+F:\TQC術科\209 影片出租\209 影片出租\bin\Debug\209 影片出租.xml
+F:\TQC術科\209 影片出租\209 影片出租\obj\x86\Debug\_209_影片出租.Form1.resources
+F:\TQC術科\209 影片出租\209 影片出租\obj\x86\Debug\_209_影片出租.Resources.resources
+F:\TQC術科\209 影片出租\209 影片出租\obj\x86\Debug\209 影片出租.vbproj.GenerateResource.Cache

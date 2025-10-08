@@ -1,0 +1,14 @@
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\商科賽\108解\J\J\bin\Debug\J.exe.config
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\商科賽\108解\J\J\bin\Debug\J.exe
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\商科賽\108解\J\J\bin\Debug\J.pdb
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\商科賽\108解\J\J\obj\Debug\J.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\商科賽\108解\J\J\obj\Debug\J.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\商科賽\108解\J\J\obj\Debug\J.exe
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\商科賽\108解\J\J\obj\Debug\J.pdb
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\額外\J\J\bin\Debug\J.exe.config
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\額外\J\J\bin\Debug\J.exe
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\額外\J\J\bin\Debug\J.pdb
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\額外\J\J\obj\Debug\J.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\額外\J\J\obj\Debug\J.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\額外\J\J\obj\Debug\J.exe
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\額外\J\J\obj\Debug\J.pdb

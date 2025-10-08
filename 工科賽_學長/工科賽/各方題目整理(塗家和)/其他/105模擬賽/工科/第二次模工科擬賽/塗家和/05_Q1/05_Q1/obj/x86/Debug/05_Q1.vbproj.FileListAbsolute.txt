@@ -1,0 +1,21 @@
+C:\Users\STDA\AppData\Local\Temporary Projects\05_Q1\bin\Debug\05_Q1.exe
+C:\Users\STDA\AppData\Local\Temporary Projects\05_Q1\bin\Debug\05_Q1.pdb
+C:\Users\STDA\AppData\Local\Temporary Projects\05_Q1\bin\Debug\05_Q1.xml
+C:\Users\STDA\AppData\Local\Temporary Projects\05_Q1\obj\x86\Debug\_05_Q1.Form1.resources
+C:\Users\STDA\AppData\Local\Temporary Projects\05_Q1\obj\x86\Debug\_05_Q1.Resources.resources
+C:\Users\STDA\AppData\Local\Temporary Projects\05_Q1\obj\x86\Debug\05_Q1.vbproj.GenerateResource.Cache
+C:\Users\STDA\AppData\Local\Temporary Projects\05_Q1\obj\x86\Debug\05_Q1.exe
+C:\Users\STDA\AppData\Local\Temporary Projects\05_Q1\obj\x86\Debug\05_Q1.xml
+C:\Users\STDA\AppData\Local\Temporary Projects\05_Q1\obj\x86\Debug\05_Q1.pdb
+C:\Users\STDA\Desktop\05_Q1\05_Q1\obj\x86\Debug\05_Q1.exe
+C:\Users\STDA\Desktop\05_Q1\05_Q1\obj\x86\Debug\05_Q1.xml
+C:\Users\STDA\Desktop\05_Q1\05_Q1\obj\x86\Debug\05_Q1.pdb
+F:\105模擬賽\第二次模擬賽\塗家和\05_Q1\05_Q1\obj\x86\Debug\05_Q1.exe
+F:\105模擬賽\第二次模擬賽\塗家和\05_Q1\05_Q1\obj\x86\Debug\05_Q1.xml
+F:\105模擬賽\第二次模擬賽\塗家和\05_Q1\05_Q1\obj\x86\Debug\05_Q1.pdb
+F:\105模擬賽\第二次模擬賽\塗家和\05_Q1\05_Q1\bin\Debug\05_Q1.exe
+F:\105模擬賽\第二次模擬賽\塗家和\05_Q1\05_Q1\bin\Debug\05_Q1.pdb
+F:\105模擬賽\第二次模擬賽\塗家和\05_Q1\05_Q1\bin\Debug\05_Q1.xml
+F:\105模擬賽\第二次模擬賽\塗家和\05_Q1\05_Q1\obj\x86\Debug\_05_Q1.Form1.resources
+F:\105模擬賽\第二次模擬賽\塗家和\05_Q1\05_Q1\obj\x86\Debug\_05_Q1.Resources.resources
+F:\105模擬賽\第二次模擬賽\塗家和\05_Q1\05_Q1\obj\x86\Debug\05_Q1.vbproj.GenerateResource.Cache

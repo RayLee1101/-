@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Basic Express 2010
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "透明結構實做", "透明結構實做\透明結構實做.vbproj", "{0C266311-4C99-4883-82B6-479F6D89C4BB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0C266311-4C99-4883-82B6-479F6D89C4BB}.Debug|x86.ActiveCfg = Debug|x86
+		{0C266311-4C99-4883-82B6-479F6D89C4BB}.Debug|x86.Build.0 = Debug|x86
+		{0C266311-4C99-4883-82B6-479F6D89C4BB}.Release|x86.ActiveCfg = Release|x86
+		{0C266311-4C99-4883-82B6-479F6D89C4BB}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

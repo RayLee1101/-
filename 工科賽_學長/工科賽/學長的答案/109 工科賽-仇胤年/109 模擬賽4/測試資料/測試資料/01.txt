@@ -1,0 +1,6 @@
+A-->B: text1
+A-->C: text2
+A-->D: text3
+B-->C: text4
+C-->D: text5
+D-->A: text6

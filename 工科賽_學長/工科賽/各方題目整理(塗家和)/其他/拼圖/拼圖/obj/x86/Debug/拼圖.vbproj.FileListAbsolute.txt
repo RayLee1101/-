@@ -1,0 +1,48 @@
+C:\Users\user\AppData\Local\Temporary Projects\拼圖\bin\Debug\拼圖.exe
+C:\Users\user\AppData\Local\Temporary Projects\拼圖\bin\Debug\拼圖.pdb
+C:\Users\user\AppData\Local\Temporary Projects\拼圖\bin\Debug\拼圖.xml
+C:\Users\user\AppData\Local\Temporary Projects\拼圖\obj\x86\Debug\拼圖.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\拼圖\obj\x86\Debug\拼圖.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\拼圖\obj\x86\Debug\拼圖.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\拼圖\obj\x86\Debug\拼圖.exe
+C:\Users\user\AppData\Local\Temporary Projects\拼圖\obj\x86\Debug\拼圖.xml
+C:\Users\user\AppData\Local\Temporary Projects\拼圖\obj\x86\Debug\拼圖.pdb
+C:\Users\user\Desktop\拼圖\拼圖\obj\x86\Debug\拼圖.exe
+C:\Users\user\Desktop\拼圖\拼圖\obj\x86\Debug\拼圖.xml
+C:\Users\user\Desktop\拼圖\拼圖\obj\x86\Debug\拼圖.pdb
+C:\Users\user\Desktop\拼圖\拼圖\bin\Debug\拼圖.exe
+C:\Users\user\Desktop\拼圖\拼圖\bin\Debug\拼圖.pdb
+C:\Users\user\Desktop\拼圖\拼圖\bin\Debug\拼圖.xml
+C:\Users\user\Desktop\拼圖\拼圖\obj\x86\Debug\拼圖.Form1.resources
+C:\Users\user\Desktop\拼圖\拼圖\obj\x86\Debug\拼圖.Resources.resources
+C:\Users\user\Desktop\拼圖\拼圖\obj\x86\Debug\拼圖.vbproj.GenerateResource.Cache
+E:\各方題目整理(塗家和)\其他\拼圖\拼圖\obj\x86\Debug\拼圖.exe
+E:\各方題目整理(塗家和)\其他\拼圖\拼圖\obj\x86\Debug\拼圖.xml
+E:\各方題目整理(塗家和)\其他\拼圖\拼圖\obj\x86\Debug\拼圖.pdb
+E:\各方題目整理(塗家和)\其他\拼圖\拼圖\bin\Debug\拼圖.exe
+E:\各方題目整理(塗家和)\其他\拼圖\拼圖\bin\Debug\拼圖.pdb
+E:\各方題目整理(塗家和)\其他\拼圖\拼圖\bin\Debug\拼圖.xml
+E:\各方題目整理(塗家和)\其他\拼圖\拼圖\obj\x86\Debug\拼圖.Form1.resources
+E:\各方題目整理(塗家和)\其他\拼圖\拼圖\obj\x86\Debug\拼圖.Resources.resources
+E:\各方題目整理(塗家和)\其他\拼圖\拼圖\obj\x86\Debug\拼圖.vbproj.GenerateResource.Cache
+F:\各方題目整理(塗家和)\其他\拼圖\拼圖\obj\x86\Debug\拼圖.exe
+F:\各方題目整理(塗家和)\其他\拼圖\拼圖\obj\x86\Debug\拼圖.xml
+F:\各方題目整理(塗家和)\其他\拼圖\拼圖\obj\x86\Debug\拼圖.pdb
+F:\各方題目整理(塗家和)\其他\拼圖\拼圖\bin\Debug\拼圖.exe
+F:\各方題目整理(塗家和)\其他\拼圖\拼圖\bin\Debug\拼圖.pdb
+F:\各方題目整理(塗家和)\其他\拼圖\拼圖\bin\Debug\拼圖.xml
+F:\各方題目整理(塗家和)\其他\拼圖\拼圖\obj\x86\Debug\拼圖.Form1.resources
+F:\各方題目整理(塗家和)\其他\拼圖\拼圖\obj\x86\Debug\拼圖.Resources.resources
+F:\各方題目整理(塗家和)\其他\拼圖\拼圖\obj\x86\Debug\拼圖.vbproj.GenerateResource.Cache
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\各方題目整理(塗家和)\其他\拼圖\拼圖\bin\Debug\拼圖.exe.config
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\各方題目整理(塗家和)\其他\拼圖\拼圖\bin\Debug\拼圖.exe
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\各方題目整理(塗家和)\其他\拼圖\拼圖\bin\Debug\拼圖.pdb
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\各方題目整理(塗家和)\其他\拼圖\拼圖\bin\Debug\拼圖.xml
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\各方題目整理(塗家和)\其他\拼圖\拼圖\obj\x86\Debug\拼圖.vbproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\各方題目整理(塗家和)\其他\拼圖\拼圖\obj\x86\Debug\拼圖.Form1.resources
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\各方題目整理(塗家和)\其他\拼圖\拼圖\obj\x86\Debug\拼圖.Resources.resources
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\各方題目整理(塗家和)\其他\拼圖\拼圖\obj\x86\Debug\拼圖.vbproj.GenerateResource.cache
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\各方題目整理(塗家和)\其他\拼圖\拼圖\obj\x86\Debug\拼圖.vbproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\各方題目整理(塗家和)\其他\拼圖\拼圖\obj\x86\Debug\拼圖.exe
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\各方題目整理(塗家和)\其他\拼圖\拼圖\obj\x86\Debug\拼圖.xml
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\各方題目整理(塗家和)\其他\拼圖\拼圖\obj\x86\Debug\拼圖.pdb

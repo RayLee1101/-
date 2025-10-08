@@ -1,0 +1,9 @@
+G:\TQC術科\參考\押骰子\押骰子\bin\Debug\押骰子.exe
+G:\TQC術科\參考\押骰子\押骰子\bin\Debug\押骰子.pdb
+G:\TQC術科\參考\押骰子\押骰子\bin\Debug\押骰子.xml
+G:\TQC術科\參考\押骰子\押骰子\obj\x86\Debug\押骰子.Form1.resources
+G:\TQC術科\參考\押骰子\押骰子\obj\x86\Debug\押骰子.Resources.resources
+G:\TQC術科\參考\押骰子\押骰子\obj\x86\Debug\押骰子.vbproj.GenerateResource.Cache
+G:\TQC術科\參考\押骰子\押骰子\obj\x86\Debug\押骰子.exe
+G:\TQC術科\參考\押骰子\押骰子\obj\x86\Debug\押骰子.xml
+G:\TQC術科\參考\押骰子\押骰子\obj\x86\Debug\押骰子.pdb

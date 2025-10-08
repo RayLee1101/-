@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Basic Express 2010
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "字體變化", "字體變化\字體變化.vbproj", "{0F157234-698A-4C06-96F3-A5078E423ECD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0F157234-698A-4C06-96F3-A5078E423ECD}.Debug|x86.ActiveCfg = Debug|x86
+		{0F157234-698A-4C06-96F3-A5078E423ECD}.Debug|x86.Build.0 = Debug|x86
+		{0F157234-698A-4C06-96F3-A5078E423ECD}.Release|x86.ActiveCfg = Release|x86
+		{0F157234-698A-4C06-96F3-A5078E423ECD}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

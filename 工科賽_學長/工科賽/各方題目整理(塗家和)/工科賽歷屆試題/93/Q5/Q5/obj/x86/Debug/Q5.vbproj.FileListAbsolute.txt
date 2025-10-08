@@ -1,0 +1,11 @@
+C:\Users\STDA\AppData\Local\Temporary Projects\Q5\bin\Debug\Q5.exe
+C:\Users\STDA\AppData\Local\Temporary Projects\Q5\bin\Debug\Q5.pdb
+C:\Users\STDA\AppData\Local\Temporary Projects\Q5\bin\Debug\Q5.xml
+C:\Users\STDA\AppData\Local\Temporary Projects\Q5\obj\x86\Debug\Q5.Resources.resources
+C:\Users\STDA\AppData\Local\Temporary Projects\Q5\obj\x86\Debug\Q5.vbproj.GenerateResource.Cache
+C:\Users\STDA\AppData\Local\Temporary Projects\Q5\obj\x86\Debug\Q5.exe
+C:\Users\STDA\AppData\Local\Temporary Projects\Q5\obj\x86\Debug\Q5.xml
+C:\Users\STDA\AppData\Local\Temporary Projects\Q5\obj\x86\Debug\Q5.pdb
+D:\工科\93\Q5\Q5\obj\x86\Debug\Q5.exe
+D:\工科\93\Q5\Q5\obj\x86\Debug\Q5.xml
+D:\工科\93\Q5\Q5\obj\x86\Debug\Q5.pdb

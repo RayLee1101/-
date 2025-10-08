@@ -1,0 +1,9 @@
+C:\Users\STDA\AppData\Local\Temporary Projects\05_Q3\bin\Debug\05_Q3.exe
+C:\Users\STDA\AppData\Local\Temporary Projects\05_Q3\bin\Debug\05_Q3.pdb
+C:\Users\STDA\AppData\Local\Temporary Projects\05_Q3\bin\Debug\05_Q3.xml
+C:\Users\STDA\AppData\Local\Temporary Projects\05_Q3\obj\x86\Debug\_05_Q3.Form1.resources
+C:\Users\STDA\AppData\Local\Temporary Projects\05_Q3\obj\x86\Debug\_05_Q3.Resources.resources
+C:\Users\STDA\AppData\Local\Temporary Projects\05_Q3\obj\x86\Debug\05_Q3.vbproj.GenerateResource.Cache
+C:\Users\STDA\AppData\Local\Temporary Projects\05_Q3\obj\x86\Debug\05_Q3.exe
+C:\Users\STDA\AppData\Local\Temporary Projects\05_Q3\obj\x86\Debug\05_Q3.xml
+C:\Users\STDA\AppData\Local\Temporary Projects\05_Q3\obj\x86\Debug\05_Q3.pdb

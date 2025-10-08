@@ -1,0 +1,9 @@
+\\Mac\Home\Desktop\Engineering-competition\工科賽\109\Q5\小青的數學作業\小青的數學作業\bin\Debug\小青的數學作業.exe.config
+\\Mac\Home\Desktop\Engineering-competition\工科賽\109\Q5\小青的數學作業\小青的數學作業\bin\Debug\小青的數學作業.exe
+\\Mac\Home\Desktop\Engineering-competition\工科賽\109\Q5\小青的數學作業\小青的數學作業\bin\Debug\小青的數學作業.pdb
+\\Mac\Home\Desktop\Engineering-competition\工科賽\109\Q5\小青的數學作業\小青的數學作業\obj\Debug\小青的數學作業.csproj.AssemblyReference.cache
+\\Mac\Home\Desktop\Engineering-competition\工科賽\109\Q5\小青的數學作業\小青的數學作業\obj\Debug\Interop.MSScriptControl.dll
+\\Mac\Home\Desktop\Engineering-competition\工科賽\109\Q5\小青的數學作業\小青的數學作業\obj\Debug\小青的數學作業.csproj.ResolveComReference.cache
+\\Mac\Home\Desktop\Engineering-competition\工科賽\109\Q5\小青的數學作業\小青的數學作業\obj\Debug\小青的數學作業.csproj.CoreCompileInputs.cache
+\\Mac\Home\Desktop\Engineering-competition\工科賽\109\Q5\小青的數學作業\小青的數學作業\obj\Debug\小青的數學作業.exe
+\\Mac\Home\Desktop\Engineering-competition\工科賽\109\Q5\小青的數學作業\小青的數學作業\obj\Debug\小青的數學作業.pdb

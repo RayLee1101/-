@@ -1,0 +1,10 @@
+\\Mac\Home\Desktop\工科賽\解題\工科賽\96\Q5\計算次方及餘數\計算次方及餘數\bin\Debug\計算次方及餘數.exe.config
+\\Mac\Home\Desktop\工科賽\解題\工科賽\96\Q5\計算次方及餘數\計算次方及餘數\bin\Debug\計算次方及餘數.exe
+\\Mac\Home\Desktop\工科賽\解題\工科賽\96\Q5\計算次方及餘數\計算次方及餘數\bin\Debug\計算次方及餘數.pdb
+\\Mac\Home\Desktop\工科賽\解題\工科賽\96\Q5\計算次方及餘數\計算次方及餘數\obj\Debug\計算次方及餘數.csproj.AssemblyReference.cache
+\\Mac\Home\Desktop\工科賽\解題\工科賽\96\Q5\計算次方及餘數\計算次方及餘數\obj\Debug\計算次方及餘數.Form1.resources
+\\Mac\Home\Desktop\工科賽\解題\工科賽\96\Q5\計算次方及餘數\計算次方及餘數\obj\Debug\計算次方及餘數.Properties.Resources.resources
+\\Mac\Home\Desktop\工科賽\解題\工科賽\96\Q5\計算次方及餘數\計算次方及餘數\obj\Debug\計算次方及餘數.csproj.GenerateResource.cache
+\\Mac\Home\Desktop\工科賽\解題\工科賽\96\Q5\計算次方及餘數\計算次方及餘數\obj\Debug\計算次方及餘數.csproj.CoreCompileInputs.cache
+\\Mac\Home\Desktop\工科賽\解題\工科賽\96\Q5\計算次方及餘數\計算次方及餘數\obj\Debug\計算次方及餘數.exe
+\\Mac\Home\Desktop\工科賽\解題\工科賽\96\Q5\計算次方及餘數\計算次方及餘數\obj\Debug\計算次方及餘數.pdb

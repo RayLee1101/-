@@ -1,0 +1,7 @@
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\額外\B\B\bin\Debug\B.exe.config
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\額外\B\B\bin\Debug\B.exe
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\額外\B\B\bin\Debug\B.pdb
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\額外\B\B\obj\Debug\B.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\額外\B\B\obj\Debug\B.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\額外\B\B\obj\Debug\B.exe
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\額外\B\B\obj\Debug\B.pdb

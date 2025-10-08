@@ -1,0 +1,36 @@
+C:\Users\user\AppData\Local\Temporary Projects\貪食蛇\bin\Debug\貪食蛇.exe
+C:\Users\user\AppData\Local\Temporary Projects\貪食蛇\bin\Debug\貪食蛇.pdb
+C:\Users\user\AppData\Local\Temporary Projects\貪食蛇\bin\Debug\貪食蛇.xml
+C:\Users\user\AppData\Local\Temporary Projects\貪食蛇\obj\x86\Debug\貪食蛇.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\貪食蛇\obj\x86\Debug\貪食蛇.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\貪食蛇\obj\x86\Debug\貪食蛇.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\貪食蛇\obj\x86\Debug\貪食蛇.exe
+C:\Users\user\AppData\Local\Temporary Projects\貪食蛇\obj\x86\Debug\貪食蛇.xml
+C:\Users\user\AppData\Local\Temporary Projects\貪食蛇\obj\x86\Debug\貪食蛇.pdb
+E:\工科賽準備歷史\其他\貪食蛇\貪食蛇\obj\x86\Debug\貪食蛇.exe
+E:\工科賽準備歷史\其他\貪食蛇\貪食蛇\obj\x86\Debug\貪食蛇.xml
+E:\工科賽準備歷史\其他\貪食蛇\貪食蛇\obj\x86\Debug\貪食蛇.pdb
+E:\工科賽準備歷史\其他\貪食蛇\貪食蛇\bin\Debug\貪食蛇.exe
+E:\工科賽準備歷史\其他\貪食蛇\貪食蛇\bin\Debug\貪食蛇.pdb
+E:\工科賽準備歷史\其他\貪食蛇\貪食蛇\bin\Debug\貪食蛇.xml
+E:\工科賽準備歷史\其他\貪食蛇\貪食蛇\obj\x86\Debug\貪食蛇.Form1.resources
+E:\工科賽準備歷史\其他\貪食蛇\貪食蛇\obj\x86\Debug\貪食蛇.Resources.resources
+E:\工科賽準備歷史\其他\貪食蛇\貪食蛇\obj\x86\Debug\貪食蛇.vbproj.GenerateResource.Cache
+E:\各方題目整理(塗家和)\其他\貪食蛇\貪食蛇\obj\x86\Debug\貪食蛇.exe
+E:\各方題目整理(塗家和)\其他\貪食蛇\貪食蛇\obj\x86\Debug\貪食蛇.xml
+E:\各方題目整理(塗家和)\其他\貪食蛇\貪食蛇\obj\x86\Debug\貪食蛇.pdb
+E:\各方題目整理(塗家和)\其他\貪食蛇\貪食蛇\bin\Debug\貪食蛇.exe
+E:\各方題目整理(塗家和)\其他\貪食蛇\貪食蛇\bin\Debug\貪食蛇.pdb
+E:\各方題目整理(塗家和)\其他\貪食蛇\貪食蛇\bin\Debug\貪食蛇.xml
+E:\各方題目整理(塗家和)\其他\貪食蛇\貪食蛇\obj\x86\Debug\貪食蛇.Form1.resources
+E:\各方題目整理(塗家和)\其他\貪食蛇\貪食蛇\obj\x86\Debug\貪食蛇.Resources.resources
+E:\各方題目整理(塗家和)\其他\貪食蛇\貪食蛇\obj\x86\Debug\貪食蛇.vbproj.GenerateResource.Cache
+F:\各方題目整理(塗家和)\其他\貪食蛇\貪食蛇\obj\x86\Debug\貪食蛇.exe
+F:\各方題目整理(塗家和)\其他\貪食蛇\貪食蛇\obj\x86\Debug\貪食蛇.xml
+F:\各方題目整理(塗家和)\其他\貪食蛇\貪食蛇\obj\x86\Debug\貪食蛇.pdb
+F:\各方題目整理(塗家和)\其他\貪食蛇\貪食蛇\bin\Debug\貪食蛇.exe
+F:\各方題目整理(塗家和)\其他\貪食蛇\貪食蛇\bin\Debug\貪食蛇.pdb
+F:\各方題目整理(塗家和)\其他\貪食蛇\貪食蛇\bin\Debug\貪食蛇.xml
+F:\各方題目整理(塗家和)\其他\貪食蛇\貪食蛇\obj\x86\Debug\貪食蛇.Form1.resources
+F:\各方題目整理(塗家和)\其他\貪食蛇\貪食蛇\obj\x86\Debug\貪食蛇.Resources.resources
+F:\各方題目整理(塗家和)\其他\貪食蛇\貪食蛇\obj\x86\Debug\貪食蛇.vbproj.GenerateResource.Cache

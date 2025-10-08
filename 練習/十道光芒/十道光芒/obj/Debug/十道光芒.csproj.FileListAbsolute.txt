@@ -1,0 +1,10 @@
+C:\Users\rayle\OneDrive\桌面\C#\十道光芒\十道光芒\bin\Debug\十道光芒.exe.config
+C:\Users\rayle\OneDrive\桌面\C#\十道光芒\十道光芒\bin\Debug\十道光芒.exe
+C:\Users\rayle\OneDrive\桌面\C#\十道光芒\十道光芒\bin\Debug\十道光芒.pdb
+C:\Users\rayle\OneDrive\桌面\C#\十道光芒\十道光芒\obj\Debug\十道光芒.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\C#\十道光芒\十道光芒\obj\Debug\十道光芒.Form1.resources
+C:\Users\rayle\OneDrive\桌面\C#\十道光芒\十道光芒\obj\Debug\十道光芒.Properties.Resources.resources
+C:\Users\rayle\OneDrive\桌面\C#\十道光芒\十道光芒\obj\Debug\十道光芒.csproj.GenerateResource.cache
+C:\Users\rayle\OneDrive\桌面\C#\十道光芒\十道光芒\obj\Debug\十道光芒.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\C#\十道光芒\十道光芒\obj\Debug\十道光芒.exe
+C:\Users\rayle\OneDrive\桌面\C#\十道光芒\十道光芒\obj\Debug\十道光芒.pdb

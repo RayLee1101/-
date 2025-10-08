@@ -1,0 +1,10 @@
+C:\Users\rayle\OneDrive\桌面\C#\XY座標圖\XY座標圖\bin\Debug\XY座標圖.exe.config
+C:\Users\rayle\OneDrive\桌面\C#\XY座標圖\XY座標圖\bin\Debug\XY座標圖.exe
+C:\Users\rayle\OneDrive\桌面\C#\XY座標圖\XY座標圖\bin\Debug\XY座標圖.pdb
+C:\Users\rayle\OneDrive\桌面\C#\XY座標圖\XY座標圖\obj\Debug\XY座標圖.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\C#\XY座標圖\XY座標圖\obj\Debug\XY座標圖.Form1.resources
+C:\Users\rayle\OneDrive\桌面\C#\XY座標圖\XY座標圖\obj\Debug\XY座標圖.Properties.Resources.resources
+C:\Users\rayle\OneDrive\桌面\C#\XY座標圖\XY座標圖\obj\Debug\XY座標圖.csproj.GenerateResource.cache
+C:\Users\rayle\OneDrive\桌面\C#\XY座標圖\XY座標圖\obj\Debug\XY座標圖.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\C#\XY座標圖\XY座標圖\obj\Debug\XY座標圖.exe
+C:\Users\rayle\OneDrive\桌面\C#\XY座標圖\XY座標圖\obj\Debug\XY座標圖.pdb

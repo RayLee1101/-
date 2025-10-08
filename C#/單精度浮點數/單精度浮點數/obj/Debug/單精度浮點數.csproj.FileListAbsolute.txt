@@ -1,0 +1,8 @@
+C:\Users\rayle\OneDrive\桌面\C#\單精度浮點數\單精度浮點數\bin\Debug\單精度浮點數.exe.config
+C:\Users\rayle\OneDrive\桌面\C#\單精度浮點數\單精度浮點數\bin\Debug\單精度浮點數.exe
+C:\Users\rayle\OneDrive\桌面\C#\單精度浮點數\單精度浮點數\bin\Debug\單精度浮點數.pdb
+C:\Users\rayle\OneDrive\桌面\C#\單精度浮點數\單精度浮點數\obj\Debug\單精度浮點數.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\C#\單精度浮點數\單精度浮點數\obj\Debug\單精度浮點數.csproj.SuggestedBindingRedirects.cache
+C:\Users\rayle\OneDrive\桌面\C#\單精度浮點數\單精度浮點數\obj\Debug\單精度浮點數.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\C#\單精度浮點數\單精度浮點數\obj\Debug\單精度浮點數.exe
+C:\Users\rayle\OneDrive\桌面\C#\單精度浮點數\單精度浮點數\obj\Debug\單精度浮點數.pdb

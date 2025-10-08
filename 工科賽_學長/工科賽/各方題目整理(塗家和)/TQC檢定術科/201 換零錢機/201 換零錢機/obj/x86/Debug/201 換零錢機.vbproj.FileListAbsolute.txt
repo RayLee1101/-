@@ -1,0 +1,9 @@
+F:\TQC術科\201 換零錢機\201 換零錢機\bin\Debug\201 換零錢機.exe
+F:\TQC術科\201 換零錢機\201 換零錢機\bin\Debug\201 換零錢機.pdb
+F:\TQC術科\201 換零錢機\201 換零錢機\bin\Debug\201 換零錢機.xml
+F:\TQC術科\201 換零錢機\201 換零錢機\obj\x86\Debug\_201_換零錢機.Form1.resources
+F:\TQC術科\201 換零錢機\201 換零錢機\obj\x86\Debug\_201_換零錢機.Resources.resources
+F:\TQC術科\201 換零錢機\201 換零錢機\obj\x86\Debug\201 換零錢機.vbproj.GenerateResource.Cache
+F:\TQC術科\201 換零錢機\201 換零錢機\obj\x86\Debug\201 換零錢機.exe
+F:\TQC術科\201 換零錢機\201 換零錢機\obj\x86\Debug\201 換零錢機.xml
+F:\TQC術科\201 換零錢機\201 換零錢機\obj\x86\Debug\201 換零錢機.pdb

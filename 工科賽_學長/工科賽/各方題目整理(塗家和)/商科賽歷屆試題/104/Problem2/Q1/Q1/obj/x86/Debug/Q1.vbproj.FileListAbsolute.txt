@@ -1,0 +1,9 @@
+C:\Users\user\Desktop\104商科\Problem2\Q1\Q1\bin\Debug\Q1.exe
+C:\Users\user\Desktop\104商科\Problem2\Q1\Q1\bin\Debug\Q1.pdb
+C:\Users\user\Desktop\104商科\Problem2\Q1\Q1\bin\Debug\Q1.xml
+C:\Users\user\Desktop\104商科\Problem2\Q1\Q1\obj\x86\Debug\Q1.Form1.resources
+C:\Users\user\Desktop\104商科\Problem2\Q1\Q1\obj\x86\Debug\Q1.Resources.resources
+C:\Users\user\Desktop\104商科\Problem2\Q1\Q1\obj\x86\Debug\Q1.exe
+C:\Users\user\Desktop\104商科\Problem2\Q1\Q1\obj\x86\Debug\Q1.xml
+C:\Users\user\Desktop\104商科\Problem2\Q1\Q1\obj\x86\Debug\Q1.pdb
+C:\Users\user\Desktop\104商科\Problem2\Q1\Q1\obj\x86\Debug\Q1.vbproj.GenerateResource.Cache

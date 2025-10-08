@@ -1,0 +1,18 @@
+C:\Users\user\AppData\Local\Temporary Projects\捲軸與色系表現\bin\Debug\捲軸與色系表現.exe
+C:\Users\user\AppData\Local\Temporary Projects\捲軸與色系表現\bin\Debug\捲軸與色系表現.pdb
+C:\Users\user\AppData\Local\Temporary Projects\捲軸與色系表現\bin\Debug\捲軸與色系表現.xml
+C:\Users\user\AppData\Local\Temporary Projects\捲軸與色系表現\obj\x86\Debug\捲軸與色系表現.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\捲軸與色系表現\obj\x86\Debug\捲軸與色系表現.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\捲軸與色系表現\obj\x86\Debug\捲軸與色系表現.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\捲軸與色系表現\obj\x86\Debug\捲軸與色系表現.exe
+C:\Users\user\AppData\Local\Temporary Projects\捲軸與色系表現\obj\x86\Debug\捲軸與色系表現.xml
+C:\Users\user\AppData\Local\Temporary Projects\捲軸與色系表現\obj\x86\Debug\捲軸與色系表現.pdb
+G:\TQC術科\參考\捲軸與色系表現\捲軸與色系表現\obj\x86\Debug\捲軸與色系表現.exe
+G:\TQC術科\參考\捲軸與色系表現\捲軸與色系表現\obj\x86\Debug\捲軸與色系表現.xml
+G:\TQC術科\參考\捲軸與色系表現\捲軸與色系表現\obj\x86\Debug\捲軸與色系表現.pdb
+G:\TQC術科\參考\捲軸與色系表現\捲軸與色系表現\bin\Debug\捲軸與色系表現.exe
+G:\TQC術科\參考\捲軸與色系表現\捲軸與色系表現\bin\Debug\捲軸與色系表現.pdb
+G:\TQC術科\參考\捲軸與色系表現\捲軸與色系表現\bin\Debug\捲軸與色系表現.xml
+G:\TQC術科\參考\捲軸與色系表現\捲軸與色系表現\obj\x86\Debug\捲軸與色系表現.Form1.resources
+G:\TQC術科\參考\捲軸與色系表現\捲軸與色系表現\obj\x86\Debug\捲軸與色系表現.Resources.resources
+G:\TQC術科\參考\捲軸與色系表現\捲軸與色系表現\obj\x86\Debug\捲軸與色系表現.vbproj.GenerateResource.Cache

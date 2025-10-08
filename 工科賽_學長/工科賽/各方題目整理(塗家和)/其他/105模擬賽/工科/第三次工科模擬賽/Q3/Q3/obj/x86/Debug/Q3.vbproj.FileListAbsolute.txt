@@ -1,0 +1,21 @@
+C:\Users\STDA\AppData\Local\Temporary Projects\Q3\bin\Debug\Q3.exe
+C:\Users\STDA\AppData\Local\Temporary Projects\Q3\bin\Debug\Q3.pdb
+C:\Users\STDA\AppData\Local\Temporary Projects\Q3\bin\Debug\Q3.xml
+C:\Users\STDA\AppData\Local\Temporary Projects\Q3\obj\x86\Debug\Q3.Form1.resources
+C:\Users\STDA\AppData\Local\Temporary Projects\Q3\obj\x86\Debug\Q3.Resources.resources
+C:\Users\STDA\AppData\Local\Temporary Projects\Q3\obj\x86\Debug\Q3.vbproj.GenerateResource.Cache
+C:\Users\STDA\AppData\Local\Temporary Projects\Q3\obj\x86\Debug\Q3.exe
+C:\Users\STDA\AppData\Local\Temporary Projects\Q3\obj\x86\Debug\Q3.xml
+C:\Users\STDA\AppData\Local\Temporary Projects\Q3\obj\x86\Debug\Q3.pdb
+C:\Users\STDA\Desktop\Q3\Q3\obj\x86\Debug\Q3.exe
+C:\Users\STDA\Desktop\Q3\Q3\obj\x86\Debug\Q3.xml
+C:\Users\STDA\Desktop\Q3\Q3\obj\x86\Debug\Q3.pdb
+C:\Users\STDA\Desktop\Q3\Q3\bin\Debug\Q3.exe
+C:\Users\STDA\Desktop\Q3\Q3\bin\Debug\Q3.pdb
+C:\Users\STDA\Desktop\Q3\Q3\bin\Debug\Q3.xml
+C:\Users\STDA\Desktop\Q3\Q3\obj\x86\Debug\Q3.Form1.resources
+C:\Users\STDA\Desktop\Q3\Q3\obj\x86\Debug\Q3.Resources.resources
+C:\Users\STDA\Desktop\Q3\Q3\obj\x86\Debug\Q3.vbproj.GenerateResource.Cache
+E:\各方題目整理(塗家和)\其他\105模擬賽\工科\第三次工科模擬賽\Q3\Q3\obj\x86\Debug\Q3.exe
+E:\各方題目整理(塗家和)\其他\105模擬賽\工科\第三次工科模擬賽\Q3\Q3\obj\x86\Debug\Q3.xml
+E:\各方題目整理(塗家和)\其他\105模擬賽\工科\第三次工科模擬賽\Q3\Q3\obj\x86\Debug\Q3.pdb

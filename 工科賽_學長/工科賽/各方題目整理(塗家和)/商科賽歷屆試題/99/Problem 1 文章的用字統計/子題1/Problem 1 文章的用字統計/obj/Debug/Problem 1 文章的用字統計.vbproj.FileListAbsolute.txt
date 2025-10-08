@@ -1,0 +1,15 @@
+G:\商科技藝競賽歷屆試題(塗家和)\99\Problem 1 文章的用字統計\Problem 1 文章的用字統計\bin\Debug\Problem 1 文章的用字統計.exe.config
+G:\商科技藝競賽歷屆試題(塗家和)\99\Problem 1 文章的用字統計\Problem 1 文章的用字統計\bin\Debug\Problem 1 文章的用字統計.exe
+G:\商科技藝競賽歷屆試題(塗家和)\99\Problem 1 文章的用字統計\Problem 1 文章的用字統計\bin\Debug\Problem 1 文章的用字統計.pdb
+G:\商科技藝競賽歷屆試題(塗家和)\99\Problem 1 文章的用字統計\Problem 1 文章的用字統計\bin\Debug\Problem 1 文章的用字統計.xml
+G:\商科技藝競賽歷屆試題(塗家和)\99\Problem 1 文章的用字統計\Problem 1 文章的用字統計\obj\Debug\Problem 1 文章的用字統計.vbprojResolveAssemblyReference.cache
+G:\商科技藝競賽歷屆試題(塗家和)\99\Problem 1 文章的用字統計\Problem 1 文章的用字統計\obj\Debug\Problem_1_文章的用字統計.Form1.resources
+G:\商科技藝競賽歷屆試題(塗家和)\99\Problem 1 文章的用字統計\Problem 1 文章的用字統計\obj\Debug\Problem_1_文章的用字統計.Resources.resources
+G:\商科技藝競賽歷屆試題(塗家和)\99\Problem 1 文章的用字統計\Problem 1 文章的用字統計\obj\Debug\Problem 1 文章的用字統計.vbproj.GenerateResource.Cache
+G:\商科技藝競賽歷屆試題(塗家和)\99\Problem 1 文章的用字統計\Problem 1 文章的用字統計\obj\Debug\Problem 1 文章的用字統計.exe
+G:\商科技藝競賽歷屆試題(塗家和)\99\Problem 1 文章的用字統計\Problem 1 文章的用字統計\obj\Debug\Problem 1 文章的用字統計.xml
+G:\商科技藝競賽歷屆試題(塗家和)\99\Problem 1 文章的用字統計\Problem 1 文章的用字統計\obj\Debug\Problem 1 文章的用字統計.pdb
+G:\商科技藝競賽歷屆試題(塗家和)\99\Problem 1 文章的用字統計\子題1\Problem 1 文章的用字統計\bin\Debug\Problem 1 文章的用字統計.exe.config
+G:\商科技藝競賽歷屆試題(塗家和)\99\Problem 1 文章的用字統計\子題1\Problem 1 文章的用字統計\obj\Debug\Problem 1 文章的用字統計.exe
+G:\商科技藝競賽歷屆試題(塗家和)\99\Problem 1 文章的用字統計\子題1\Problem 1 文章的用字統計\obj\Debug\Problem 1 文章的用字統計.xml
+G:\商科技藝競賽歷屆試題(塗家和)\99\Problem 1 文章的用字統計\子題1\Problem 1 文章的用字統計\obj\Debug\Problem 1 文章的用字統計.pdb

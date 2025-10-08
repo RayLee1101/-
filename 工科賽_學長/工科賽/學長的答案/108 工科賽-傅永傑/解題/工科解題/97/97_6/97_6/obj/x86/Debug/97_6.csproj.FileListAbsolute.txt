@@ -1,0 +1,7 @@
+C:\Users\user\AppData\Local\Temporary Projects\97_6\bin\Debug\97_6.exe
+C:\Users\user\AppData\Local\Temporary Projects\97_6\bin\Debug\97_6.pdb
+C:\Users\user\AppData\Local\Temporary Projects\97_6\obj\x86\Debug\_97_6.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\97_6\obj\x86\Debug\_97_6.Properties.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\97_6\obj\x86\Debug\97_6.csproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\97_6\obj\x86\Debug\97_6.exe
+C:\Users\user\AppData\Local\Temporary Projects\97_6\obj\x86\Debug\97_6.pdb

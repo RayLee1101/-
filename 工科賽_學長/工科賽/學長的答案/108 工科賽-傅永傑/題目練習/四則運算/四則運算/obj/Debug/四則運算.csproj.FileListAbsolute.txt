@@ -1,0 +1,8 @@
+D:\工科賽\題目練習\四則運算\四則運算\bin\Debug\四則運算.exe.config
+D:\工科賽\題目練習\四則運算\四則運算\bin\Debug\四則運算.exe
+D:\工科賽\題目練習\四則運算\四則運算\bin\Debug\四則運算.pdb
+D:\工科賽\題目練習\四則運算\四則運算\obj\Debug\四則運算.csprojResolveAssemblyReference.cache
+D:\工科賽\題目練習\四則運算\四則運算\obj\Debug\Interop.MSScriptControl.dll
+D:\工科賽\題目練習\四則運算\四則運算\obj\Debug\四則運算.csproj.ResolveComReference.cache
+D:\工科賽\題目練習\四則運算\四則運算\obj\Debug\四則運算.exe
+D:\工科賽\題目練習\四則運算\四則運算\obj\Debug\四則運算.pdb

@@ -1,0 +1,10 @@
+\\Mac\Home\Desktop\Engineering-competition\工科賽\109\Q4\凸形直綫環繞系統\凸形直綫環繞系統\bin\Debug\凸形直綫環繞系統.exe.config
+\\Mac\Home\Desktop\Engineering-competition\工科賽\109\Q4\凸形直綫環繞系統\凸形直綫環繞系統\bin\Debug\凸形直綫環繞系統.exe
+\\Mac\Home\Desktop\Engineering-competition\工科賽\109\Q4\凸形直綫環繞系統\凸形直綫環繞系統\bin\Debug\凸形直綫環繞系統.pdb
+\\Mac\Home\Desktop\Engineering-competition\工科賽\109\Q4\凸形直綫環繞系統\凸形直綫環繞系統\obj\Debug\凸形直綫環繞系統.csproj.AssemblyReference.cache
+\\Mac\Home\Desktop\Engineering-competition\工科賽\109\Q4\凸形直綫環繞系統\凸形直綫環繞系統\obj\Debug\凸形直綫環繞系統.Form1.resources
+\\Mac\Home\Desktop\Engineering-competition\工科賽\109\Q4\凸形直綫環繞系統\凸形直綫環繞系統\obj\Debug\凸形直綫環繞系統.Properties.Resources.resources
+\\Mac\Home\Desktop\Engineering-competition\工科賽\109\Q4\凸形直綫環繞系統\凸形直綫環繞系統\obj\Debug\凸形直綫環繞系統.csproj.GenerateResource.cache
+\\Mac\Home\Desktop\Engineering-competition\工科賽\109\Q4\凸形直綫環繞系統\凸形直綫環繞系統\obj\Debug\凸形直綫環繞系統.csproj.CoreCompileInputs.cache
+\\Mac\Home\Desktop\Engineering-competition\工科賽\109\Q4\凸形直綫環繞系統\凸形直綫環繞系統\obj\Debug\凸形直綫環繞系統.exe
+\\Mac\Home\Desktop\Engineering-competition\工科賽\109\Q4\凸形直綫環繞系統\凸形直綫環繞系統\obj\Debug\凸形直綫環繞系統.pdb

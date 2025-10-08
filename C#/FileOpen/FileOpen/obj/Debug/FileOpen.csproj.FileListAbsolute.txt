@@ -1,0 +1,10 @@
+D:\工科技藝競賽\C#\FileOpen\FileOpen\bin\Debug\FileOpen.exe.config
+D:\工科技藝競賽\C#\FileOpen\FileOpen\bin\Debug\FileOpen.exe
+D:\工科技藝競賽\C#\FileOpen\FileOpen\bin\Debug\FileOpen.pdb
+D:\工科技藝競賽\C#\FileOpen\FileOpen\obj\Debug\FileOpen.csproj.AssemblyReference.cache
+D:\工科技藝競賽\C#\FileOpen\FileOpen\obj\Debug\FileOpen.Form1.resources
+D:\工科技藝競賽\C#\FileOpen\FileOpen\obj\Debug\FileOpen.Properties.Resources.resources
+D:\工科技藝競賽\C#\FileOpen\FileOpen\obj\Debug\FileOpen.csproj.GenerateResource.cache
+D:\工科技藝競賽\C#\FileOpen\FileOpen\obj\Debug\FileOpen.csproj.CoreCompileInputs.cache
+D:\工科技藝競賽\C#\FileOpen\FileOpen\obj\Debug\FileOpen.exe
+D:\工科技藝競賽\C#\FileOpen\FileOpen\obj\Debug\FileOpen.pdb

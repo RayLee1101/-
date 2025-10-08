@@ -1,0 +1,2 @@
+c:\users\user\documents\visual studio 2015\Projects\north_107_2\north_107_2\bin\Debug\north_107_2.exe.config
+D:\工科賽\解題\北軟解題\105\north_105_2\north_107_2\bin\Debug\north_107_2.exe.config

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.32929.386
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "繪製正多邊形", "繪製正多邊形\繪製正多邊形.csproj", "{D0EAC98D-36CD-434A-B35D-AD11174DF18F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D0EAC98D-36CD-434A-B35D-AD11174DF18F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D0EAC98D-36CD-434A-B35D-AD11174DF18F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D0EAC98D-36CD-434A-B35D-AD11174DF18F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D0EAC98D-36CD-434A-B35D-AD11174DF18F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {741CB437-99B6-4BA1-A44B-D71745667C95}
+	EndGlobalSection
+EndGlobal

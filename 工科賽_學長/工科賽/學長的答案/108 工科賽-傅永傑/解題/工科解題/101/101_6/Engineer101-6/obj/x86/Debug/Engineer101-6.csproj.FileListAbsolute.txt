@@ -1,0 +1,11 @@
+C:\Users\user\Documents\Visual Studio 2010\Projects\Engineer101-6\Engineer101-6\bin\Debug\Engineer101-6.exe
+C:\Users\user\Documents\Visual Studio 2010\Projects\Engineer101-6\Engineer101-6\bin\Debug\Engineer101-6.pdb
+C:\Users\user\Documents\Visual Studio 2010\Projects\Engineer101-6\Engineer101-6\obj\x86\Debug\Engineer101_6.Form1.resources
+C:\Users\user\Documents\Visual Studio 2010\Projects\Engineer101-6\Engineer101-6\obj\x86\Debug\Engineer101_6.Properties.Resources.resources
+C:\Users\user\Documents\Visual Studio 2010\Projects\Engineer101-6\Engineer101-6\obj\x86\Debug\Engineer101-6.csproj.GenerateResource.Cache
+C:\Users\user\Documents\Visual Studio 2010\Projects\Engineer101-6\Engineer101-6\obj\x86\Debug\Engineer101-6.exe
+C:\Users\user\Documents\Visual Studio 2010\Projects\Engineer101-6\Engineer101-6\obj\x86\Debug\Engineer101-6.pdb
+G:\工科賽\Engineer101-6\Engineer101-6\obj\x86\Debug\Engineer101-6.exe
+G:\工科賽\Engineer101-6\Engineer101-6\obj\x86\Debug\Engineer101-6.pdb
+D:\工科賽\工科解題\101_6\Engineer101-6\obj\x86\Debug\Engineer101-6.exe
+D:\工科賽\工科解題\101_6\Engineer101-6\obj\x86\Debug\Engineer101-6.pdb

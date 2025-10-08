@@ -1,0 +1,10 @@
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\解題\103解\06_改\06_改\bin\Debug\06_改.exe.config
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\解題\103解\06_改\06_改\bin\Debug\06_改.exe
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\解題\103解\06_改\06_改\bin\Debug\06_改.pdb
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\解題\103解\06_改\06_改\obj\Debug\06_改.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\解題\103解\06_改\06_改\obj\Debug\_06_改.Form1.resources
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\解題\103解\06_改\06_改\obj\Debug\_06_改.Properties.Resources.resources
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\解題\103解\06_改\06_改\obj\Debug\06_改.csproj.GenerateResource.cache
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\解題\103解\06_改\06_改\obj\Debug\06_改.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\解題\103解\06_改\06_改\obj\Debug\06_改.exe
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\解題\103解\06_改\06_改\obj\Debug\06_改.pdb

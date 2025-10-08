@@ -1,0 +1,16 @@
+C:\Users\user\Desktop\仇胤年\11_Q6\11_Q6\11_Q6\bin\Debug\11_Q6.exe
+C:\Users\user\Desktop\仇胤年\11_Q6\11_Q6\11_Q6\bin\Debug\11_Q6.pdb
+C:\Users\user\Desktop\仇胤年\11_Q6\11_Q6\11_Q6\obj\x86\Debug\_11_Q6.Form1.resources
+C:\Users\user\Desktop\仇胤年\11_Q6\11_Q6\11_Q6\obj\x86\Debug\_11_Q6.Properties.Resources.resources
+C:\Users\user\Desktop\仇胤年\11_Q6\11_Q6\11_Q6\obj\x86\Debug\11_Q6.csproj.GenerateResource.Cache
+C:\Users\user\Desktop\仇胤年\11_Q6\11_Q6\11_Q6\obj\x86\Debug\11_Q6.exe
+C:\Users\user\Desktop\仇胤年\11_Q6\11_Q6\11_Q6\obj\x86\Debug\11_Q6.pdb
+C:\工科賽\109 模擬賽3\11_Q6\11_Q6\11_Q6\bin\Debug\11_Q6.exe
+C:\工科賽\109 模擬賽3\11_Q6\11_Q6\11_Q6\bin\Debug\11_Q6.pdb
+C:\工科賽\109 模擬賽3\11_Q6\11_Q6\11_Q6\obj\x86\Debug\11_Q6.csprojAssemblyReference.cache
+C:\工科賽\109 模擬賽3\11_Q6\11_Q6\11_Q6\obj\x86\Debug\_11_Q6.Form1.resources
+C:\工科賽\109 模擬賽3\11_Q6\11_Q6\11_Q6\obj\x86\Debug\_11_Q6.Properties.Resources.resources
+C:\工科賽\109 模擬賽3\11_Q6\11_Q6\11_Q6\obj\x86\Debug\11_Q6.csproj.GenerateResource.cache
+C:\工科賽\109 模擬賽3\11_Q6\11_Q6\11_Q6\obj\x86\Debug\11_Q6.csproj.CoreCompileInputs.cache
+C:\工科賽\109 模擬賽3\11_Q6\11_Q6\11_Q6\obj\x86\Debug\11_Q6.exe
+C:\工科賽\109 模擬賽3\11_Q6\11_Q6\11_Q6\obj\x86\Debug\11_Q6.pdb

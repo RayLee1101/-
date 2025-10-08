@@ -1,0 +1,10 @@
+C:\工科賽\109 模擬賽2\6\109 模擬賽2-6\109 模擬賽2-6\bin\Debug\109 模擬賽2-6.exe.config
+C:\工科賽\109 模擬賽2\6\109 模擬賽2-6\109 模擬賽2-6\bin\Debug\109 模擬賽2-6.exe
+C:\工科賽\109 模擬賽2\6\109 模擬賽2-6\109 模擬賽2-6\bin\Debug\109 模擬賽2-6.pdb
+C:\工科賽\109 模擬賽2\6\109 模擬賽2-6\109 模擬賽2-6\obj\Debug\109 模擬賽2-6.csprojAssemblyReference.cache
+C:\工科賽\109 模擬賽2\6\109 模擬賽2-6\109 模擬賽2-6\obj\Debug\_109_模擬賽2_6.Form1.resources
+C:\工科賽\109 模擬賽2\6\109 模擬賽2-6\109 模擬賽2-6\obj\Debug\_109_模擬賽2_6.Properties.Resources.resources
+C:\工科賽\109 模擬賽2\6\109 模擬賽2-6\109 模擬賽2-6\obj\Debug\109 模擬賽2-6.csproj.GenerateResource.cache
+C:\工科賽\109 模擬賽2\6\109 模擬賽2-6\109 模擬賽2-6\obj\Debug\109 模擬賽2-6.csproj.CoreCompileInputs.cache
+C:\工科賽\109 模擬賽2\6\109 模擬賽2-6\109 模擬賽2-6\obj\Debug\109 模擬賽2-6.exe
+C:\工科賽\109 模擬賽2\6\109 模擬賽2-6\109 模擬賽2-6\obj\Debug\109 模擬賽2-6.pdb

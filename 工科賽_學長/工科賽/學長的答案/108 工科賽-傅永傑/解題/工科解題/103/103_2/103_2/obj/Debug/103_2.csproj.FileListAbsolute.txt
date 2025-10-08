@@ -1,0 +1,12 @@
+c:\users\user\documents\visual studio 2015\Projects\103_2\103_2\bin\Debug\103_2.exe.config
+c:\users\user\documents\visual studio 2015\Projects\103_2\103_2\bin\Debug\103_2.exe
+c:\users\user\documents\visual studio 2015\Projects\103_2\103_2\bin\Debug\103_2.pdb
+c:\users\user\documents\visual studio 2015\Projects\103_2\103_2\obj\Debug\103_2.csprojResolveAssemblyReference.cache
+c:\users\user\documents\visual studio 2015\Projects\103_2\103_2\obj\Debug\_103_2.Form1.resources
+c:\users\user\documents\visual studio 2015\Projects\103_2\103_2\obj\Debug\_103_2.Properties.Resources.resources
+c:\users\user\documents\visual studio 2015\Projects\103_2\103_2\obj\Debug\103_2.csproj.GenerateResource.Cache
+c:\users\user\documents\visual studio 2015\Projects\103_2\103_2\obj\Debug\103_2.exe
+c:\users\user\documents\visual studio 2015\Projects\103_2\103_2\obj\Debug\103_2.pdb
+D:\工科賽\工科解題\103\103_2\103_2\bin\Debug\103_2.exe.config
+D:\工科賽\工科解題\103\103_2\103_2\obj\Debug\103_2.exe
+D:\工科賽\工科解題\103\103_2\103_2\obj\Debug\103_2.pdb

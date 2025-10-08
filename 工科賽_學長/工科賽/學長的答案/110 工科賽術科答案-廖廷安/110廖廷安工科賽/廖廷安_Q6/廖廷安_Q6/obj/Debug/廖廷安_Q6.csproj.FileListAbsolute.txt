@@ -1,0 +1,10 @@
+C:\廖廷安_Contest\廖廷安_Q6\廖廷安_Q6\bin\Debug\廖廷安_Q6.exe.config
+C:\廖廷安_Contest\廖廷安_Q6\廖廷安_Q6\bin\Debug\廖廷安_Q6.exe
+C:\廖廷安_Contest\廖廷安_Q6\廖廷安_Q6\bin\Debug\廖廷安_Q6.pdb
+C:\廖廷安_Contest\廖廷安_Q6\廖廷安_Q6\obj\Debug\廖廷安_Q6.csproj.AssemblyReference.cache
+C:\廖廷安_Contest\廖廷安_Q6\廖廷安_Q6\obj\Debug\廖廷安_Q6.Form1.resources
+C:\廖廷安_Contest\廖廷安_Q6\廖廷安_Q6\obj\Debug\廖廷安_Q6.Properties.Resources.resources
+C:\廖廷安_Contest\廖廷安_Q6\廖廷安_Q6\obj\Debug\廖廷安_Q6.csproj.GenerateResource.cache
+C:\廖廷安_Contest\廖廷安_Q6\廖廷安_Q6\obj\Debug\廖廷安_Q6.csproj.CoreCompileInputs.cache
+C:\廖廷安_Contest\廖廷安_Q6\廖廷安_Q6\obj\Debug\廖廷安_Q6.exe
+C:\廖廷安_Contest\廖廷安_Q6\廖廷安_Q6\obj\Debug\廖廷安_Q6.pdb

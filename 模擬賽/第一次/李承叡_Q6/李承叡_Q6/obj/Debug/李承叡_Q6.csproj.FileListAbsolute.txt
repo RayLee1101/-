@@ -1,0 +1,8 @@
+C:\李承叡_Contest\李承叡_Q6\李承叡_Q6\bin\Debug\李承叡_Q6.exe.config
+C:\李承叡_Contest\李承叡_Q6\李承叡_Q6\bin\Debug\李承叡_Q6.exe
+C:\李承叡_Contest\李承叡_Q6\李承叡_Q6\bin\Debug\李承叡_Q6.pdb
+C:\李承叡_Contest\李承叡_Q6\李承叡_Q6\obj\Debug\李承叡_Q6.csproj.AssemblyReference.cache
+C:\李承叡_Contest\李承叡_Q6\李承叡_Q6\obj\Debug\李承叡_Q6.csproj.SuggestedBindingRedirects.cache
+C:\李承叡_Contest\李承叡_Q6\李承叡_Q6\obj\Debug\李承叡_Q6.csproj.CoreCompileInputs.cache
+C:\李承叡_Contest\李承叡_Q6\李承叡_Q6\obj\Debug\李承叡_Q6.exe
+C:\李承叡_Contest\李承叡_Q6\李承叡_Q6\obj\Debug\李承叡_Q6.pdb

@@ -1,0 +1,11 @@
+C:\Users\user\AppData\Local\Temporary Projects\Q12\bin\Debug\Q12.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q12\bin\Debug\Q12.pdb
+C:\Users\user\AppData\Local\Temporary Projects\Q12\bin\Debug\Q12.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q12\obj\x86\Debug\Q12.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\Q12\obj\x86\Debug\Q12.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\Q12\obj\x86\Debug\Q12.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q12\obj\x86\Debug\Q12.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q12\obj\x86\Debug\Q12.pdb
+F:\麗山經典\Q12\Q12\obj\x86\Debug\Q12.exe
+F:\麗山經典\Q12\Q12\obj\x86\Debug\Q12.xml
+F:\麗山經典\Q12\Q12\obj\x86\Debug\Q12.pdb

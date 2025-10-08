@@ -1,0 +1,10 @@
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q4\4X4井字遊戲\4X4井字遊戲\bin\Debug\4X4井字遊戲.exe.config
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q4\4X4井字遊戲\4X4井字遊戲\bin\Debug\4X4井字遊戲.exe
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q4\4X4井字遊戲\4X4井字遊戲\bin\Debug\4X4井字遊戲.pdb
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q4\4X4井字遊戲\4X4井字遊戲\obj\Debug\4X4井字遊戲.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q4\4X4井字遊戲\4X4井字遊戲\obj\Debug\_4X4井字遊戲.Form1.resources
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q4\4X4井字遊戲\4X4井字遊戲\obj\Debug\_4X4井字遊戲.Properties.Resources.resources
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q4\4X4井字遊戲\4X4井字遊戲\obj\Debug\4X4井字遊戲.csproj.GenerateResource.cache
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q4\4X4井字遊戲\4X4井字遊戲\obj\Debug\4X4井字遊戲.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q4\4X4井字遊戲\4X4井字遊戲\obj\Debug\4X4井字遊戲.exe
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q4\4X4井字遊戲\4X4井字遊戲\obj\Debug\4X4井字遊戲.pdb

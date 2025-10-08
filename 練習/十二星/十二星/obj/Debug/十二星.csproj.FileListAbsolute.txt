@@ -1,0 +1,10 @@
+C:\Users\rayle\OneDrive\桌面\C#\十二星\十二星\bin\Debug\十二星.exe.config
+C:\Users\rayle\OneDrive\桌面\C#\十二星\十二星\bin\Debug\十二星.exe
+C:\Users\rayle\OneDrive\桌面\C#\十二星\十二星\bin\Debug\十二星.pdb
+C:\Users\rayle\OneDrive\桌面\C#\十二星\十二星\obj\Debug\十二星.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\C#\十二星\十二星\obj\Debug\十二星.Form1.resources
+C:\Users\rayle\OneDrive\桌面\C#\十二星\十二星\obj\Debug\十二星.Properties.Resources.resources
+C:\Users\rayle\OneDrive\桌面\C#\十二星\十二星\obj\Debug\十二星.csproj.GenerateResource.cache
+C:\Users\rayle\OneDrive\桌面\C#\十二星\十二星\obj\Debug\十二星.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\C#\十二星\十二星\obj\Debug\十二星.exe
+C:\Users\rayle\OneDrive\桌面\C#\十二星\十二星\obj\Debug\十二星.pdb

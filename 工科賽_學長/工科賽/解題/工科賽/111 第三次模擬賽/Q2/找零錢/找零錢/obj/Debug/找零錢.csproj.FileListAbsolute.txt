@@ -1,0 +1,7 @@
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q2\找零錢\找零錢\bin\Debug\找零錢.exe.config
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q2\找零錢\找零錢\bin\Debug\找零錢.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q2\找零錢\找零錢\bin\Debug\找零錢.pdb
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q2\找零錢\找零錢\obj\Debug\找零錢.csproj.AssemblyReference.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q2\找零錢\找零錢\obj\Debug\找零錢.csproj.CoreCompileInputs.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q2\找零錢\找零錢\obj\Debug\找零錢.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q2\找零錢\找零錢\obj\Debug\找零錢.pdb

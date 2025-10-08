@@ -1,0 +1,29 @@
+C:\Users\user\AppData\Local\Temporary Projects\Q6\bin\Debug\Q6.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q6\bin\Debug\Q6.pdb
+C:\Users\user\AppData\Local\Temporary Projects\Q6\bin\Debug\Q6.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q6\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Users\user\AppData\Local\Temporary Projects\Q6\obj\x86\Debug\Q6.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\Q6\obj\x86\Debug\Q6.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\Q6\obj\x86\Debug\GenerateResource.read.1.tlog
+C:\Users\user\AppData\Local\Temporary Projects\Q6\obj\x86\Debug\GenerateResource.write.1.tlog
+C:\Users\user\AppData\Local\Temporary Projects\Q6\obj\x86\Debug\Q6.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q6\obj\x86\Debug\Q6.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q6\obj\x86\Debug\Q6.pdb
+E:\工科\104\Q6\Q6\obj\x86\Debug\Q6.exe
+E:\工科\104\Q6\Q6\obj\x86\Debug\Q6.xml
+E:\工科\104\Q6\Q6\obj\x86\Debug\Q6.pdb
+C:\Users\user\Desktop\104Q6\Q6\Q6\obj\x86\Debug\Q6.exe
+C:\Users\user\Desktop\104Q6\Q6\Q6\obj\x86\Debug\Q6.xml
+C:\Users\user\Desktop\104Q6\Q6\Q6\obj\x86\Debug\Q6.pdb
+C:\Users\user\Desktop\104Q6\Q6\Q6\bin\Debug\Q6.exe
+C:\Users\user\Desktop\104Q6\Q6\Q6\bin\Debug\Q6.pdb
+C:\Users\user\Desktop\104Q6\Q6\Q6\bin\Debug\Q6.xml
+C:\Users\user\Desktop\104Q6\Q6\Q6\obj\x86\Debug\Q6.Form1.resources
+C:\Users\user\Desktop\104Q6\Q6\Q6\obj\x86\Debug\Q6.Resources.resources
+C:\Users\user\Desktop\104Q6\Q6\Q6\obj\x86\Debug\Q6.vbproj.GenerateResource.Cache
+C:\Users\user\Desktop\104Q6-不使用RichTextbox版本\Q6\Q6\obj\x86\Debug\Q6.exe
+C:\Users\user\Desktop\104Q6-不使用RichTextbox版本\Q6\Q6\obj\x86\Debug\Q6.xml
+C:\Users\user\Desktop\104Q6-不使用RichTextbox版本\Q6\Q6\obj\x86\Debug\Q6.pdb
+F:\工科\104\104Q6-不使用RichTextbox版本\Q6\Q6\obj\x86\Debug\Q6.exe
+F:\工科\104\104Q6-不使用RichTextbox版本\Q6\Q6\obj\x86\Debug\Q6.xml
+F:\工科\104\104Q6-不使用RichTextbox版本\Q6\Q6\obj\x86\Debug\Q6.pdb

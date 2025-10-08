@@ -1,0 +1,11 @@
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem5 尋找第K大的位置\Problem5 尋找第K大的位置\bin\Debug\Problem5 尋找第K大的位置.exe.config
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem5 尋找第K大的位置\Problem5 尋找第K大的位置\bin\Debug\Problem5 尋找第K大的位置.exe
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem5 尋找第K大的位置\Problem5 尋找第K大的位置\bin\Debug\Problem5 尋找第K大的位置.pdb
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem5 尋找第K大的位置\Problem5 尋找第K大的位置\bin\Debug\Problem5 尋找第K大的位置.xml
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem5 尋找第K大的位置\Problem5 尋找第K大的位置\obj\Debug\Problem5 尋找第K大的位置.vbprojResolveAssemblyReference.cache
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem5 尋找第K大的位置\Problem5 尋找第K大的位置\obj\Debug\Problem5_尋找第K大的位置.Form1.resources
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem5 尋找第K大的位置\Problem5 尋找第K大的位置\obj\Debug\Problem5_尋找第K大的位置.Resources.resources
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem5 尋找第K大的位置\Problem5 尋找第K大的位置\obj\Debug\Problem5 尋找第K大的位置.vbproj.GenerateResource.Cache
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem5 尋找第K大的位置\Problem5 尋找第K大的位置\obj\Debug\Problem5 尋找第K大的位置.exe
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem5 尋找第K大的位置\Problem5 尋找第K大的位置\obj\Debug\Problem5 尋找第K大的位置.xml
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem5 尋找第K大的位置\Problem5 尋找第K大的位置\obj\Debug\Problem5 尋找第K大的位置.pdb

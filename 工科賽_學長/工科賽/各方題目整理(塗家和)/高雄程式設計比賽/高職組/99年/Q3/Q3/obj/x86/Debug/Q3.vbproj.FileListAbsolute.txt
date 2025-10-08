@@ -1,0 +1,8 @@
+E:\高雄程式設計比賽\程式\99年\Q3\Q3\bin\Debug\Q3.exe
+E:\高雄程式設計比賽\程式\99年\Q3\Q3\bin\Debug\Q3.pdb
+E:\高雄程式設計比賽\程式\99年\Q3\Q3\bin\Debug\Q3.xml
+E:\高雄程式設計比賽\程式\99年\Q3\Q3\obj\x86\Debug\Q3.Resources.resources
+E:\高雄程式設計比賽\程式\99年\Q3\Q3\obj\x86\Debug\Q3.vbproj.GenerateResource.Cache
+E:\高雄程式設計比賽\程式\99年\Q3\Q3\obj\x86\Debug\Q3.exe
+E:\高雄程式設計比賽\程式\99年\Q3\Q3\obj\x86\Debug\Q3.xml
+E:\高雄程式設計比賽\程式\99年\Q3\Q3\obj\x86\Debug\Q3.pdb

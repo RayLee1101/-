@@ -1,0 +1,18 @@
+C:\Users\user\AppData\Local\Temporary Projects\繪二元樹\bin\Debug\繪二元樹.exe
+C:\Users\user\AppData\Local\Temporary Projects\繪二元樹\bin\Debug\繪二元樹.pdb
+C:\Users\user\AppData\Local\Temporary Projects\繪二元樹\bin\Debug\繪二元樹.xml
+C:\Users\user\AppData\Local\Temporary Projects\繪二元樹\obj\x86\Debug\繪二元樹.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\繪二元樹\obj\x86\Debug\繪二元樹.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\繪二元樹\obj\x86\Debug\繪二元樹.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\繪二元樹\obj\x86\Debug\繪二元樹.exe
+C:\Users\user\AppData\Local\Temporary Projects\繪二元樹\obj\x86\Debug\繪二元樹.xml
+C:\Users\user\AppData\Local\Temporary Projects\繪二元樹\obj\x86\Debug\繪二元樹.pdb
+C:\Users\user\Desktop\繪二元樹\繪二元樹\obj\x86\Debug\繪二元樹.exe
+C:\Users\user\Desktop\繪二元樹\繪二元樹\obj\x86\Debug\繪二元樹.xml
+C:\Users\user\Desktop\繪二元樹\繪二元樹\obj\x86\Debug\繪二元樹.pdb
+C:\Users\user\Desktop\繪二元樹\繪二元樹\bin\Debug\繪二元樹.exe
+C:\Users\user\Desktop\繪二元樹\繪二元樹\bin\Debug\繪二元樹.pdb
+C:\Users\user\Desktop\繪二元樹\繪二元樹\bin\Debug\繪二元樹.xml
+C:\Users\user\Desktop\繪二元樹\繪二元樹\obj\x86\Debug\繪二元樹.Form1.resources
+C:\Users\user\Desktop\繪二元樹\繪二元樹\obj\x86\Debug\繪二元樹.Resources.resources
+C:\Users\user\Desktop\繪二元樹\繪二元樹\obj\x86\Debug\繪二元樹.vbproj.GenerateResource.Cache

@@ -1,0 +1,10 @@
+\\Mac\Home\Desktop\工科賽\解題\工科賽\111 第一次模擬賽\Q4\傳統時鐘\傳統時鐘\bin\Debug\傳統時鐘.exe.config
+\\Mac\Home\Desktop\工科賽\解題\工科賽\111 第一次模擬賽\Q4\傳統時鐘\傳統時鐘\bin\Debug\傳統時鐘.exe
+\\Mac\Home\Desktop\工科賽\解題\工科賽\111 第一次模擬賽\Q4\傳統時鐘\傳統時鐘\bin\Debug\傳統時鐘.pdb
+\\Mac\Home\Desktop\工科賽\解題\工科賽\111 第一次模擬賽\Q4\傳統時鐘\傳統時鐘\obj\Debug\傳統時鐘.csproj.AssemblyReference.cache
+\\Mac\Home\Desktop\工科賽\解題\工科賽\111 第一次模擬賽\Q4\傳統時鐘\傳統時鐘\obj\Debug\傳統時鐘.Form1.resources
+\\Mac\Home\Desktop\工科賽\解題\工科賽\111 第一次模擬賽\Q4\傳統時鐘\傳統時鐘\obj\Debug\傳統時鐘.Properties.Resources.resources
+\\Mac\Home\Desktop\工科賽\解題\工科賽\111 第一次模擬賽\Q4\傳統時鐘\傳統時鐘\obj\Debug\傳統時鐘.csproj.GenerateResource.cache
+\\Mac\Home\Desktop\工科賽\解題\工科賽\111 第一次模擬賽\Q4\傳統時鐘\傳統時鐘\obj\Debug\傳統時鐘.csproj.CoreCompileInputs.cache
+\\Mac\Home\Desktop\工科賽\解題\工科賽\111 第一次模擬賽\Q4\傳統時鐘\傳統時鐘\obj\Debug\傳統時鐘.exe
+\\Mac\Home\Desktop\工科賽\解題\工科賽\111 第一次模擬賽\Q4\傳統時鐘\傳統時鐘\obj\Debug\傳統時鐘.pdb

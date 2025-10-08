@@ -1,0 +1,10 @@
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q6\簡易霍夫曼解碼\簡易霍夫曼解碼\bin\Debug\簡易霍夫曼解碼.exe.config
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q6\簡易霍夫曼解碼\簡易霍夫曼解碼\bin\Debug\簡易霍夫曼解碼.exe
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q6\簡易霍夫曼解碼\簡易霍夫曼解碼\bin\Debug\簡易霍夫曼解碼.pdb
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q6\簡易霍夫曼解碼\簡易霍夫曼解碼\obj\Debug\簡易霍夫曼解碼.csproj.AssemblyReference.cache
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q6\簡易霍夫曼解碼\簡易霍夫曼解碼\obj\Debug\簡易霍夫曼解碼.Form1.resources
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q6\簡易霍夫曼解碼\簡易霍夫曼解碼\obj\Debug\簡易霍夫曼解碼.Properties.Resources.resources
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q6\簡易霍夫曼解碼\簡易霍夫曼解碼\obj\Debug\簡易霍夫曼解碼.csproj.GenerateResource.cache
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q6\簡易霍夫曼解碼\簡易霍夫曼解碼\obj\Debug\簡易霍夫曼解碼.csproj.CoreCompileInputs.cache
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q6\簡易霍夫曼解碼\簡易霍夫曼解碼\obj\Debug\簡易霍夫曼解碼.exe
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q6\簡易霍夫曼解碼\簡易霍夫曼解碼\obj\Debug\簡易霍夫曼解碼.pdb

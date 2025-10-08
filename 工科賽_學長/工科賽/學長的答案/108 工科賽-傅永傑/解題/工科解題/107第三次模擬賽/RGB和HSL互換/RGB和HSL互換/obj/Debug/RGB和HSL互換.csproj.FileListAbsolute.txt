@@ -1,0 +1,9 @@
+D:\工科賽\解題\工科解題\107第三次模擬賽\RGB和HSL互換\RGB和HSL互換\bin\Debug\RGB和HSL互換.exe.config
+D:\工科賽\解題\工科解題\107第三次模擬賽\RGB和HSL互換\RGB和HSL互換\bin\Debug\RGB和HSL互換.exe
+D:\工科賽\解題\工科解題\107第三次模擬賽\RGB和HSL互換\RGB和HSL互換\bin\Debug\RGB和HSL互換.pdb
+D:\工科賽\解題\工科解題\107第三次模擬賽\RGB和HSL互換\RGB和HSL互換\obj\Debug\RGB和HSL互換.csprojResolveAssemblyReference.cache
+D:\工科賽\解題\工科解題\107第三次模擬賽\RGB和HSL互換\RGB和HSL互換\obj\Debug\RGB和HSL互換.Form1.resources
+D:\工科賽\解題\工科解題\107第三次模擬賽\RGB和HSL互換\RGB和HSL互換\obj\Debug\RGB和HSL互換.Properties.Resources.resources
+D:\工科賽\解題\工科解題\107第三次模擬賽\RGB和HSL互換\RGB和HSL互換\obj\Debug\RGB和HSL互換.csproj.GenerateResource.Cache
+D:\工科賽\解題\工科解題\107第三次模擬賽\RGB和HSL互換\RGB和HSL互換\obj\Debug\RGB和HSL互換.exe
+D:\工科賽\解題\工科解題\107第三次模擬賽\RGB和HSL互換\RGB和HSL互換\obj\Debug\RGB和HSL互換.pdb

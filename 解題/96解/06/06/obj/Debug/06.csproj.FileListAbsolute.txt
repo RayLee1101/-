@@ -1,0 +1,10 @@
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\解題\96解\06\06\bin\Debug\06.exe.config
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\解題\96解\06\06\bin\Debug\06.exe
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\解題\96解\06\06\bin\Debug\06.pdb
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\解題\96解\06\06\obj\Debug\06.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\解題\96解\06\06\obj\Debug\_06.Form1.resources
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\解題\96解\06\06\obj\Debug\_06.Properties.Resources.resources
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\解題\96解\06\06\obj\Debug\06.csproj.GenerateResource.cache
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\解題\96解\06\06\obj\Debug\06.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\解題\96解\06\06\obj\Debug\06.exe
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\解題\96解\06\06\obj\Debug\06.pdb

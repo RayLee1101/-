@@ -1,0 +1,3 @@
+C:\Users\STDA\AppData\Local\Temporary Projects\塗家和_Q5\obj\x86\Release\塗家和_Q5.Form1.resources
+C:\Users\STDA\AppData\Local\Temporary Projects\塗家和_Q5\obj\x86\Release\塗家和_Q5.Resources.resources
+C:\Users\STDA\AppData\Local\Temporary Projects\塗家和_Q5\obj\x86\Release\塗家和_Q5.vbproj.GenerateResource.Cache

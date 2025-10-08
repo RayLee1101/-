@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q6\最長遞增子序列\最長遞增子序列\bin\Debug\最長遞增子序列.exe.config
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q6\最長遞增子序列\最長遞增子序列\bin\Debug\最長遞增子序列.exe
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q6\最長遞增子序列\最長遞增子序列\bin\Debug\最長遞增子序列.pdb
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q6\最長遞增子序列\最長遞增子序列\obj\Debug\最長遞增子序列.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q6\最長遞增子序列\最長遞增子序列\obj\Debug\最長遞增子序列.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q6\最長遞增子序列\最長遞增子序列\obj\Debug\最長遞增子序列.exe
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q6\最長遞增子序列\最長遞增子序列\obj\Debug\最長遞增子序列.pdb

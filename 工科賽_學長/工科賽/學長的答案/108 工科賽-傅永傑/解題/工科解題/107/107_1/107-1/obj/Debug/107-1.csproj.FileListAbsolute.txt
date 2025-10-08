@@ -1,0 +1,18 @@
+c:\users\user\documents\visual studio 2015\Projects\107-1\107-1\bin\Debug\107-1.exe.config
+c:\users\user\documents\visual studio 2015\Projects\107-1\107-1\bin\Debug\107-1.exe
+c:\users\user\documents\visual studio 2015\Projects\107-1\107-1\bin\Debug\107-1.pdb
+c:\users\user\documents\visual studio 2015\Projects\107-1\107-1\obj\Debug\107-1.csprojResolveAssemblyReference.cache
+c:\users\user\documents\visual studio 2015\Projects\107-1\107-1\obj\Debug\_107_1.Form1.resources
+c:\users\user\documents\visual studio 2015\Projects\107-1\107-1\obj\Debug\_107_1.Properties.Resources.resources
+c:\users\user\documents\visual studio 2015\Projects\107-1\107-1\obj\Debug\107-1.csproj.GenerateResource.Cache
+c:\users\user\documents\visual studio 2015\Projects\107-1\107-1\obj\Debug\107-1.exe
+c:\users\user\documents\visual studio 2015\Projects\107-1\107-1\obj\Debug\107-1.pdb
+D:\工科賽\工科解題\107_1\107-1\bin\Debug\107-1.exe.config
+D:\工科賽\工科解題\107_1\107-1\obj\Debug\107-1.exe
+D:\工科賽\工科解題\107_1\107-1\obj\Debug\107-1.pdb
+D:\工科賽\工科解題\107_1\107-1\bin\Debug\107-1.exe
+D:\工科賽\工科解題\107_1\107-1\bin\Debug\107-1.pdb
+D:\工科賽\工科解題\107_1\107-1\obj\Debug\107-1.csprojResolveAssemblyReference.cache
+D:\工科賽\工科解題\107_1\107-1\obj\Debug\_107_1.Form1.resources
+D:\工科賽\工科解題\107_1\107-1\obj\Debug\_107_1.Properties.Resources.resources
+D:\工科賽\工科解題\107_1\107-1\obj\Debug\107-1.csproj.GenerateResource.Cache

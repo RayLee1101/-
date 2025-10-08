@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\104商科\Problem4\Q1\Q1\bin\Debug\Q1.exe
+C:\Users\user\Desktop\104商科\Problem4\Q1\Q1\bin\Debug\Q1.pdb
+C:\Users\user\Desktop\104商科\Problem4\Q1\Q1\bin\Debug\Q1.xml
+C:\Users\user\Desktop\104商科\Problem4\Q1\Q1\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Users\user\Desktop\104商科\Problem4\Q1\Q1\obj\x86\Debug\Q1.Form1.resources
+C:\Users\user\Desktop\104商科\Problem4\Q1\Q1\obj\x86\Debug\Q1.Resources.resources
+C:\Users\user\Desktop\104商科\Problem4\Q1\Q1\obj\x86\Debug\GenerateResource.read.1.tlog
+C:\Users\user\Desktop\104商科\Problem4\Q1\Q1\obj\x86\Debug\GenerateResource.write.1.tlog
+C:\Users\user\Desktop\104商科\Problem4\Q1\Q1\obj\x86\Debug\Q1.exe
+C:\Users\user\Desktop\104商科\Problem4\Q1\Q1\obj\x86\Debug\Q1.xml
+C:\Users\user\Desktop\104商科\Problem4\Q1\Q1\obj\x86\Debug\Q1.pdb
+G:\商科技藝競賽歷屆試題(塗家和)\104\Problem4\Q1\Q1\obj\x86\Debug\Q1.exe
+G:\商科技藝競賽歷屆試題(塗家和)\104\Problem4\Q1\Q1\obj\x86\Debug\Q1.xml
+G:\商科技藝競賽歷屆試題(塗家和)\104\Problem4\Q1\Q1\obj\x86\Debug\Q1.pdb

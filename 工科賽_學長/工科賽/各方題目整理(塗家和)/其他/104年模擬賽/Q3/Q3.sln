@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Basic Express 2010
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Q3", "Q3\Q3.vbproj", "{D94C8403-5052-4BF4-B34B-40CD326F9853}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D94C8403-5052-4BF4-B34B-40CD326F9853}.Debug|x86.ActiveCfg = Debug|x86
+		{D94C8403-5052-4BF4-B34B-40CD326F9853}.Debug|x86.Build.0 = Debug|x86
+		{D94C8403-5052-4BF4-B34B-40CD326F9853}.Release|x86.ActiveCfg = Release|x86
+		{D94C8403-5052-4BF4-B34B-40CD326F9853}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

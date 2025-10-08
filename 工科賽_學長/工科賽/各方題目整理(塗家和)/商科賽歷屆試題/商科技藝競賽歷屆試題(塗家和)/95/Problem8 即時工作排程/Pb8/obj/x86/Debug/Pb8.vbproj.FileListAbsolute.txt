@@ -1,0 +1,12 @@
+C:\Users\user\Desktop\Pb8\Pb8\bin\Debug\Pb8.exe
+C:\Users\user\Desktop\Pb8\Pb8\bin\Debug\Pb8.pdb
+C:\Users\user\Desktop\Pb8\Pb8\bin\Debug\Pb8.xml
+C:\Users\user\Desktop\Pb8\Pb8\obj\x86\Debug\Pb8.Form1.resources
+C:\Users\user\Desktop\Pb8\Pb8\obj\x86\Debug\Pb8.Resources.resources
+C:\Users\user\Desktop\Pb8\Pb8\obj\x86\Debug\Pb8.vbproj.GenerateResource.Cache
+C:\Users\user\Desktop\Pb8\Pb8\obj\x86\Debug\Pb8.exe
+C:\Users\user\Desktop\Pb8\Pb8\obj\x86\Debug\Pb8.xml
+C:\Users\user\Desktop\Pb8\Pb8\obj\x86\Debug\Pb8.pdb
+D:\商科技藝競賽歷屆試題(塗家和)\95\Problem8 即時工作排程\Pb8\obj\x86\Debug\Pb8.exe
+D:\商科技藝競賽歷屆試題(塗家和)\95\Problem8 即時工作排程\Pb8\obj\x86\Debug\Pb8.xml
+D:\商科技藝競賽歷屆試題(塗家和)\95\Problem8 即時工作排程\Pb8\obj\x86\Debug\Pb8.pdb

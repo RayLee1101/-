@@ -1,0 +1,8 @@
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\112模擬賽\第一次\李承叡_Q4\李承叡_Q4\bin\Debug\李承叡_Q4.exe.config
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\112模擬賽\第一次\李承叡_Q4\李承叡_Q4\bin\Debug\李承叡_Q4.exe
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\112模擬賽\第一次\李承叡_Q4\李承叡_Q4\bin\Debug\李承叡_Q4.pdb
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\112模擬賽\第一次\李承叡_Q4\李承叡_Q4\obj\Debug\李承叡_Q4.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\112模擬賽\第一次\李承叡_Q4\李承叡_Q4\obj\Debug\李承叡_Q4.csproj.SuggestedBindingRedirects.cache
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\112模擬賽\第一次\李承叡_Q4\李承叡_Q4\obj\Debug\李承叡_Q4.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\112模擬賽\第一次\李承叡_Q4\李承叡_Q4\obj\Debug\李承叡_Q4.exe
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\112模擬賽\第一次\李承叡_Q4\李承叡_Q4\obj\Debug\李承叡_Q4.pdb

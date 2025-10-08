@@ -1,0 +1,12 @@
+C:\Users\user\AppData\Local\Temporary Projects\102 複利計算\bin\Debug\102 複利計算.exe
+C:\Users\user\AppData\Local\Temporary Projects\102 複利計算\bin\Debug\102 複利計算.pdb
+C:\Users\user\AppData\Local\Temporary Projects\102 複利計算\bin\Debug\102 複利計算.xml
+C:\Users\user\AppData\Local\Temporary Projects\102 複利計算\obj\x86\Debug\_102_複利計算.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\102 複利計算\obj\x86\Debug\_102_複利計算.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\102 複利計算\obj\x86\Debug\102 複利計算.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\102 複利計算\obj\x86\Debug\102 複利計算.exe
+C:\Users\user\AppData\Local\Temporary Projects\102 複利計算\obj\x86\Debug\102 複利計算.xml
+C:\Users\user\AppData\Local\Temporary Projects\102 複利計算\obj\x86\Debug\102 複利計算.pdb
+F:\TQC術科\102 複利計算\102 複利計算\obj\x86\Debug\102 複利計算.exe
+F:\TQC術科\102 複利計算\102 複利計算\obj\x86\Debug\102 複利計算.xml
+F:\TQC術科\102 複利計算\102 複利計算\obj\x86\Debug\102 複利計算.pdb

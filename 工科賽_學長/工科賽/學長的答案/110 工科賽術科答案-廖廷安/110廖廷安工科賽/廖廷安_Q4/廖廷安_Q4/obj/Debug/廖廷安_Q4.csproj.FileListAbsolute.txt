@@ -1,0 +1,7 @@
+C:\廖廷安_Contest\廖廷安_Q4\廖廷安_Q4\bin\Debug\廖廷安_Q4.exe.config
+C:\廖廷安_Contest\廖廷安_Q4\廖廷安_Q4\bin\Debug\廖廷安_Q4.exe
+C:\廖廷安_Contest\廖廷安_Q4\廖廷安_Q4\bin\Debug\廖廷安_Q4.pdb
+C:\廖廷安_Contest\廖廷安_Q4\廖廷安_Q4\obj\Debug\廖廷安_Q4.csproj.AssemblyReference.cache
+C:\廖廷安_Contest\廖廷安_Q4\廖廷安_Q4\obj\Debug\廖廷安_Q4.csproj.CoreCompileInputs.cache
+C:\廖廷安_Contest\廖廷安_Q4\廖廷安_Q4\obj\Debug\廖廷安_Q4.exe
+C:\廖廷安_Contest\廖廷安_Q4\廖廷安_Q4\obj\Debug\廖廷安_Q4.pdb

@@ -1,0 +1,15 @@
+C:\Users\user\AppData\Local\Temporary Projects\EightQueen\bin\Debug\EightQueen.exe
+C:\Users\user\AppData\Local\Temporary Projects\EightQueen\bin\Debug\EightQueen.pdb
+C:\Users\user\AppData\Local\Temporary Projects\EightQueen\obj\x86\Debug\EightQueen.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\EightQueen\obj\x86\Debug\EightQueen.Properties.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\EightQueen\obj\x86\Debug\EightQueen.csproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\EightQueen\obj\x86\Debug\EightQueen.exe
+C:\Users\user\AppData\Local\Temporary Projects\EightQueen\obj\x86\Debug\EightQueen.pdb
+D:\工科賽\工科解題\EightQueen\EightQueen\obj\x86\Debug\EightQueen.exe
+D:\工科賽\工科解題\EightQueen\EightQueen\obj\x86\Debug\EightQueen.pdb
+D:\工科賽\工科解題\EightQueen\EightQueen\bin\Debug\EightQueen.exe
+D:\工科賽\工科解題\EightQueen\EightQueen\bin\Debug\EightQueen.pdb
+D:\工科賽\工科解題\EightQueen\EightQueen\obj\x86\Debug\EightQueen.csprojResolveAssemblyReference.cache
+D:\工科賽\工科解題\EightQueen\EightQueen\obj\x86\Debug\EightQueen.Form1.resources
+D:\工科賽\工科解題\EightQueen\EightQueen\obj\x86\Debug\EightQueen.Properties.Resources.resources
+D:\工科賽\工科解題\EightQueen\EightQueen\obj\x86\Debug\EightQueen.csproj.GenerateResource.Cache

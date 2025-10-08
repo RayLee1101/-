@@ -1,0 +1,9 @@
+F:\TQC術科\205 小行事曆\205 小行事曆\bin\Debug\205 小行事曆.exe
+F:\TQC術科\205 小行事曆\205 小行事曆\bin\Debug\205 小行事曆.pdb
+F:\TQC術科\205 小行事曆\205 小行事曆\bin\Debug\205 小行事曆.xml
+F:\TQC術科\205 小行事曆\205 小行事曆\obj\x86\Debug\_205_小行事曆.Form1.resources
+F:\TQC術科\205 小行事曆\205 小行事曆\obj\x86\Debug\_205_小行事曆.Resources.resources
+F:\TQC術科\205 小行事曆\205 小行事曆\obj\x86\Debug\205 小行事曆.vbproj.GenerateResource.Cache
+F:\TQC術科\205 小行事曆\205 小行事曆\obj\x86\Debug\205 小行事曆.exe
+F:\TQC術科\205 小行事曆\205 小行事曆\obj\x86\Debug\205 小行事曆.xml
+F:\TQC術科\205 小行事曆\205 小行事曆\obj\x86\Debug\205 小行事曆.pdb

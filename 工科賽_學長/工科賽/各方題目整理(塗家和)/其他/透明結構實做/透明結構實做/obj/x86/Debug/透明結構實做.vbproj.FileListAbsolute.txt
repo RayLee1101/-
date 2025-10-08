@@ -1,0 +1,9 @@
+C:\Users\user\Desktop\透明結構實做\透明結構實做\bin\Debug\透明結構實做.exe
+C:\Users\user\Desktop\透明結構實做\透明結構實做\bin\Debug\透明結構實做.pdb
+C:\Users\user\Desktop\透明結構實做\透明結構實做\bin\Debug\透明結構實做.xml
+C:\Users\user\Desktop\透明結構實做\透明結構實做\obj\x86\Debug\透明結構實做.Form1.resources
+C:\Users\user\Desktop\透明結構實做\透明結構實做\obj\x86\Debug\透明結構實做.Resources.resources
+C:\Users\user\Desktop\透明結構實做\透明結構實做\obj\x86\Debug\透明結構實做.vbproj.GenerateResource.Cache
+C:\Users\user\Desktop\透明結構實做\透明結構實做\obj\x86\Debug\透明結構實做.exe
+C:\Users\user\Desktop\透明結構實做\透明結構實做\obj\x86\Debug\透明結構實做.xml
+C:\Users\user\Desktop\透明結構實做\透明結構實做\obj\x86\Debug\透明結構實做.pdb

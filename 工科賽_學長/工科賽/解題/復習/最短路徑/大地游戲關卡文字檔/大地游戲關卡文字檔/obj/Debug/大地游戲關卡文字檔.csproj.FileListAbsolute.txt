@@ -1,0 +1,7 @@
+\\Mac\Home\Desktop\工科賽\解題\復習\最短路徑\大地游戲關卡文字檔\大地游戲關卡文字檔\bin\Debug\大地游戲關卡文字檔.exe.config
+\\Mac\Home\Desktop\工科賽\解題\復習\最短路徑\大地游戲關卡文字檔\大地游戲關卡文字檔\bin\Debug\大地游戲關卡文字檔.exe
+\\Mac\Home\Desktop\工科賽\解題\復習\最短路徑\大地游戲關卡文字檔\大地游戲關卡文字檔\bin\Debug\大地游戲關卡文字檔.pdb
+\\Mac\Home\Desktop\工科賽\解題\復習\最短路徑\大地游戲關卡文字檔\大地游戲關卡文字檔\obj\Debug\大地游戲關卡文字檔.csproj.AssemblyReference.cache
+\\Mac\Home\Desktop\工科賽\解題\復習\最短路徑\大地游戲關卡文字檔\大地游戲關卡文字檔\obj\Debug\大地游戲關卡文字檔.csproj.CoreCompileInputs.cache
+\\Mac\Home\Desktop\工科賽\解題\復習\最短路徑\大地游戲關卡文字檔\大地游戲關卡文字檔\obj\Debug\大地游戲關卡文字檔.exe
+\\Mac\Home\Desktop\工科賽\解題\復習\最短路徑\大地游戲關卡文字檔\大地游戲關卡文字檔\obj\Debug\大地游戲關卡文字檔.pdb

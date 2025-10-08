@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.32929.386
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "文字搜尋及取代", "文字搜尋及取代\文字搜尋及取代.csproj", "{1CD11305-4A66-4546-8EF0-A1407A83C847}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1CD11305-4A66-4546-8EF0-A1407A83C847}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1CD11305-4A66-4546-8EF0-A1407A83C847}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1CD11305-4A66-4546-8EF0-A1407A83C847}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1CD11305-4A66-4546-8EF0-A1407A83C847}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2063AAA1-A3B5-478A-875C-59303303A023}
+	EndGlobalSection
+EndGlobal

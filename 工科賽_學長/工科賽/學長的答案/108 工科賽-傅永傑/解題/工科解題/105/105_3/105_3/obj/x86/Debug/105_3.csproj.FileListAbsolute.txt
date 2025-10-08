@@ -1,0 +1,7 @@
+C:\Users\user\Documents\Visual Studio 2010\Projects\105_3\105_3\bin\Debug\105_3.exe
+C:\Users\user\Documents\Visual Studio 2010\Projects\105_3\105_3\bin\Debug\105_3.pdb
+C:\Users\user\Documents\Visual Studio 2010\Projects\105_3\105_3\obj\x86\Debug\105_3.csprojResolveAssemblyReference.cache
+C:\Users\user\Documents\Visual Studio 2010\Projects\105_3\105_3\obj\x86\Debug\105_3.exe
+C:\Users\user\Documents\Visual Studio 2010\Projects\105_3\105_3\obj\x86\Debug\105_3.pdb
+D:\工科賽\工科解題\105\105_3\105_3\obj\x86\Debug\105_3.exe
+D:\工科賽\工科解題\105\105_3\105_3\obj\x86\Debug\105_3.pdb

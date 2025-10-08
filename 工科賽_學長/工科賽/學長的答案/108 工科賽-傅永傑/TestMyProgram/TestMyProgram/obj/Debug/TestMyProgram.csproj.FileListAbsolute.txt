@@ -1,0 +1,6 @@
+D:\工科賽\TestMyProgram\TestMyProgram\bin\Debug\TestMyProgram.exe.config
+D:\工科賽\TestMyProgram\TestMyProgram\bin\Debug\TestMyProgram.exe
+D:\工科賽\TestMyProgram\TestMyProgram\bin\Debug\TestMyProgram.pdb
+D:\工科賽\TestMyProgram\TestMyProgram\obj\Debug\TestMyProgram.csprojResolveAssemblyReference.cache
+D:\工科賽\TestMyProgram\TestMyProgram\obj\Debug\TestMyProgram.exe
+D:\工科賽\TestMyProgram\TestMyProgram\obj\Debug\TestMyProgram.pdb

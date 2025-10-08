@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Basic Express 2010
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "質數尋找及計算", "質數尋找及計算\質數尋找及計算.vbproj", "{5917E5F4-A80D-430B-861C-1CC8BF00D0A4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5917E5F4-A80D-430B-861C-1CC8BF00D0A4}.Debug|x86.ActiveCfg = Debug|x86
+		{5917E5F4-A80D-430B-861C-1CC8BF00D0A4}.Debug|x86.Build.0 = Debug|x86
+		{5917E5F4-A80D-430B-861C-1CC8BF00D0A4}.Release|x86.ActiveCfg = Release|x86
+		{5917E5F4-A80D-430B-861C-1CC8BF00D0A4}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

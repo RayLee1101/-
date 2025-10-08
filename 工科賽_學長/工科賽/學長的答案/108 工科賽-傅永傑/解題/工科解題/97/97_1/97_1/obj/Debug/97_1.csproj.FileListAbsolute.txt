@@ -1,0 +1,19 @@
+c:\users\user\documents\visual studio 2015\Projects\97_1\97_1\bin\Debug\97_1.exe.config
+c:\users\user\documents\visual studio 2015\Projects\97_1\97_1\bin\Debug\97_1.exe
+c:\users\user\documents\visual studio 2015\Projects\97_1\97_1\bin\Debug\97_1.pdb
+c:\users\user\documents\visual studio 2015\Projects\97_1\97_1\obj\Debug\97_1.csprojResolveAssemblyReference.cache
+c:\users\user\documents\visual studio 2015\Projects\97_1\97_1\obj\Debug\_97_1.Form1.resources
+c:\users\user\documents\visual studio 2015\Projects\97_1\97_1\obj\Debug\_97_1.Properties.Resources.resources
+c:\users\user\documents\visual studio 2015\Projects\97_1\97_1\obj\Debug\97_1.csproj.GenerateResource.Cache
+c:\users\user\documents\visual studio 2015\Projects\97_1\97_1\obj\Debug\97_1.exe
+c:\users\user\documents\visual studio 2015\Projects\97_1\97_1\obj\Debug\97_1.pdb
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\108 工科賽-傅永傑\解題\工科解題\97\97_1\97_1\bin\Debug\97_1.exe.config
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\108 工科賽-傅永傑\解題\工科解題\97\97_1\97_1\bin\Debug\97_1.exe
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\108 工科賽-傅永傑\解題\工科解題\97\97_1\97_1\bin\Debug\97_1.pdb
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\108 工科賽-傅永傑\解題\工科解題\97\97_1\97_1\obj\Debug\97_1.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\108 工科賽-傅永傑\解題\工科解題\97\97_1\97_1\obj\Debug\_97_1.Form1.resources
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\108 工科賽-傅永傑\解題\工科解題\97\97_1\97_1\obj\Debug\_97_1.Properties.Resources.resources
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\108 工科賽-傅永傑\解題\工科解題\97\97_1\97_1\obj\Debug\97_1.csproj.GenerateResource.cache
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\108 工科賽-傅永傑\解題\工科解題\97\97_1\97_1\obj\Debug\97_1.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\108 工科賽-傅永傑\解題\工科解題\97\97_1\97_1\obj\Debug\97_1.exe
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\108 工科賽-傅永傑\解題\工科解題\97\97_1\97_1\obj\Debug\97_1.pdb

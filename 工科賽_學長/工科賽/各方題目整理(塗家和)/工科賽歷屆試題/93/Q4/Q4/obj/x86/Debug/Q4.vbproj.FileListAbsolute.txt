@@ -1,0 +1,8 @@
+D:\工科\93\Q4\Q4\bin\Debug\Q4.exe
+D:\工科\93\Q4\Q4\bin\Debug\Q4.pdb
+D:\工科\93\Q4\Q4\bin\Debug\Q4.xml
+D:\工科\93\Q4\Q4\obj\x86\Debug\Q4.Resources.resources
+D:\工科\93\Q4\Q4\obj\x86\Debug\Q4.vbproj.GenerateResource.Cache
+D:\工科\93\Q4\Q4\obj\x86\Debug\Q4.exe
+D:\工科\93\Q4\Q4\obj\x86\Debug\Q4.xml
+D:\工科\93\Q4\Q4\obj\x86\Debug\Q4.pdb

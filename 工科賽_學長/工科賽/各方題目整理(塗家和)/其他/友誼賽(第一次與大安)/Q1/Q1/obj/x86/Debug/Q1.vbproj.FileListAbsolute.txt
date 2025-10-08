@@ -1,0 +1,24 @@
+C:\Users\STDA\AppData\Local\Temporary Projects\Q1\bin\Debug\Q1.exe
+C:\Users\STDA\AppData\Local\Temporary Projects\Q1\bin\Debug\Q1.pdb
+C:\Users\STDA\AppData\Local\Temporary Projects\Q1\bin\Debug\Q1.xml
+C:\Users\STDA\AppData\Local\Temporary Projects\Q1\obj\x86\Debug\Q1.Form1.resources
+C:\Users\STDA\AppData\Local\Temporary Projects\Q1\obj\x86\Debug\Q1.Resources.resources
+C:\Users\STDA\AppData\Local\Temporary Projects\Q1\obj\x86\Debug\Q1.vbproj.GenerateResource.Cache
+C:\Users\STDA\AppData\Local\Temporary Projects\Q1\obj\x86\Debug\Q1.exe
+C:\Users\STDA\AppData\Local\Temporary Projects\Q1\obj\x86\Debug\Q1.xml
+C:\Users\STDA\AppData\Local\Temporary Projects\Q1\obj\x86\Debug\Q1.pdb
+C:\Users\STDA\Desktop\Q1\Q1\obj\x86\Debug\Q1.exe
+C:\Users\STDA\Desktop\Q1\Q1\obj\x86\Debug\Q1.xml
+C:\Users\STDA\Desktop\Q1\Q1\obj\x86\Debug\Q1.pdb
+C:\Users\STDA\Desktop\Q1\Q1\bin\Debug\Q1.exe
+C:\Users\STDA\Desktop\Q1\Q1\bin\Debug\Q1.pdb
+C:\Users\STDA\Desktop\Q1\Q1\bin\Debug\Q1.xml
+C:\Users\STDA\Desktop\Q1\Q1\obj\x86\Debug\Q1.Form1.resources
+C:\Users\STDA\Desktop\Q1\Q1\obj\x86\Debug\Q1.Resources.resources
+C:\Users\STDA\Desktop\Q1\Q1\obj\x86\Debug\Q1.vbproj.GenerateResource.Cache
+F:\工科\友誼賽\Q1\Q1\obj\x86\Debug\Q1.exe
+F:\工科\友誼賽\Q1\Q1\obj\x86\Debug\Q1.xml
+F:\工科\友誼賽\Q1\Q1\obj\x86\Debug\Q1.pdb
+E:\各方題目整理(塗家和)\其他\友誼賽(第一次與大安)\Q1\Q1\obj\x86\Debug\Q1.exe
+E:\各方題目整理(塗家和)\其他\友誼賽(第一次與大安)\Q1\Q1\obj\x86\Debug\Q1.xml
+E:\各方題目整理(塗家和)\其他\友誼賽(第一次與大安)\Q1\Q1\obj\x86\Debug\Q1.pdb

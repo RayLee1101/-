@@ -1,0 +1,7 @@
+C:\Users\rayle\OneDrive\桌面\C#\中序轉後序\中序轉後序\bin\Debug\中序轉後序.exe.config
+C:\Users\rayle\OneDrive\桌面\C#\中序轉後序\中序轉後序\bin\Debug\中序轉後序.exe
+C:\Users\rayle\OneDrive\桌面\C#\中序轉後序\中序轉後序\bin\Debug\中序轉後序.pdb
+C:\Users\rayle\OneDrive\桌面\C#\中序轉後序\中序轉後序\obj\Debug\中序轉後序.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\C#\中序轉後序\中序轉後序\obj\Debug\中序轉後序.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\C#\中序轉後序\中序轉後序\obj\Debug\中序轉後序.exe
+C:\Users\rayle\OneDrive\桌面\C#\中序轉後序\中序轉後序\obj\Debug\中序轉後序.pdb

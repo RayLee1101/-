@@ -1,0 +1,18 @@
+C:\Users\STDA\AppData\Local\Temporary Projects\p12\bin\Debug\p12.exe
+C:\Users\STDA\AppData\Local\Temporary Projects\p12\bin\Debug\p12.pdb
+C:\Users\STDA\AppData\Local\Temporary Projects\p12\bin\Debug\p12.xml
+C:\Users\STDA\AppData\Local\Temporary Projects\p12\obj\x86\Debug\p12.Form1.resources
+C:\Users\STDA\AppData\Local\Temporary Projects\p12\obj\x86\Debug\p12.Resources.resources
+C:\Users\STDA\AppData\Local\Temporary Projects\p12\obj\x86\Debug\p12.vbproj.GenerateResource.Cache
+C:\Users\STDA\AppData\Local\Temporary Projects\p12\obj\x86\Debug\p12.exe
+C:\Users\STDA\AppData\Local\Temporary Projects\p12\obj\x86\Debug\p12.xml
+C:\Users\STDA\AppData\Local\Temporary Projects\p12\obj\x86\Debug\p12.pdb
+C:\測試輸入檔\Problem1\2\p12\p12\obj\x86\Debug\p12.exe
+C:\測試輸入檔\Problem1\2\p12\p12\obj\x86\Debug\p12.xml
+C:\測試輸入檔\Problem1\2\p12\p12\obj\x86\Debug\p12.pdb
+C:\測試輸入檔\Problem1\2\p12\p12\bin\Debug\p12.exe
+C:\測試輸入檔\Problem1\2\p12\p12\bin\Debug\p12.pdb
+C:\測試輸入檔\Problem1\2\p12\p12\bin\Debug\p12.xml
+C:\測試輸入檔\Problem1\2\p12\p12\obj\x86\Debug\p12.Form1.resources
+C:\測試輸入檔\Problem1\2\p12\p12\obj\x86\Debug\p12.Resources.resources
+C:\測試輸入檔\Problem1\2\p12\p12\obj\x86\Debug\p12.vbproj.GenerateResource.Cache

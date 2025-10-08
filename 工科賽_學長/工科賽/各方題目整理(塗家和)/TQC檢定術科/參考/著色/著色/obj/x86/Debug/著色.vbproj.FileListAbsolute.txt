@@ -1,0 +1,18 @@
+C:\Users\user\AppData\Local\Temporary Projects\著色\bin\Debug\著色.exe
+C:\Users\user\AppData\Local\Temporary Projects\著色\bin\Debug\著色.pdb
+C:\Users\user\AppData\Local\Temporary Projects\著色\bin\Debug\著色.xml
+C:\Users\user\AppData\Local\Temporary Projects\著色\obj\x86\Debug\著色.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\著色\obj\x86\Debug\著色.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\著色\obj\x86\Debug\著色.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\著色\obj\x86\Debug\著色.exe
+C:\Users\user\AppData\Local\Temporary Projects\著色\obj\x86\Debug\著色.xml
+C:\Users\user\AppData\Local\Temporary Projects\著色\obj\x86\Debug\著色.pdb
+G:\TQC術科\參考\著色\著色\obj\x86\Debug\著色.exe
+G:\TQC術科\參考\著色\著色\obj\x86\Debug\著色.xml
+G:\TQC術科\參考\著色\著色\obj\x86\Debug\著色.pdb
+G:\TQC術科\參考\著色\著色\bin\Debug\著色.exe
+G:\TQC術科\參考\著色\著色\bin\Debug\著色.pdb
+G:\TQC術科\參考\著色\著色\bin\Debug\著色.xml
+G:\TQC術科\參考\著色\著色\obj\x86\Debug\著色.Form1.resources
+G:\TQC術科\參考\著色\著色\obj\x86\Debug\著色.Resources.resources
+G:\TQC術科\參考\著色\著色\obj\x86\Debug\著色.vbproj.GenerateResource.Cache

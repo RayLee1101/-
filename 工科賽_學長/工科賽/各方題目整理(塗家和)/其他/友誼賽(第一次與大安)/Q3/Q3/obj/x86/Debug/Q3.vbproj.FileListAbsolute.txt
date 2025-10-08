@@ -1,0 +1,27 @@
+C:\Users\STDA\AppData\Local\Temporary Projects\Q3\bin\Debug\Q3.exe
+C:\Users\STDA\AppData\Local\Temporary Projects\Q3\bin\Debug\Q3.pdb
+C:\Users\STDA\AppData\Local\Temporary Projects\Q3\bin\Debug\Q3.xml
+C:\Users\STDA\AppData\Local\Temporary Projects\Q3\obj\x86\Debug\Q3.Form1.resources
+C:\Users\STDA\AppData\Local\Temporary Projects\Q3\obj\x86\Debug\Q3.Resources.resources
+C:\Users\STDA\AppData\Local\Temporary Projects\Q3\obj\x86\Debug\Q3.vbproj.GenerateResource.Cache
+C:\Users\STDA\AppData\Local\Temporary Projects\Q3\obj\x86\Debug\Q3.exe
+C:\Users\STDA\AppData\Local\Temporary Projects\Q3\obj\x86\Debug\Q3.xml
+C:\Users\STDA\AppData\Local\Temporary Projects\Q3\obj\x86\Debug\Q3.pdb
+C:\Users\STDA\Desktop\Q3\Q3\obj\x86\Debug\Q3.exe
+C:\Users\STDA\Desktop\Q3\Q3\obj\x86\Debug\Q3.xml
+C:\Users\STDA\Desktop\Q3\Q3\obj\x86\Debug\Q3.pdb
+C:\Users\STDA\Desktop\Q3\Q3\bin\Debug\Q3.exe
+C:\Users\STDA\Desktop\Q3\Q3\bin\Debug\Q3.pdb
+C:\Users\STDA\Desktop\Q3\Q3\bin\Debug\Q3.xml
+C:\Users\STDA\Desktop\Q3\Q3\obj\x86\Debug\Q3.Form1.resources
+C:\Users\STDA\Desktop\Q3\Q3\obj\x86\Debug\Q3.Resources.resources
+C:\Users\STDA\Desktop\Q3\Q3\obj\x86\Debug\Q3.vbproj.GenerateResource.Cache
+F:\工科\友誼賽\Q3\Q3\obj\x86\Debug\Q3.exe
+F:\工科\友誼賽\Q3\Q3\obj\x86\Debug\Q3.xml
+F:\工科\友誼賽\Q3\Q3\obj\x86\Debug\Q3.pdb
+F:\工科\友誼賽\Q3\Q3\bin\Debug\Q3.exe
+F:\工科\友誼賽\Q3\Q3\bin\Debug\Q3.pdb
+F:\工科\友誼賽\Q3\Q3\bin\Debug\Q3.xml
+F:\工科\友誼賽\Q3\Q3\obj\x86\Debug\Q3.Form1.resources
+F:\工科\友誼賽\Q3\Q3\obj\x86\Debug\Q3.Resources.resources
+F:\工科\友誼賽\Q3\Q3\obj\x86\Debug\Q3.vbproj.GenerateResource.Cache

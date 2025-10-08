@@ -1,0 +1,10 @@
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q4\灰階影像直方圖\灰階影像直方圖\bin\Debug\灰階影像直方圖.exe.config
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q4\灰階影像直方圖\灰階影像直方圖\bin\Debug\灰階影像直方圖.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q4\灰階影像直方圖\灰階影像直方圖\bin\Debug\灰階影像直方圖.pdb
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q4\灰階影像直方圖\灰階影像直方圖\obj\Debug\灰階影像直方圖.csproj.AssemblyReference.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q4\灰階影像直方圖\灰階影像直方圖\obj\Debug\灰階影像直方圖.Form1.resources
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q4\灰階影像直方圖\灰階影像直方圖\obj\Debug\灰階影像直方圖.Properties.Resources.resources
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q4\灰階影像直方圖\灰階影像直方圖\obj\Debug\灰階影像直方圖.csproj.GenerateResource.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q4\灰階影像直方圖\灰階影像直方圖\obj\Debug\灰階影像直方圖.csproj.CoreCompileInputs.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q4\灰階影像直方圖\灰階影像直方圖\obj\Debug\灰階影像直方圖.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\111 第三次模擬賽\Q4\灰階影像直方圖\灰階影像直方圖\obj\Debug\灰階影像直方圖.pdb

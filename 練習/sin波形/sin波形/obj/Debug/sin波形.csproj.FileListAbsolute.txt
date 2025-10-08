@@ -1,0 +1,10 @@
+C:\Users\rayle\OneDrive\桌面\C#\sin波形\sin波形\bin\Debug\sin波形.exe.config
+C:\Users\rayle\OneDrive\桌面\C#\sin波形\sin波形\bin\Debug\sin波形.exe
+C:\Users\rayle\OneDrive\桌面\C#\sin波形\sin波形\bin\Debug\sin波形.pdb
+C:\Users\rayle\OneDrive\桌面\C#\sin波形\sin波形\obj\Debug\sin波形.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\C#\sin波形\sin波形\obj\Debug\sin波形.Form1.resources
+C:\Users\rayle\OneDrive\桌面\C#\sin波形\sin波形\obj\Debug\sin波形.Properties.Resources.resources
+C:\Users\rayle\OneDrive\桌面\C#\sin波形\sin波形\obj\Debug\sin波形.csproj.GenerateResource.cache
+C:\Users\rayle\OneDrive\桌面\C#\sin波形\sin波形\obj\Debug\sin波形.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\C#\sin波形\sin波形\obj\Debug\sin波形.exe
+C:\Users\rayle\OneDrive\桌面\C#\sin波形\sin波形\obj\Debug\sin波形.pdb

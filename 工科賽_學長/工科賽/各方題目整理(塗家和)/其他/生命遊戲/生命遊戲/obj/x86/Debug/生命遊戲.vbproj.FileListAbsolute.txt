@@ -1,0 +1,27 @@
+C:\Users\user\AppData\Local\Temporary Projects\生命遊戲\bin\Debug\生命遊戲.exe
+C:\Users\user\AppData\Local\Temporary Projects\生命遊戲\bin\Debug\生命遊戲.pdb
+C:\Users\user\AppData\Local\Temporary Projects\生命遊戲\bin\Debug\生命遊戲.xml
+C:\Users\user\AppData\Local\Temporary Projects\生命遊戲\obj\x86\Debug\生命遊戲.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\生命遊戲\obj\x86\Debug\生命遊戲.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\生命遊戲\obj\x86\Debug\生命遊戲.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\生命遊戲\obj\x86\Debug\生命遊戲.exe
+C:\Users\user\AppData\Local\Temporary Projects\生命遊戲\obj\x86\Debug\生命遊戲.xml
+C:\Users\user\AppData\Local\Temporary Projects\生命遊戲\obj\x86\Debug\生命遊戲.pdb
+E:\工科賽準備歷史\其他\生命遊戲\生命遊戲\obj\x86\Debug\生命遊戲.exe
+E:\工科賽準備歷史\其他\生命遊戲\生命遊戲\obj\x86\Debug\生命遊戲.xml
+E:\工科賽準備歷史\其他\生命遊戲\生命遊戲\obj\x86\Debug\生命遊戲.pdb
+E:\工科賽準備歷史\其他\生命遊戲\生命遊戲\bin\Debug\生命遊戲.exe
+E:\工科賽準備歷史\其他\生命遊戲\生命遊戲\bin\Debug\生命遊戲.pdb
+E:\工科賽準備歷史\其他\生命遊戲\生命遊戲\bin\Debug\生命遊戲.xml
+E:\工科賽準備歷史\其他\生命遊戲\生命遊戲\obj\x86\Debug\生命遊戲.Form1.resources
+E:\工科賽準備歷史\其他\生命遊戲\生命遊戲\obj\x86\Debug\生命遊戲.Resources.resources
+E:\工科賽準備歷史\其他\生命遊戲\生命遊戲\obj\x86\Debug\生命遊戲.vbproj.GenerateResource.Cache
+E:\各方題目整理(塗家和)\其他\生命遊戲\生命遊戲\obj\x86\Debug\生命遊戲.exe
+E:\各方題目整理(塗家和)\其他\生命遊戲\生命遊戲\obj\x86\Debug\生命遊戲.xml
+E:\各方題目整理(塗家和)\其他\生命遊戲\生命遊戲\obj\x86\Debug\生命遊戲.pdb
+E:\各方題目整理(塗家和)\其他\生命遊戲\生命遊戲\bin\Debug\生命遊戲.exe
+E:\各方題目整理(塗家和)\其他\生命遊戲\生命遊戲\bin\Debug\生命遊戲.pdb
+E:\各方題目整理(塗家和)\其他\生命遊戲\生命遊戲\bin\Debug\生命遊戲.xml
+E:\各方題目整理(塗家和)\其他\生命遊戲\生命遊戲\obj\x86\Debug\生命遊戲.Form1.resources
+E:\各方題目整理(塗家和)\其他\生命遊戲\生命遊戲\obj\x86\Debug\生命遊戲.Resources.resources
+E:\各方題目整理(塗家和)\其他\生命遊戲\生命遊戲\obj\x86\Debug\生命遊戲.vbproj.GenerateResource.Cache

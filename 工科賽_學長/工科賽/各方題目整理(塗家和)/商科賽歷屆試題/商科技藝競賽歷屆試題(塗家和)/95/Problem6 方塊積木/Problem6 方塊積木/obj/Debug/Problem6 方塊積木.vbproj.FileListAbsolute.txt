@@ -1,0 +1,11 @@
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem6 方塊積木\Problem6 方塊積木\bin\Debug\Problem6 方塊積木.exe.config
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem6 方塊積木\Problem6 方塊積木\bin\Debug\Problem6 方塊積木.exe
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem6 方塊積木\Problem6 方塊積木\bin\Debug\Problem6 方塊積木.pdb
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem6 方塊積木\Problem6 方塊積木\bin\Debug\Problem6 方塊積木.xml
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem6 方塊積木\Problem6 方塊積木\obj\Debug\Problem6 方塊積木.vbprojResolveAssemblyReference.cache
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem6 方塊積木\Problem6 方塊積木\obj\Debug\Problem6_方塊積木.Form1.resources
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem6 方塊積木\Problem6 方塊積木\obj\Debug\Problem6_方塊積木.Resources.resources
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem6 方塊積木\Problem6 方塊積木\obj\Debug\Problem6 方塊積木.vbproj.GenerateResource.Cache
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem6 方塊積木\Problem6 方塊積木\obj\Debug\Problem6 方塊積木.exe
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem6 方塊積木\Problem6 方塊積木\obj\Debug\Problem6 方塊積木.xml
+G:\商科技藝競賽歷屆試題(塗家和)\95\Problem6 方塊積木\Problem6 方塊積木\obj\Debug\Problem6 方塊積木.pdb

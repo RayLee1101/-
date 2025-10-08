@@ -1,0 +1,8 @@
+F:\麗山經典\Q14\Q14\bin\Debug\Q14.exe
+F:\麗山經典\Q14\Q14\bin\Debug\Q14.pdb
+F:\麗山經典\Q14\Q14\bin\Debug\Q14.xml
+F:\麗山經典\Q14\Q14\obj\x86\Debug\Q14.Resources.resources
+F:\麗山經典\Q14\Q14\obj\x86\Debug\Q14.vbproj.GenerateResource.Cache
+F:\麗山經典\Q14\Q14\obj\x86\Debug\Q14.exe
+F:\麗山經典\Q14\Q14\obj\x86\Debug\Q14.xml
+F:\麗山經典\Q14\Q14\obj\x86\Debug\Q14.pdb

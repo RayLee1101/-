@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Basic Express 2010
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "著色", "著色\著色.vbproj", "{7F382B9B-2BBF-48BD-99EA-E61EDE8FEEC8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7F382B9B-2BBF-48BD-99EA-E61EDE8FEEC8}.Debug|x86.ActiveCfg = Debug|x86
+		{7F382B9B-2BBF-48BD-99EA-E61EDE8FEEC8}.Debug|x86.Build.0 = Debug|x86
+		{7F382B9B-2BBF-48BD-99EA-E61EDE8FEEC8}.Release|x86.ActiveCfg = Release|x86
+		{7F382B9B-2BBF-48BD-99EA-E61EDE8FEEC8}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

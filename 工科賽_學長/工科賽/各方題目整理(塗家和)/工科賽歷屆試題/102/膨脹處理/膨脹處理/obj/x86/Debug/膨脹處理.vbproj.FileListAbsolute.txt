@@ -1,0 +1,9 @@
+C:\Users\user\AppData\Local\Temporary Projects\膨脹處理\bin\Debug\膨脹處理.exe
+C:\Users\user\AppData\Local\Temporary Projects\膨脹處理\bin\Debug\膨脹處理.pdb
+C:\Users\user\AppData\Local\Temporary Projects\膨脹處理\bin\Debug\膨脹處理.xml
+C:\Users\user\AppData\Local\Temporary Projects\膨脹處理\obj\x86\Debug\膨脹處理.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\膨脹處理\obj\x86\Debug\膨脹處理.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\膨脹處理\obj\x86\Debug\膨脹處理.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\膨脹處理\obj\x86\Debug\膨脹處理.exe
+C:\Users\user\AppData\Local\Temporary Projects\膨脹處理\obj\x86\Debug\膨脹處理.xml
+C:\Users\user\AppData\Local\Temporary Projects\膨脹處理\obj\x86\Debug\膨脹處理.pdb

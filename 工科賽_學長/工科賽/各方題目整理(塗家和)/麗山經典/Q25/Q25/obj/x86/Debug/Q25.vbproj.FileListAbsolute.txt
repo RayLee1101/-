@@ -1,0 +1,16 @@
+C:\Users\user\AppData\Local\Temporary Projects\Q25\bin\Debug\Q25.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q25\bin\Debug\Q25.pdb
+C:\Users\user\AppData\Local\Temporary Projects\Q25\bin\Debug\Q25.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q25\obj\x86\Debug\Q25.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\Q25\obj\x86\Debug\Q25.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\Q25\obj\x86\Debug\Q25.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q25\obj\x86\Debug\Q25.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q25\obj\x86\Debug\Q25.pdb
+C:\Users\user\Desktop\麗山經典\Q25\Q25\obj\x86\Debug\Q25.exe
+C:\Users\user\Desktop\麗山經典\Q25\Q25\obj\x86\Debug\Q25.xml
+C:\Users\user\Desktop\麗山經典\Q25\Q25\obj\x86\Debug\Q25.pdb
+C:\Users\user\Desktop\麗山經典\Q25\Q25\bin\Debug\Q25.exe
+C:\Users\user\Desktop\麗山經典\Q25\Q25\bin\Debug\Q25.pdb
+C:\Users\user\Desktop\麗山經典\Q25\Q25\bin\Debug\Q25.xml
+C:\Users\user\Desktop\麗山經典\Q25\Q25\obj\x86\Debug\Q25.Resources.resources
+C:\Users\user\Desktop\麗山經典\Q25\Q25\obj\x86\Debug\Q25.vbproj.GenerateResource.Cache

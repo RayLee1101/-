@@ -1,0 +1,9 @@
+C:\Users\STDA\AppData\Local\Temporary Projects\塗家和\bin\Debug\塗家和.exe
+C:\Users\STDA\AppData\Local\Temporary Projects\塗家和\bin\Debug\塗家和.pdb
+C:\Users\STDA\AppData\Local\Temporary Projects\塗家和\bin\Debug\塗家和.xml
+C:\Users\STDA\AppData\Local\Temporary Projects\塗家和\obj\x86\Debug\塗家和.Form1.resources
+C:\Users\STDA\AppData\Local\Temporary Projects\塗家和\obj\x86\Debug\塗家和.Resources.resources
+C:\Users\STDA\AppData\Local\Temporary Projects\塗家和\obj\x86\Debug\塗家和.vbproj.GenerateResource.Cache
+C:\Users\STDA\AppData\Local\Temporary Projects\塗家和\obj\x86\Debug\塗家和.exe
+C:\Users\STDA\AppData\Local\Temporary Projects\塗家和\obj\x86\Debug\塗家和.xml
+C:\Users\STDA\AppData\Local\Temporary Projects\塗家和\obj\x86\Debug\塗家和.pdb

@@ -1,0 +1,7 @@
+C:\File\工科賽\研習\2020.07.18\101-3\101-3\bin\Debug\101-3.exe.config
+C:\File\工科賽\研習\2020.07.18\101-3\101-3\bin\Debug\101-3.exe
+C:\File\工科賽\研習\2020.07.18\101-3\101-3\bin\Debug\101-3.pdb
+C:\File\工科賽\研習\2020.07.18\101-3\101-3\obj\Debug\101-3.csprojAssemblyReference.cache
+C:\File\工科賽\研習\2020.07.18\101-3\101-3\obj\Debug\101-3.csproj.CoreCompileInputs.cache
+C:\File\工科賽\研習\2020.07.18\101-3\101-3\obj\Debug\101-3.exe
+C:\File\工科賽\研習\2020.07.18\101-3\101-3\obj\Debug\101-3.pdb

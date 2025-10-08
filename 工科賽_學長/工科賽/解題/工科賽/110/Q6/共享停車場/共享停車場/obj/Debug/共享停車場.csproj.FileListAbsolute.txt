@@ -1,0 +1,6 @@
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q6\共享停車場\共享停車場\bin\Debug\共享停車場.exe.config
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q6\共享停車場\共享停車場\bin\Debug\共享停車場.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q6\共享停車場\共享停車場\bin\Debug\共享停車場.pdb
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q6\共享停車場\共享停車場\obj\Debug\共享停車場.csproj.CoreCompileInputs.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q6\共享停車場\共享停車場\obj\Debug\共享停車場.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q6\共享停車場\共享停車場\obj\Debug\共享停車場.pdb

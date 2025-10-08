@@ -1,0 +1,6 @@
+D:\工科賽\資料\搜尋演算法驗證\搜尋演算法驗證\bin\Debug\搜尋演算法驗證.exe.config
+D:\工科賽\資料\搜尋演算法驗證\搜尋演算法驗證\bin\Debug\搜尋演算法驗證.exe
+D:\工科賽\資料\搜尋演算法驗證\搜尋演算法驗證\bin\Debug\搜尋演算法驗證.pdb
+D:\工科賽\資料\搜尋演算法驗證\搜尋演算法驗證\obj\Debug\搜尋演算法驗證.csprojResolveAssemblyReference.cache
+D:\工科賽\資料\搜尋演算法驗證\搜尋演算法驗證\obj\Debug\搜尋演算法驗證.exe
+D:\工科賽\資料\搜尋演算法驗證\搜尋演算法驗證\obj\Debug\搜尋演算法驗證.pdb

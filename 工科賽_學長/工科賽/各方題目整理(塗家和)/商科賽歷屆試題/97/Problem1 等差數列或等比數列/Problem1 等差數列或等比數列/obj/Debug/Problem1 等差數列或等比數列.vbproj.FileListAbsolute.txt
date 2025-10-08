@@ -1,0 +1,11 @@
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem1 等差數列或等比數列\Problem1 等差數列或等比數列\bin\Debug\Problem1 等差數列或等比數列.exe.config
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem1 等差數列或等比數列\Problem1 等差數列或等比數列\bin\Debug\Problem1 等差數列或等比數列.exe
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem1 等差數列或等比數列\Problem1 等差數列或等比數列\bin\Debug\Problem1 等差數列或等比數列.pdb
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem1 等差數列或等比數列\Problem1 等差數列或等比數列\bin\Debug\Problem1 等差數列或等比數列.xml
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem1 等差數列或等比數列\Problem1 等差數列或等比數列\obj\Debug\Problem1 等差數列或等比數列.vbprojResolveAssemblyReference.cache
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem1 等差數列或等比數列\Problem1 等差數列或等比數列\obj\Debug\Problem1_等差數列或等比數列.Form1.resources
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem1 等差數列或等比數列\Problem1 等差數列或等比數列\obj\Debug\Problem1_等差數列或等比數列.Resources.resources
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem1 等差數列或等比數列\Problem1 等差數列或等比數列\obj\Debug\Problem1 等差數列或等比數列.vbproj.GenerateResource.Cache
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem1 等差數列或等比數列\Problem1 等差數列或等比數列\obj\Debug\Problem1 等差數列或等比數列.exe
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem1 等差數列或等比數列\Problem1 等差數列或等比數列\obj\Debug\Problem1 等差數列或等比數列.xml
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem1 等差數列或等比數列\Problem1 等差數列或等比數列\obj\Debug\Problem1 等差數列或等比數列.pdb

@@ -1,0 +1,14 @@
+C:\File\工科賽\108\108-5\108-5\bin\Debug\108-5.exe.config
+C:\File\工科賽\108\108-5\108-5\bin\Debug\108-5.exe
+C:\File\工科賽\108\108-5\108-5\bin\Debug\108-5.pdb
+C:\File\工科賽\108\108-5\108-5\obj\Debug\108-5.csprojAssemblyReference.cache
+C:\File\工科賽\108\108-5\108-5\obj\Debug\108-5.csproj.CoreCompileInputs.cache
+C:\File\工科賽\108\108-5\108-5\obj\Debug\108-5.exe
+C:\File\工科賽\108\108-5\108-5\obj\Debug\108-5.pdb
+C:\工科賽\108\5\108-5\bin\Debug\108-5.exe.config
+C:\工科賽\108\5\108-5\bin\Debug\108-5.exe
+C:\工科賽\108\5\108-5\bin\Debug\108-5.pdb
+C:\工科賽\108\5\108-5\obj\Debug\108-5.csprojAssemblyReference.cache
+C:\工科賽\108\5\108-5\obj\Debug\108-5.csproj.CoreCompileInputs.cache
+C:\工科賽\108\5\108-5\obj\Debug\108-5.exe
+C:\工科賽\108\5\108-5\obj\Debug\108-5.pdb

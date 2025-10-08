@@ -1,0 +1,9 @@
+F:\TQC術科\202 熱門手機品牌票選\202 熱門手機品牌票選\bin\Debug\202 熱門手機品牌票選.exe
+F:\TQC術科\202 熱門手機品牌票選\202 熱門手機品牌票選\bin\Debug\202 熱門手機品牌票選.pdb
+F:\TQC術科\202 熱門手機品牌票選\202 熱門手機品牌票選\bin\Debug\202 熱門手機品牌票選.xml
+F:\TQC術科\202 熱門手機品牌票選\202 熱門手機品牌票選\obj\x86\Debug\_202_熱門手機品牌票選.Form1.resources
+F:\TQC術科\202 熱門手機品牌票選\202 熱門手機品牌票選\obj\x86\Debug\_202_熱門手機品牌票選.Resources.resources
+F:\TQC術科\202 熱門手機品牌票選\202 熱門手機品牌票選\obj\x86\Debug\202 熱門手機品牌票選.vbproj.GenerateResource.Cache
+F:\TQC術科\202 熱門手機品牌票選\202 熱門手機品牌票選\obj\x86\Debug\202 熱門手機品牌票選.exe
+F:\TQC術科\202 熱門手機品牌票選\202 熱門手機品牌票選\obj\x86\Debug\202 熱門手機品牌票選.xml
+F:\TQC術科\202 熱門手機品牌票選\202 熱門手機品牌票選\obj\x86\Debug\202 熱門手機品牌票選.pdb

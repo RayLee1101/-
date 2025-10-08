@@ -1,0 +1,7 @@
+C:\Users\rayle\OneDrive\桌面\C#\File\Open\Open\bin\Debug\Open.exe.config
+C:\Users\rayle\OneDrive\桌面\C#\File\Open\Open\bin\Debug\Open.exe
+C:\Users\rayle\OneDrive\桌面\C#\File\Open\Open\bin\Debug\Open.pdb
+C:\Users\rayle\OneDrive\桌面\C#\File\Open\Open\obj\Debug\Open.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\C#\File\Open\Open\obj\Debug\Open.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\C#\File\Open\Open\obj\Debug\Open.exe
+C:\Users\rayle\OneDrive\桌面\C#\File\Open\Open\obj\Debug\Open.pdb

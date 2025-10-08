@@ -1,0 +1,11 @@
+I:\商科技藝競賽歷屆試題(塗家和)\99\Problem 3 字串特徵的判斷\子題1\子題1\bin\Debug\子題1.exe.config
+I:\商科技藝競賽歷屆試題(塗家和)\99\Problem 3 字串特徵的判斷\子題1\子題1\bin\Debug\子題1.exe
+I:\商科技藝競賽歷屆試題(塗家和)\99\Problem 3 字串特徵的判斷\子題1\子題1\bin\Debug\子題1.pdb
+I:\商科技藝競賽歷屆試題(塗家和)\99\Problem 3 字串特徵的判斷\子題1\子題1\bin\Debug\子題1.xml
+I:\商科技藝競賽歷屆試題(塗家和)\99\Problem 3 字串特徵的判斷\子題1\子題1\obj\Debug\子題1.vbprojResolveAssemblyReference.cache
+I:\商科技藝競賽歷屆試題(塗家和)\99\Problem 3 字串特徵的判斷\子題1\子題1\obj\Debug\子題1.Resources.resources
+I:\商科技藝競賽歷屆試題(塗家和)\99\Problem 3 字串特徵的判斷\子題1\子題1\obj\Debug\子題1.vbproj.GenerateResource.Cache
+I:\商科技藝競賽歷屆試題(塗家和)\99\Problem 3 字串特徵的判斷\子題1\子題1\obj\Debug\子題1.exe
+I:\商科技藝競賽歷屆試題(塗家和)\99\Problem 3 字串特徵的判斷\子題1\子題1\obj\Debug\子題1.xml
+I:\商科技藝競賽歷屆試題(塗家和)\99\Problem 3 字串特徵的判斷\子題1\子題1\obj\Debug\子題1.pdb
+I:\商科技藝競賽歷屆試題(塗家和)\99\Problem 3 字串特徵的判斷\子題1\子題1\obj\Debug\子題1.Form1.resources

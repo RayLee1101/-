@@ -1,0 +1,6 @@
+c:\users\user\documents\visual studio 2015\Projects\93_6\93_6\bin\Debug\93_6.exe.config
+c:\users\user\documents\visual studio 2015\Projects\93_6\93_6\bin\Debug\93_6.exe
+c:\users\user\documents\visual studio 2015\Projects\93_6\93_6\bin\Debug\93_6.pdb
+c:\users\user\documents\visual studio 2015\Projects\93_6\93_6\obj\Debug\93_6.csprojResolveAssemblyReference.cache
+c:\users\user\documents\visual studio 2015\Projects\93_6\93_6\obj\Debug\93_6.exe
+c:\users\user\documents\visual studio 2015\Projects\93_6\93_6\obj\Debug\93_6.pdb

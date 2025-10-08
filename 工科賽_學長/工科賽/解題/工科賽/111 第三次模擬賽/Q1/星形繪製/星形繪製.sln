@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.32929.386
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "星形繪製", "星形繪製\星形繪製.csproj", "{F0F37D6C-CE41-4B29-8B19-53A483A13BE3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F0F37D6C-CE41-4B29-8B19-53A483A13BE3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F0F37D6C-CE41-4B29-8B19-53A483A13BE3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F0F37D6C-CE41-4B29-8B19-53A483A13BE3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F0F37D6C-CE41-4B29-8B19-53A483A13BE3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C04DC8F0-4F95-4767-BECC-0EEA5C6606B0}
+	EndGlobalSection
+EndGlobal

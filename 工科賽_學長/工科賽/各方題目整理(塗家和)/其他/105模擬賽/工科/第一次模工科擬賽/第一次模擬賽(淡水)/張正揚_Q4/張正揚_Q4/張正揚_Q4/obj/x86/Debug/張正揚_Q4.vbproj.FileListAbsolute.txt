@@ -1,0 +1,9 @@
+C:\張正揚_Q4\張正揚_Q4\張正揚_Q4\bin\Debug\張正揚_Q4.exe
+C:\張正揚_Q4\張正揚_Q4\張正揚_Q4\bin\Debug\張正揚_Q4.pdb
+C:\張正揚_Q4\張正揚_Q4\張正揚_Q4\bin\Debug\張正揚_Q4.xml
+C:\張正揚_Q4\張正揚_Q4\張正揚_Q4\obj\x86\Debug\WindowsApplication1.Form1.resources
+C:\張正揚_Q4\張正揚_Q4\張正揚_Q4\obj\x86\Debug\WindowsApplication1.Resources.resources
+C:\張正揚_Q4\張正揚_Q4\張正揚_Q4\obj\x86\Debug\張正揚_Q4.vbproj.GenerateResource.Cache
+C:\張正揚_Q4\張正揚_Q4\張正揚_Q4\obj\x86\Debug\張正揚_Q4.exe
+C:\張正揚_Q4\張正揚_Q4\張正揚_Q4\obj\x86\Debug\張正揚_Q4.xml
+C:\張正揚_Q4\張正揚_Q4\張正揚_Q4\obj\x86\Debug\張正揚_Q4.pdb

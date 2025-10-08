@@ -1,0 +1,18 @@
+C:\Users\STDA\AppData\Local\Temporary Projects\p32\bin\Debug\p32.exe
+C:\Users\STDA\AppData\Local\Temporary Projects\p32\bin\Debug\p32.pdb
+C:\Users\STDA\AppData\Local\Temporary Projects\p32\bin\Debug\p32.xml
+C:\Users\STDA\AppData\Local\Temporary Projects\p32\obj\x86\Debug\p32.Form1.resources
+C:\Users\STDA\AppData\Local\Temporary Projects\p32\obj\x86\Debug\p32.Resources.resources
+C:\Users\STDA\AppData\Local\Temporary Projects\p32\obj\x86\Debug\p32.vbproj.GenerateResource.Cache
+C:\Users\STDA\AppData\Local\Temporary Projects\p32\obj\x86\Debug\p32.exe
+C:\Users\STDA\AppData\Local\Temporary Projects\p32\obj\x86\Debug\p32.xml
+C:\Users\STDA\AppData\Local\Temporary Projects\p32\obj\x86\Debug\p32.pdb
+C:\Users\STDA\Desktop\p32\p32\obj\x86\Debug\p32.exe
+C:\Users\STDA\Desktop\p32\p32\obj\x86\Debug\p32.xml
+C:\Users\STDA\Desktop\p32\p32\obj\x86\Debug\p32.pdb
+C:\Users\STDA\Desktop\p32\p32\bin\Debug\p32.exe
+C:\Users\STDA\Desktop\p32\p32\bin\Debug\p32.pdb
+C:\Users\STDA\Desktop\p32\p32\bin\Debug\p32.xml
+C:\Users\STDA\Desktop\p32\p32\obj\x86\Debug\p32.Form1.resources
+C:\Users\STDA\Desktop\p32\p32\obj\x86\Debug\p32.Resources.resources
+C:\Users\STDA\Desktop\p32\p32\obj\x86\Debug\p32.vbproj.GenerateResource.Cache

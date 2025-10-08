@@ -1,0 +1,27 @@
+C:\Users\user\AppData\Local\Temporary Projects\204 網頁編輯\bin\Debug\204 網頁編輯.exe
+C:\Users\user\AppData\Local\Temporary Projects\204 網頁編輯\bin\Debug\204 網頁編輯.pdb
+C:\Users\user\AppData\Local\Temporary Projects\204 網頁編輯\bin\Debug\204 網頁編輯.xml
+C:\Users\user\AppData\Local\Temporary Projects\204 網頁編輯\obj\x86\Debug\_204_網頁編輯.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\204 網頁編輯\obj\x86\Debug\_204_網頁編輯.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\204 網頁編輯\obj\x86\Debug\204 網頁編輯.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\204 網頁編輯\obj\x86\Debug\204 網頁編輯.exe
+C:\Users\user\AppData\Local\Temporary Projects\204 網頁編輯\obj\x86\Debug\204 網頁編輯.xml
+C:\Users\user\AppData\Local\Temporary Projects\204 網頁編輯\obj\x86\Debug\204 網頁編輯.pdb
+F:\TQC術科\204 網頁編輯\204 網頁編輯\obj\x86\Debug\204 網頁編輯.exe
+F:\TQC術科\204 網頁編輯\204 網頁編輯\obj\x86\Debug\204 網頁編輯.xml
+F:\TQC術科\204 網頁編輯\204 網頁編輯\obj\x86\Debug\204 網頁編輯.pdb
+F:\TQC術科\204 網頁編輯\204 網頁編輯\bin\Debug\204 網頁編輯.exe
+F:\TQC術科\204 網頁編輯\204 網頁編輯\bin\Debug\204 網頁編輯.pdb
+F:\TQC術科\204 網頁編輯\204 網頁編輯\bin\Debug\204 網頁編輯.xml
+F:\TQC術科\204 網頁編輯\204 網頁編輯\obj\x86\Debug\_204_網頁編輯.Form1.resources
+F:\TQC術科\204 網頁編輯\204 網頁編輯\obj\x86\Debug\_204_網頁編輯.Resources.resources
+F:\TQC術科\204 網頁編輯\204 網頁編輯\obj\x86\Debug\204 網頁編輯.vbproj.GenerateResource.Cache
+E:\各方題目整理(塗家和)\TQC檢定術科\204 網頁編輯\204 網頁編輯\obj\x86\Debug\204 網頁編輯.exe
+E:\各方題目整理(塗家和)\TQC檢定術科\204 網頁編輯\204 網頁編輯\obj\x86\Debug\204 網頁編輯.xml
+E:\各方題目整理(塗家和)\TQC檢定術科\204 網頁編輯\204 網頁編輯\obj\x86\Debug\204 網頁編輯.pdb
+E:\各方題目整理(塗家和)\TQC檢定術科\204 網頁編輯\204 網頁編輯\bin\Debug\204 網頁編輯.exe
+E:\各方題目整理(塗家和)\TQC檢定術科\204 網頁編輯\204 網頁編輯\bin\Debug\204 網頁編輯.pdb
+E:\各方題目整理(塗家和)\TQC檢定術科\204 網頁編輯\204 網頁編輯\bin\Debug\204 網頁編輯.xml
+E:\各方題目整理(塗家和)\TQC檢定術科\204 網頁編輯\204 網頁編輯\obj\x86\Debug\_204_網頁編輯.Form1.resources
+E:\各方題目整理(塗家和)\TQC檢定術科\204 網頁編輯\204 網頁編輯\obj\x86\Debug\_204_網頁編輯.Resources.resources
+E:\各方題目整理(塗家和)\TQC檢定術科\204 網頁編輯\204 網頁編輯\obj\x86\Debug\204 網頁編輯.vbproj.GenerateResource.Cache

@@ -1,0 +1,21 @@
+C:\Users\user\AppData\Local\Temporary Projects\將資訊隱藏在BMP圖檔中\bin\Debug\將資訊隱藏在BMP圖檔中.exe
+C:\Users\user\AppData\Local\Temporary Projects\將資訊隱藏在BMP圖檔中\bin\Debug\將資訊隱藏在BMP圖檔中.pdb
+C:\Users\user\AppData\Local\Temporary Projects\將資訊隱藏在BMP圖檔中\bin\Debug\將資訊隱藏在BMP圖檔中.xml
+C:\Users\user\AppData\Local\Temporary Projects\將資訊隱藏在BMP圖檔中\obj\x86\Debug\將資訊隱藏在BMP圖檔中.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\將資訊隱藏在BMP圖檔中\obj\x86\Debug\將資訊隱藏在BMP圖檔中.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\將資訊隱藏在BMP圖檔中\obj\x86\Debug\將資訊隱藏在BMP圖檔中.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\將資訊隱藏在BMP圖檔中\obj\x86\Debug\將資訊隱藏在BMP圖檔中.exe
+C:\Users\user\AppData\Local\Temporary Projects\將資訊隱藏在BMP圖檔中\obj\x86\Debug\將資訊隱藏在BMP圖檔中.xml
+C:\Users\user\AppData\Local\Temporary Projects\將資訊隱藏在BMP圖檔中\obj\x86\Debug\將資訊隱藏在BMP圖檔中.pdb
+C:\Users\user\Desktop\將資訊隱藏在BMP圖檔中\將資訊隱藏在BMP圖檔中\obj\x86\Debug\將資訊隱藏在BMP圖檔中.exe
+C:\Users\user\Desktop\將資訊隱藏在BMP圖檔中\將資訊隱藏在BMP圖檔中\obj\x86\Debug\將資訊隱藏在BMP圖檔中.xml
+C:\Users\user\Desktop\將資訊隱藏在BMP圖檔中\將資訊隱藏在BMP圖檔中\obj\x86\Debug\將資訊隱藏在BMP圖檔中.pdb
+C:\Users\user\Desktop\將資訊隱藏在BMP圖檔中(98年北軟)\將資訊隱藏在BMP圖檔中\obj\x86\Debug\將資訊隱藏在BMP圖檔中.exe
+C:\Users\user\Desktop\將資訊隱藏在BMP圖檔中(98年北軟)\將資訊隱藏在BMP圖檔中\obj\x86\Debug\將資訊隱藏在BMP圖檔中.xml
+C:\Users\user\Desktop\將資訊隱藏在BMP圖檔中(98年北軟)\將資訊隱藏在BMP圖檔中\obj\x86\Debug\將資訊隱藏在BMP圖檔中.pdb
+C:\Users\user\Desktop\將資訊隱藏在BMP圖檔中(98年北軟)\將資訊隱藏在BMP圖檔中\bin\Debug\將資訊隱藏在BMP圖檔中.exe
+C:\Users\user\Desktop\將資訊隱藏在BMP圖檔中(98年北軟)\將資訊隱藏在BMP圖檔中\bin\Debug\將資訊隱藏在BMP圖檔中.pdb
+C:\Users\user\Desktop\將資訊隱藏在BMP圖檔中(98年北軟)\將資訊隱藏在BMP圖檔中\bin\Debug\將資訊隱藏在BMP圖檔中.xml
+C:\Users\user\Desktop\將資訊隱藏在BMP圖檔中(98年北軟)\將資訊隱藏在BMP圖檔中\obj\x86\Debug\將資訊隱藏在BMP圖檔中.Form1.resources
+C:\Users\user\Desktop\將資訊隱藏在BMP圖檔中(98年北軟)\將資訊隱藏在BMP圖檔中\obj\x86\Debug\將資訊隱藏在BMP圖檔中.Resources.resources
+C:\Users\user\Desktop\將資訊隱藏在BMP圖檔中(98年北軟)\將資訊隱藏在BMP圖檔中\obj\x86\Debug\將資訊隱藏在BMP圖檔中.vbproj.GenerateResource.Cache

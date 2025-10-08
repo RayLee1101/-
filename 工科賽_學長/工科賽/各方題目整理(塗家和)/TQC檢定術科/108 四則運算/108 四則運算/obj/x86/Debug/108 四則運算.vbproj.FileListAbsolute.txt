@@ -1,0 +1,9 @@
+F:\TQC術科\108 四則運算\108 四則運算\bin\Debug\108 四則運算.exe
+F:\TQC術科\108 四則運算\108 四則運算\bin\Debug\108 四則運算.pdb
+F:\TQC術科\108 四則運算\108 四則運算\bin\Debug\108 四則運算.xml
+F:\TQC術科\108 四則運算\108 四則運算\obj\x86\Debug\_108_四則運算.Form1.resources
+F:\TQC術科\108 四則運算\108 四則運算\obj\x86\Debug\_108_四則運算.Resources.resources
+F:\TQC術科\108 四則運算\108 四則運算\obj\x86\Debug\108 四則運算.vbproj.GenerateResource.Cache
+F:\TQC術科\108 四則運算\108 四則運算\obj\x86\Debug\108 四則運算.exe
+F:\TQC術科\108 四則運算\108 四則運算\obj\x86\Debug\108 四則運算.xml
+F:\TQC術科\108 四則運算\108 四則運算\obj\x86\Debug\108 四則運算.pdb

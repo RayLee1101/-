@@ -1,0 +1,16 @@
+C:\Users\user\AppData\Local\Temporary Projects\Q43\bin\Debug\Q43.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q43\bin\Debug\Q43.pdb
+C:\Users\user\AppData\Local\Temporary Projects\Q43\bin\Debug\Q43.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q43\obj\x86\Debug\Q43.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\Q43\obj\x86\Debug\Q43.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\Q43\obj\x86\Debug\Q43.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q43\obj\x86\Debug\Q43.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q43\obj\x86\Debug\Q43.pdb
+F:\麗山經典\Q43\Q43\obj\x86\Debug\Q43.exe
+F:\麗山經典\Q43\Q43\obj\x86\Debug\Q43.xml
+F:\麗山經典\Q43\Q43\obj\x86\Debug\Q43.pdb
+F:\麗山經典\Q43\Q43\bin\Debug\Q43.exe
+F:\麗山經典\Q43\Q43\bin\Debug\Q43.pdb
+F:\麗山經典\Q43\Q43\bin\Debug\Q43.xml
+F:\麗山經典\Q43\Q43\obj\x86\Debug\Q43.Resources.resources
+F:\麗山經典\Q43\Q43\obj\x86\Debug\Q43.vbproj.GenerateResource.Cache

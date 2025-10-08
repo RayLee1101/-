@@ -1,0 +1,7 @@
+C:\Users\rayle\OneDrive\桌面\C#\三角形面積\正弦法\正弦法\bin\Debug\正弦法.exe.config
+C:\Users\rayle\OneDrive\桌面\C#\三角形面積\正弦法\正弦法\bin\Debug\正弦法.exe
+C:\Users\rayle\OneDrive\桌面\C#\三角形面積\正弦法\正弦法\bin\Debug\正弦法.pdb
+C:\Users\rayle\OneDrive\桌面\C#\三角形面積\正弦法\正弦法\obj\Debug\正弦法.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\C#\三角形面積\正弦法\正弦法\obj\Debug\正弦法.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\C#\三角形面積\正弦法\正弦法\obj\Debug\正弦法.exe
+C:\Users\rayle\OneDrive\桌面\C#\三角形面積\正弦法\正弦法\obj\Debug\正弦法.pdb

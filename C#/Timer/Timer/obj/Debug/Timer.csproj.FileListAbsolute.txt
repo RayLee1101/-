@@ -1,0 +1,15 @@
+C:\Users\rayle\OneDrive\桌面\C#\Timer\Timer\bin\Debug\Timer.exe.config
+C:\Users\rayle\OneDrive\桌面\C#\Timer\Timer\bin\Debug\Timer.exe
+C:\Users\rayle\OneDrive\桌面\C#\Timer\Timer\bin\Debug\Timer.pdb
+C:\Users\rayle\OneDrive\桌面\C#\Timer\Timer\obj\Debug\Timer.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\C#\Timer\Timer\obj\Debug\Timer.csproj.SuggestedBindingRedirects.cache
+C:\Users\rayle\OneDrive\桌面\C#\Timer\Timer\obj\Debug\Timer.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\C#\Timer\Timer\obj\Debug\Timer.exe
+C:\Users\rayle\OneDrive\桌面\C#\Timer\Timer\obj\Debug\Timer.pdb
+D:\工科技藝競賽\C#\Timer\Timer\bin\Debug\Timer.exe.config
+D:\工科技藝競賽\C#\Timer\Timer\bin\Debug\Timer.exe
+D:\工科技藝競賽\C#\Timer\Timer\bin\Debug\Timer.pdb
+D:\工科技藝競賽\C#\Timer\Timer\obj\Debug\Timer.csproj.AssemblyReference.cache
+D:\工科技藝競賽\C#\Timer\Timer\obj\Debug\Timer.csproj.CoreCompileInputs.cache
+D:\工科技藝競賽\C#\Timer\Timer\obj\Debug\Timer.exe
+D:\工科技藝競賽\C#\Timer\Timer\obj\Debug\Timer.pdb

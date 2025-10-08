@@ -1,0 +1,20 @@
+D:\高中三年\工科賽-程式設計\工科賽程式設計作答檔\96\Q7\Q7\obj\Debug\Q7.csproj.AssemblyReference.cache
+D:\高中三年\工科賽-程式設計\工科賽程式設計作答檔\96\Q7\Q7\obj\Debug\Q7.Form1.resources
+D:\高中三年\工科賽-程式設計\工科賽程式設計作答檔\96\Q7\Q7\obj\Debug\Q7.Properties.Resources.resources
+D:\高中三年\工科賽-程式設計\工科賽程式設計作答檔\96\Q7\Q7\obj\Debug\Q7.csproj.GenerateResource.cache
+D:\高中三年\工科賽-程式設計\工科賽程式設計作答檔\96\Q7\Q7\obj\Debug\Q7.csproj.CoreCompileInputs.cache
+D:\高中三年\工科賽-程式設計\工科賽程式設計作答檔\96\Q7\Q7\bin\Debug\Q7.exe.config
+D:\高中三年\工科賽-程式設計\工科賽程式設計作答檔\96\Q7\Q7\bin\Debug\Q7.exe
+D:\高中三年\工科賽-程式設計\工科賽程式設計作答檔\96\Q7\Q7\bin\Debug\Q7.pdb
+D:\高中三年\工科賽-程式設計\工科賽程式設計作答檔\96\Q7\Q7\obj\Debug\Q7.exe
+D:\高中三年\工科賽-程式設計\工科賽程式設計作答檔\96\Q7\Q7\obj\Debug\Q7.pdb
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\110 工科賽術科答案-廖廷安\96\Q7\Q7\bin\Debug\Q7.exe.config
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\110 工科賽術科答案-廖廷安\96\Q7\Q7\bin\Debug\Q7.exe
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\110 工科賽術科答案-廖廷安\96\Q7\Q7\bin\Debug\Q7.pdb
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\110 工科賽術科答案-廖廷安\96\Q7\Q7\obj\Debug\Q7.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\110 工科賽術科答案-廖廷安\96\Q7\Q7\obj\Debug\Q7.Form1.resources
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\110 工科賽術科答案-廖廷安\96\Q7\Q7\obj\Debug\Q7.Properties.Resources.resources
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\110 工科賽術科答案-廖廷安\96\Q7\Q7\obj\Debug\Q7.csproj.GenerateResource.cache
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\110 工科賽術科答案-廖廷安\96\Q7\Q7\obj\Debug\Q7.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\110 工科賽術科答案-廖廷安\96\Q7\Q7\obj\Debug\Q7.exe
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\110 工科賽術科答案-廖廷安\96\Q7\Q7\obj\Debug\Q7.pdb

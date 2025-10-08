@@ -1,0 +1,9 @@
+F:\TQC術科\109 速食店點餐\109 速食店點餐\bin\Debug\109 速食店點餐.exe
+F:\TQC術科\109 速食店點餐\109 速食店點餐\bin\Debug\109 速食店點餐.pdb
+F:\TQC術科\109 速食店點餐\109 速食店點餐\bin\Debug\109 速食店點餐.xml
+F:\TQC術科\109 速食店點餐\109 速食店點餐\obj\x86\Debug\_109_速食店點餐.Form1.resources
+F:\TQC術科\109 速食店點餐\109 速食店點餐\obj\x86\Debug\_109_速食店點餐.Resources.resources
+F:\TQC術科\109 速食店點餐\109 速食店點餐\obj\x86\Debug\109 速食店點餐.vbproj.GenerateResource.Cache
+F:\TQC術科\109 速食店點餐\109 速食店點餐\obj\x86\Debug\109 速食店點餐.exe
+F:\TQC術科\109 速食店點餐\109 速食店點餐\obj\x86\Debug\109 速食店點餐.xml
+F:\TQC術科\109 速食店點餐\109 速食店點餐\obj\x86\Debug\109 速食店點餐.pdb

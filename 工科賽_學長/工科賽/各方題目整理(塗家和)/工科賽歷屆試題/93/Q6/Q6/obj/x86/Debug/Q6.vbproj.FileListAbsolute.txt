@@ -1,0 +1,11 @@
+C:\Users\user\AppData\Local\Temporary Projects\Q6\bin\Debug\Q6.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q6\bin\Debug\Q6.pdb
+C:\Users\user\AppData\Local\Temporary Projects\Q6\bin\Debug\Q6.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q6\obj\x86\Debug\Q6.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\Q6\obj\x86\Debug\Q6.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\Q6\obj\x86\Debug\Q6.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q6\obj\x86\Debug\Q6.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q6\obj\x86\Debug\Q6.pdb
+F:\工科\93\Q6\Q6\obj\x86\Debug\Q6.exe
+F:\工科\93\Q6\Q6\obj\x86\Debug\Q6.xml
+F:\工科\93\Q6\Q6\obj\x86\Debug\Q6.pdb

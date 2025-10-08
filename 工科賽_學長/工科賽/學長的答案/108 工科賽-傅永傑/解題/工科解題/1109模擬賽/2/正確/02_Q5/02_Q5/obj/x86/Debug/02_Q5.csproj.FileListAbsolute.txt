@@ -1,0 +1,9 @@
+C:\Users\user\Desktop\新增資料夾\02_Q5\02_Q5\bin\Debug\02_Q5.exe
+C:\Users\user\Desktop\新增資料夾\02_Q5\02_Q5\bin\Debug\02_Q5.pdb
+C:\Users\user\Desktop\新增資料夾\02_Q5\02_Q5\obj\x86\Debug\呂玉帆_Q5.Form1.resources
+C:\Users\user\Desktop\新增資料夾\02_Q5\02_Q5\obj\x86\Debug\呂玉帆_Q5.Properties.Resources.resources
+C:\Users\user\Desktop\新增資料夾\02_Q5\02_Q5\obj\x86\Debug\02_Q5.csproj.GenerateResource.Cache
+C:\Users\user\Desktop\新增資料夾\02_Q5\02_Q5\obj\x86\Debug\02_Q5.exe
+C:\Users\user\Desktop\新增資料夾\02_Q5\02_Q5\obj\x86\Debug\02_Q5.pdb
+D:\工科賽\工科解題\1109模擬賽\2\正確\02_Q5\02_Q5\obj\x86\Debug\02_Q5.exe
+D:\工科賽\工科解題\1109模擬賽\2\正確\02_Q5\02_Q5\obj\x86\Debug\02_Q5.pdb

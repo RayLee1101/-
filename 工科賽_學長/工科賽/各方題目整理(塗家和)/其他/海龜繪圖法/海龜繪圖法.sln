@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Basic Express 2010
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "海龜繪圖法", "海龜繪圖法\海龜繪圖法.vbproj", "{7C9ABDB4-E9C2-431B-8658-AF62CA323EAF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7C9ABDB4-E9C2-431B-8658-AF62CA323EAF}.Debug|x86.ActiveCfg = Debug|x86
+		{7C9ABDB4-E9C2-431B-8658-AF62CA323EAF}.Debug|x86.Build.0 = Debug|x86
+		{7C9ABDB4-E9C2-431B-8658-AF62CA323EAF}.Release|x86.ActiveCfg = Release|x86
+		{7C9ABDB4-E9C2-431B-8658-AF62CA323EAF}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,10 @@
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\106\Q3\Recognized Number System\Recognized Number System\bin\Debug\Recognized Number System.exe.config
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\106\Q3\Recognized Number System\Recognized Number System\bin\Debug\Recognized Number System.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\106\Q3\Recognized Number System\Recognized Number System\bin\Debug\Recognized Number System.pdb
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\106\Q3\Recognized Number System\Recognized Number System\obj\Debug\Recognized Number System.csproj.AssemblyReference.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\106\Q3\Recognized Number System\Recognized Number System\obj\Debug\Recognized_Number_System.Form1.resources
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\106\Q3\Recognized Number System\Recognized Number System\obj\Debug\Recognized_Number_System.Properties.Resources.resources
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\106\Q3\Recognized Number System\Recognized Number System\obj\Debug\Recognized Number System.csproj.GenerateResource.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\106\Q3\Recognized Number System\Recognized Number System\obj\Debug\Recognized Number System.csproj.CoreCompileInputs.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\106\Q3\Recognized Number System\Recognized Number System\obj\Debug\Recognized Number System.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\106\Q3\Recognized Number System\Recognized Number System\obj\Debug\Recognized Number System.pdb

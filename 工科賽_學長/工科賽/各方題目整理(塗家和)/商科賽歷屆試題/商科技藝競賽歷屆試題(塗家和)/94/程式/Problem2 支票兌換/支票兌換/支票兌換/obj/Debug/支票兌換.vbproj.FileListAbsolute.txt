@@ -1,0 +1,11 @@
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem2 支票兌換\支票兌換\支票兌換\bin\Debug\支票兌換.exe.config
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem2 支票兌換\支票兌換\支票兌換\bin\Debug\支票兌換.exe
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem2 支票兌換\支票兌換\支票兌換\bin\Debug\支票兌換.pdb
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem2 支票兌換\支票兌換\支票兌換\bin\Debug\支票兌換.xml
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem2 支票兌換\支票兌換\支票兌換\obj\Debug\支票兌換.vbprojResolveAssemblyReference.cache
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem2 支票兌換\支票兌換\支票兌換\obj\Debug\支票兌換.Form1.resources
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem2 支票兌換\支票兌換\支票兌換\obj\Debug\支票兌換.Resources.resources
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem2 支票兌換\支票兌換\支票兌換\obj\Debug\支票兌換.vbproj.GenerateResource.Cache
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem2 支票兌換\支票兌換\支票兌換\obj\Debug\支票兌換.exe
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem2 支票兌換\支票兌換\支票兌換\obj\Debug\支票兌換.xml
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem2 支票兌換\支票兌換\支票兌換\obj\Debug\支票兌換.pdb

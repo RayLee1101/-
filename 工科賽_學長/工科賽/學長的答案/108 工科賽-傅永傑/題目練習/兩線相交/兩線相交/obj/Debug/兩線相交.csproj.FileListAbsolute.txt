@@ -1,0 +1,6 @@
+D:\工科賽\題目練習\兩線相交\兩線相交\bin\Debug\兩線相交.exe.config
+D:\工科賽\題目練習\兩線相交\兩線相交\bin\Debug\兩線相交.exe
+D:\工科賽\題目練習\兩線相交\兩線相交\bin\Debug\兩線相交.pdb
+D:\工科賽\題目練習\兩線相交\兩線相交\obj\Debug\兩線相交.csprojResolveAssemblyReference.cache
+D:\工科賽\題目練習\兩線相交\兩線相交\obj\Debug\兩線相交.exe
+D:\工科賽\題目練習\兩線相交\兩線相交\obj\Debug\兩線相交.pdb

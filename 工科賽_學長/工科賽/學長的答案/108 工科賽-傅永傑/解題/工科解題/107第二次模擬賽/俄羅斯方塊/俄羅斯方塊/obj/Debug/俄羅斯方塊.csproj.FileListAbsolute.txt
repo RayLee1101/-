@@ -1,0 +1,9 @@
+D:\工科賽\解題\工科解題\107第二次模擬賽\俄羅斯方塊\俄羅斯方塊\bin\Debug\俄羅斯方塊.exe.config
+D:\工科賽\解題\工科解題\107第二次模擬賽\俄羅斯方塊\俄羅斯方塊\bin\Debug\俄羅斯方塊.exe
+D:\工科賽\解題\工科解題\107第二次模擬賽\俄羅斯方塊\俄羅斯方塊\bin\Debug\俄羅斯方塊.pdb
+D:\工科賽\解題\工科解題\107第二次模擬賽\俄羅斯方塊\俄羅斯方塊\obj\Debug\俄羅斯方塊.csprojResolveAssemblyReference.cache
+D:\工科賽\解題\工科解題\107第二次模擬賽\俄羅斯方塊\俄羅斯方塊\obj\Debug\俄羅斯方塊.Form1.resources
+D:\工科賽\解題\工科解題\107第二次模擬賽\俄羅斯方塊\俄羅斯方塊\obj\Debug\俄羅斯方塊.Properties.Resources.resources
+D:\工科賽\解題\工科解題\107第二次模擬賽\俄羅斯方塊\俄羅斯方塊\obj\Debug\俄羅斯方塊.csproj.GenerateResource.Cache
+D:\工科賽\解題\工科解題\107第二次模擬賽\俄羅斯方塊\俄羅斯方塊\obj\Debug\俄羅斯方塊.exe
+D:\工科賽\解題\工科解題\107第二次模擬賽\俄羅斯方塊\俄羅斯方塊\obj\Debug\俄羅斯方塊.pdb

@@ -1,0 +1,7 @@
+\\Mac\Home\Desktop\工科賽\解題\工科賽\111 第一次模擬賽\Q3\印出二元搜尋樹兩節點路徑\印出二元搜尋樹兩節點路徑\bin\Debug\印出二元搜尋樹兩節點路徑.exe.config
+\\Mac\Home\Desktop\工科賽\解題\工科賽\111 第一次模擬賽\Q3\印出二元搜尋樹兩節點路徑\印出二元搜尋樹兩節點路徑\bin\Debug\印出二元搜尋樹兩節點路徑.exe
+\\Mac\Home\Desktop\工科賽\解題\工科賽\111 第一次模擬賽\Q3\印出二元搜尋樹兩節點路徑\印出二元搜尋樹兩節點路徑\bin\Debug\印出二元搜尋樹兩節點路徑.pdb
+\\Mac\Home\Desktop\工科賽\解題\工科賽\111 第一次模擬賽\Q3\印出二元搜尋樹兩節點路徑\印出二元搜尋樹兩節點路徑\obj\Debug\印出二元搜尋樹兩節點路徑.csproj.AssemblyReference.cache
+\\Mac\Home\Desktop\工科賽\解題\工科賽\111 第一次模擬賽\Q3\印出二元搜尋樹兩節點路徑\印出二元搜尋樹兩節點路徑\obj\Debug\印出二元搜尋樹兩節點路徑.csproj.CoreCompileInputs.cache
+\\Mac\Home\Desktop\工科賽\解題\工科賽\111 第一次模擬賽\Q3\印出二元搜尋樹兩節點路徑\印出二元搜尋樹兩節點路徑\obj\Debug\印出二元搜尋樹兩節點路徑.exe
+\\Mac\Home\Desktop\工科賽\解題\工科賽\111 第一次模擬賽\Q3\印出二元搜尋樹兩節點路徑\印出二元搜尋樹兩節點路徑\obj\Debug\印出二元搜尋樹兩節點路徑.pdb

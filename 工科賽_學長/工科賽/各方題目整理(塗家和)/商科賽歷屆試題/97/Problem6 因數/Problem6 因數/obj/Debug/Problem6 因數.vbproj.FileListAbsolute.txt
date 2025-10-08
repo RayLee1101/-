@@ -1,0 +1,10 @@
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem6 因數\Problem6 因數\bin\Debug\Problem6 因數.exe.config
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem6 因數\Problem6 因數\bin\Debug\Problem6 因數.exe
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem6 因數\Problem6 因數\bin\Debug\Problem6 因數.pdb
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem6 因數\Problem6 因數\bin\Debug\Problem6 因數.xml
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem6 因數\Problem6 因數\obj\Debug\Problem6_因數.Resources.resources
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem6 因數\Problem6 因數\obj\Debug\Problem6 因數.vbproj.GenerateResource.Cache
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem6 因數\Problem6 因數\obj\Debug\Problem6 因數.exe
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem6 因數\Problem6 因數\obj\Debug\Problem6 因數.xml
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem6 因數\Problem6 因數\obj\Debug\Problem6 因數.pdb
+G:\商科技藝競賽歷屆試題(塗家和)\97\Problem6 因數\Problem6 因數\obj\Debug\Problem6_因數.Form1.resources

@@ -1,0 +1,20 @@
+C:\Users\Ann\Desktop\工科賽程式設計作答檔\109\廖廷安_Q4\廖廷安_Q4\obj\Debug\廖廷安_Q4.csprojAssemblyReference.cache
+C:\Users\Ann\Desktop\工科賽程式設計作答檔\109\廖廷安_Q4\廖廷安_Q4\obj\Debug\廖廷安_Q4.Form1.resources
+C:\Users\Ann\Desktop\工科賽程式設計作答檔\109\廖廷安_Q4\廖廷安_Q4\obj\Debug\廖廷安_Q4.Properties.Resources.resources
+C:\Users\Ann\Desktop\工科賽程式設計作答檔\109\廖廷安_Q4\廖廷安_Q4\obj\Debug\廖廷安_Q4.csproj.GenerateResource.cache
+C:\Users\Ann\Desktop\工科賽程式設計作答檔\109\廖廷安_Q4\廖廷安_Q4\obj\Debug\廖廷安_Q4.csproj.CoreCompileInputs.cache
+C:\Users\Ann\Desktop\工科賽程式設計作答檔\109\廖廷安_Q4\廖廷安_Q4\bin\Debug\廖廷安_Q4.exe.config
+C:\Users\Ann\Desktop\工科賽程式設計作答檔\109\廖廷安_Q4\廖廷安_Q4\bin\Debug\廖廷安_Q4.exe
+C:\Users\Ann\Desktop\工科賽程式設計作答檔\109\廖廷安_Q4\廖廷安_Q4\bin\Debug\廖廷安_Q4.pdb
+C:\Users\Ann\Desktop\工科賽程式設計作答檔\109\廖廷安_Q4\廖廷安_Q4\obj\Debug\廖廷安_Q4.exe
+C:\Users\Ann\Desktop\工科賽程式設計作答檔\109\廖廷安_Q4\廖廷安_Q4\obj\Debug\廖廷安_Q4.pdb
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\110 工科賽術科答案-廖廷安\109\廖廷安_Contest\廖廷安_Q4\廖廷安_Q4\bin\Debug\廖廷安_Q4.exe.config
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\110 工科賽術科答案-廖廷安\109\廖廷安_Contest\廖廷安_Q4\廖廷安_Q4\bin\Debug\廖廷安_Q4.exe
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\110 工科賽術科答案-廖廷安\109\廖廷安_Contest\廖廷安_Q4\廖廷安_Q4\bin\Debug\廖廷安_Q4.pdb
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\110 工科賽術科答案-廖廷安\109\廖廷安_Contest\廖廷安_Q4\廖廷安_Q4\obj\Debug\廖廷安_Q4.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\110 工科賽術科答案-廖廷安\109\廖廷安_Contest\廖廷安_Q4\廖廷安_Q4\obj\Debug\廖廷安_Q4.Form1.resources
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\110 工科賽術科答案-廖廷安\109\廖廷安_Contest\廖廷安_Q4\廖廷安_Q4\obj\Debug\廖廷安_Q4.Properties.Resources.resources
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\110 工科賽術科答案-廖廷安\109\廖廷安_Contest\廖廷安_Q4\廖廷安_Q4\obj\Debug\廖廷安_Q4.csproj.GenerateResource.cache
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\110 工科賽術科答案-廖廷安\109\廖廷安_Contest\廖廷安_Q4\廖廷安_Q4\obj\Debug\廖廷安_Q4.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\110 工科賽術科答案-廖廷安\109\廖廷安_Contest\廖廷安_Q4\廖廷安_Q4\obj\Debug\廖廷安_Q4.exe
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\110 工科賽術科答案-廖廷安\109\廖廷安_Contest\廖廷安_Q4\廖廷安_Q4\obj\Debug\廖廷安_Q4.pdb

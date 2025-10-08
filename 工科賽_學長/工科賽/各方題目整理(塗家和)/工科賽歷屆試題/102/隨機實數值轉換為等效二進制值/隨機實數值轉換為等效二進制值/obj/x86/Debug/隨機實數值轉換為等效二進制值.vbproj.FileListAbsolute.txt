@@ -1,0 +1,9 @@
+C:\Users\user\AppData\Local\Temporary Projects\隨機實數值轉換為等效二進制值\bin\Debug\隨機實數值轉換為等效二進制值.exe
+C:\Users\user\AppData\Local\Temporary Projects\隨機實數值轉換為等效二進制值\bin\Debug\隨機實數值轉換為等效二進制值.pdb
+C:\Users\user\AppData\Local\Temporary Projects\隨機實數值轉換為等效二進制值\bin\Debug\隨機實數值轉換為等效二進制值.xml
+C:\Users\user\AppData\Local\Temporary Projects\隨機實數值轉換為等效二進制值\obj\x86\Debug\隨機實數值轉換為等效二進制值.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\隨機實數值轉換為等效二進制值\obj\x86\Debug\隨機實數值轉換為等效二進制值.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\隨機實數值轉換為等效二進制值\obj\x86\Debug\隨機實數值轉換為等效二進制值.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\隨機實數值轉換為等效二進制值\obj\x86\Debug\隨機實數值轉換為等效二進制值.exe
+C:\Users\user\AppData\Local\Temporary Projects\隨機實數值轉換為等效二進制值\obj\x86\Debug\隨機實數值轉換為等效二進制值.xml
+C:\Users\user\AppData\Local\Temporary Projects\隨機實數值轉換為等效二進制值\obj\x86\Debug\隨機實數值轉換為等效二進制值.pdb

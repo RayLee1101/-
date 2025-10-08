@@ -1,0 +1,24 @@
+C:\Users\user\AppData\Local\Temporary Projects\煙火實現\bin\Debug\煙火實現.exe
+C:\Users\user\AppData\Local\Temporary Projects\煙火實現\bin\Debug\煙火實現.pdb
+C:\Users\user\AppData\Local\Temporary Projects\煙火實現\bin\Debug\煙火實現.xml
+C:\Users\user\AppData\Local\Temporary Projects\煙火實現\obj\x86\Debug\煙火實現.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\煙火實現\obj\x86\Debug\煙火實現.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\煙火實現\obj\x86\Debug\煙火實現.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\煙火實現\obj\x86\Debug\煙火實現.exe
+C:\Users\user\AppData\Local\Temporary Projects\煙火實現\obj\x86\Debug\煙火實現.xml
+C:\Users\user\AppData\Local\Temporary Projects\煙火實現\obj\x86\Debug\煙火實現.pdb
+C:\Users\user\Desktop\煙火實現\煙火實現\obj\x86\Debug\煙火實現.exe
+C:\Users\user\Desktop\煙火實現\煙火實現\obj\x86\Debug\煙火實現.xml
+C:\Users\user\Desktop\煙火實現\煙火實現\obj\x86\Debug\煙火實現.pdb
+C:\Users\user\Desktop\煙火實現\煙火實現\bin\Debug\煙火實現.exe
+C:\Users\user\Desktop\煙火實現\煙火實現\bin\Debug\煙火實現.pdb
+C:\Users\user\Desktop\煙火實現\煙火實現\bin\Debug\煙火實現.xml
+C:\Users\user\Desktop\煙火實現\煙火實現\obj\x86\Debug\煙火實現.Form1.resources
+C:\Users\user\Desktop\煙火實現\煙火實現\obj\x86\Debug\煙火實現.Resources.resources
+C:\Users\user\Desktop\煙火實現\煙火實現\obj\x86\Debug\煙火實現.vbproj.GenerateResource.Cache
+C:\Users\user\Desktop\工科賽準備歷史\其他\煙火實現\煙火實現\obj\x86\Debug\煙火實現.exe
+C:\Users\user\Desktop\工科賽準備歷史\其他\煙火實現\煙火實現\obj\x86\Debug\煙火實現.xml
+C:\Users\user\Desktop\工科賽準備歷史\其他\煙火實現\煙火實現\obj\x86\Debug\煙火實現.pdb
+E:\工科賽準備歷史\其他\煙火實現\煙火實現\obj\x86\Debug\煙火實現.exe
+E:\工科賽準備歷史\其他\煙火實現\煙火實現\obj\x86\Debug\煙火實現.xml
+E:\工科賽準備歷史\其他\煙火實現\煙火實現\obj\x86\Debug\煙火實現.pdb

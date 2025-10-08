@@ -1,0 +1,28 @@
+C:\Users\STDA\AppData\Local\Temporary Projects\Q2\bin\Debug\Q2.exe
+C:\Users\STDA\AppData\Local\Temporary Projects\Q2\bin\Debug\Q2.pdb
+C:\Users\STDA\AppData\Local\Temporary Projects\Q2\bin\Debug\Q2.xml
+C:\Users\STDA\AppData\Local\Temporary Projects\Q2\obj\x86\Debug\Q2.Form1.resources
+C:\Users\STDA\AppData\Local\Temporary Projects\Q2\obj\x86\Debug\Q2.Resources.resources
+C:\Users\STDA\AppData\Local\Temporary Projects\Q2\obj\x86\Debug\Q2.vbproj.GenerateResource.Cache
+C:\Users\STDA\AppData\Local\Temporary Projects\Q2\obj\x86\Debug\Q2.exe
+C:\Users\STDA\AppData\Local\Temporary Projects\Q2\obj\x86\Debug\Q2.xml
+C:\Users\STDA\AppData\Local\Temporary Projects\Q2\obj\x86\Debug\Q2.pdb
+C:\Users\STDA\Desktop\Q2\Q2\obj\x86\Debug\Q2.exe
+C:\Users\STDA\Desktop\Q2\Q2\obj\x86\Debug\Q2.xml
+C:\Users\STDA\Desktop\Q2\Q2\obj\x86\Debug\Q2.pdb
+C:\Users\STDA\Desktop\Q2\Q2\bin\Debug\Q2.exe
+C:\Users\STDA\Desktop\Q2\Q2\bin\Debug\Q2.pdb
+C:\Users\STDA\Desktop\Q2\Q2\bin\Debug\Q2.xml
+C:\Users\STDA\Desktop\Q2\Q2\obj\x86\Debug\Q2.Form1.resources
+C:\Users\STDA\Desktop\Q2\Q2\obj\x86\Debug\Q2.Resources.resources
+C:\Users\STDA\Desktop\Q2\Q2\obj\x86\Debug\Q2.vbproj.GenerateResource.Cache
+D:\工科賽\塗家和\Q2\Q2\obj\x86\Debug\Q2.exe
+D:\工科賽\塗家和\Q2\Q2\obj\x86\Debug\Q2.xml
+D:\工科賽\塗家和\Q2\Q2\obj\x86\Debug\Q2.pdb
+D:\工科賽\塗家和\Q2\Q2\bin\Debug\Q2.exe
+D:\工科賽\塗家和\Q2\Q2\bin\Debug\Q2.pdb
+D:\工科賽\塗家和\Q2\Q2\bin\Debug\Q2.xml
+D:\工科賽\塗家和\Q2\Q2\obj\x86\Debug\Q2.vbprojResolveAssemblyReference.cache
+D:\工科賽\塗家和\Q2\Q2\obj\x86\Debug\Q2.Form1.resources
+D:\工科賽\塗家和\Q2\Q2\obj\x86\Debug\Q2.Resources.resources
+D:\工科賽\塗家和\Q2\Q2\obj\x86\Debug\Q2.vbproj.GenerateResource.Cache

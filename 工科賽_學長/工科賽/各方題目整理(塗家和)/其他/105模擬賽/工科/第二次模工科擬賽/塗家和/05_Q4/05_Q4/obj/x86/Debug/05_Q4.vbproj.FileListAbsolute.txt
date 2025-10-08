@@ -1,0 +1,12 @@
+C:\05_Q4\05_Q4\bin\Debug\05_Q4.exe
+C:\05_Q4\05_Q4\bin\Debug\05_Q4.pdb
+C:\05_Q4\05_Q4\bin\Debug\05_Q4.xml
+C:\05_Q4\05_Q4\obj\x86\Debug\_05_Q4.Form1.resources
+C:\05_Q4\05_Q4\obj\x86\Debug\_05_Q4.Resources.resources
+C:\05_Q4\05_Q4\obj\x86\Debug\05_Q4.vbproj.GenerateResource.Cache
+C:\05_Q4\05_Q4\obj\x86\Debug\05_Q4.exe
+C:\05_Q4\05_Q4\obj\x86\Debug\05_Q4.xml
+C:\05_Q4\05_Q4\obj\x86\Debug\05_Q4.pdb
+F:\105模擬賽\工科\第二次模工科擬賽\塗家和\05_Q4\05_Q4\obj\x86\Debug\05_Q4.exe
+F:\105模擬賽\工科\第二次模工科擬賽\塗家和\05_Q4\05_Q4\obj\x86\Debug\05_Q4.xml
+F:\105模擬賽\工科\第二次模工科擬賽\塗家和\05_Q4\05_Q4\obj\x86\Debug\05_Q4.pdb

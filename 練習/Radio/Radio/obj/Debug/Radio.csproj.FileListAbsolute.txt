@@ -1,0 +1,10 @@
+C:\Users\rayle\OneDrive\桌面\C#\Radio\Radio\bin\Debug\Radio.exe.config
+C:\Users\rayle\OneDrive\桌面\C#\Radio\Radio\bin\Debug\Radio.exe
+C:\Users\rayle\OneDrive\桌面\C#\Radio\Radio\bin\Debug\Radio.pdb
+C:\Users\rayle\OneDrive\桌面\C#\Radio\Radio\obj\Debug\Radio.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\C#\Radio\Radio\obj\Debug\Radio.Form1.resources
+C:\Users\rayle\OneDrive\桌面\C#\Radio\Radio\obj\Debug\Radio.Properties.Resources.resources
+C:\Users\rayle\OneDrive\桌面\C#\Radio\Radio\obj\Debug\Radio.csproj.GenerateResource.cache
+C:\Users\rayle\OneDrive\桌面\C#\Radio\Radio\obj\Debug\Radio.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\C#\Radio\Radio\obj\Debug\Radio.exe
+C:\Users\rayle\OneDrive\桌面\C#\Radio\Radio\obj\Debug\Radio.pdb

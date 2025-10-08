@@ -1,0 +1,9 @@
+C:\Users\user\AppData\Local\Temporary Projects\河內塔\bin\Debug\河內塔.exe
+C:\Users\user\AppData\Local\Temporary Projects\河內塔\bin\Debug\河內塔.pdb
+C:\Users\user\AppData\Local\Temporary Projects\河內塔\bin\Debug\河內塔.xml
+C:\Users\user\AppData\Local\Temporary Projects\河內塔\obj\x86\Debug\河內塔.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\河內塔\obj\x86\Debug\河內塔.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\河內塔\obj\x86\Debug\河內塔.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\河內塔\obj\x86\Debug\河內塔.exe
+C:\Users\user\AppData\Local\Temporary Projects\河內塔\obj\x86\Debug\河內塔.xml
+C:\Users\user\AppData\Local\Temporary Projects\河內塔\obj\x86\Debug\河內塔.pdb

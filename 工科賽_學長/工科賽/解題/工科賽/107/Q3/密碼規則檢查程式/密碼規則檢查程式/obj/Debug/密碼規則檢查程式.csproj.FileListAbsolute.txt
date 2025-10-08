@@ -1,0 +1,7 @@
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q3\密碼規則檢查程式\密碼規則檢查程式\bin\Debug\密碼規則檢查程式.exe.config
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q3\密碼規則檢查程式\密碼規則檢查程式\bin\Debug\密碼規則檢查程式.exe
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q3\密碼規則檢查程式\密碼規則檢查程式\bin\Debug\密碼規則檢查程式.pdb
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q3\密碼規則檢查程式\密碼規則檢查程式\obj\Debug\密碼規則檢查程式.csproj.AssemblyReference.cache
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q3\密碼規則檢查程式\密碼規則檢查程式\obj\Debug\密碼規則檢查程式.csproj.CoreCompileInputs.cache
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q3\密碼規則檢查程式\密碼規則檢查程式\obj\Debug\密碼規則檢查程式.exe
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q3\密碼規則檢查程式\密碼規則檢查程式\obj\Debug\密碼規則檢查程式.pdb

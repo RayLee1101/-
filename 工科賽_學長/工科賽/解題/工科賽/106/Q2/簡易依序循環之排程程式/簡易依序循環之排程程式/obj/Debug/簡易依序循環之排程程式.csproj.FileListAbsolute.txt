@@ -1,0 +1,7 @@
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\106\Q2\簡易依序循環之排程程式\簡易依序循環之排程程式\bin\Debug\簡易依序循環之排程程式.exe.config
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\106\Q2\簡易依序循環之排程程式\簡易依序循環之排程程式\bin\Debug\簡易依序循環之排程程式.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\106\Q2\簡易依序循環之排程程式\簡易依序循環之排程程式\bin\Debug\簡易依序循環之排程程式.pdb
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\106\Q2\簡易依序循環之排程程式\簡易依序循環之排程程式\obj\Debug\簡易依序循環之排程程式.csproj.AssemblyReference.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\106\Q2\簡易依序循環之排程程式\簡易依序循環之排程程式\obj\Debug\簡易依序循環之排程程式.csproj.CoreCompileInputs.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\106\Q2\簡易依序循環之排程程式\簡易依序循環之排程程式\obj\Debug\簡易依序循環之排程程式.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\106\Q2\簡易依序循環之排程程式\簡易依序循環之排程程式\obj\Debug\簡易依序循環之排程程式.pdb

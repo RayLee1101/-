@@ -1,0 +1,15 @@
+c:\users\user\documents\visual studio 2015\Projects\93_3\93_3\bin\Debug\93_3.exe.config
+c:\users\user\documents\visual studio 2015\Projects\93_3\93_3\bin\Debug\93_3.exe
+c:\users\user\documents\visual studio 2015\Projects\93_3\93_3\bin\Debug\93_3.pdb
+c:\users\user\documents\visual studio 2015\Projects\93_3\93_3\obj\Debug\93_3.csprojResolveAssemblyReference.cache
+c:\users\user\documents\visual studio 2015\Projects\93_3\93_3\obj\Debug\93_3.exe
+c:\users\user\documents\visual studio 2015\Projects\93_3\93_3\obj\Debug\93_3.pdb
+D:\工科賽\工科解題\93\93_3\93_3\bin\Debug\93_3.exe.config
+D:\工科賽\工科解題\93\93_3\93_3\obj\Debug\93_3.exe
+D:\工科賽\工科解題\93\93_3\93_3\obj\Debug\93_3.pdb
+D:\工科賽\解題\工科解題\93\93_3\93_3\bin\Debug\93_3.exe.config
+D:\工科賽\解題\工科解題\93\93_3\93_3\obj\Debug\93_3.exe
+D:\工科賽\解題\工科解題\93\93_3\93_3\obj\Debug\93_3.pdb
+D:\工科賽\解題\工科解題\93\93_3\93_3\bin\Debug\93_3.exe
+D:\工科賽\解題\工科解題\93\93_3\93_3\bin\Debug\93_3.pdb
+D:\工科賽\解題\工科解題\93\93_3\93_3\obj\Debug\93_3.csprojResolveAssemblyReference.cache

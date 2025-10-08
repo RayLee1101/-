@@ -1,0 +1,12 @@
+C:\Users\STDA\Desktop\p11\p11\bin\Debug\p11.exe
+C:\Users\STDA\Desktop\p11\p11\bin\Debug\p11.pdb
+C:\Users\STDA\Desktop\p11\p11\bin\Debug\p11.xml
+C:\Users\STDA\Desktop\p11\p11\obj\x86\Debug\p11.Form1.resources
+C:\Users\STDA\Desktop\p11\p11\obj\x86\Debug\p11.Resources.resources
+C:\Users\STDA\Desktop\p11\p11\obj\x86\Debug\p11.vbproj.GenerateResource.Cache
+C:\Users\STDA\Desktop\p11\p11\obj\x86\Debug\p11.exe
+C:\Users\STDA\Desktop\p11\p11\obj\x86\Debug\p11.xml
+C:\Users\STDA\Desktop\p11\p11\obj\x86\Debug\p11.pdb
+C:\Users\STDA\Desktop\Problem1\p11\p11\obj\x86\Debug\p11.exe
+C:\Users\STDA\Desktop\Problem1\p11\p11\obj\x86\Debug\p11.xml
+C:\Users\STDA\Desktop\Problem1\p11\p11\obj\x86\Debug\p11.pdb

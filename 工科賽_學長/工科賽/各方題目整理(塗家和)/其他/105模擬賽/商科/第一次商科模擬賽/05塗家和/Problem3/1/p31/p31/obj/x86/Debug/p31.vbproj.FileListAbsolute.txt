@@ -1,0 +1,9 @@
+C:\測試輸入檔\Problem3\1\p31\p31\bin\Debug\p31.exe
+C:\測試輸入檔\Problem3\1\p31\p31\bin\Debug\p31.pdb
+C:\測試輸入檔\Problem3\1\p31\p31\bin\Debug\p31.xml
+C:\測試輸入檔\Problem3\1\p31\p31\obj\x86\Debug\p31.Form1.resources
+C:\測試輸入檔\Problem3\1\p31\p31\obj\x86\Debug\p31.Resources.resources
+C:\測試輸入檔\Problem3\1\p31\p31\obj\x86\Debug\p31.vbproj.GenerateResource.Cache
+C:\測試輸入檔\Problem3\1\p31\p31\obj\x86\Debug\p31.exe
+C:\測試輸入檔\Problem3\1\p31\p31\obj\x86\Debug\p31.xml
+C:\測試輸入檔\Problem3\1\p31\p31\obj\x86\Debug\p31.pdb

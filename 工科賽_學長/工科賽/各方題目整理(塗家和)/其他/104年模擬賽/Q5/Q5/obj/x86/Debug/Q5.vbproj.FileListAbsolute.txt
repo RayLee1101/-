@@ -1,0 +1,21 @@
+C:\Users\user\AppData\Local\Temporary Projects\Q5\bin\Debug\Q5.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q5\bin\Debug\Q5.pdb
+C:\Users\user\AppData\Local\Temporary Projects\Q5\bin\Debug\Q5.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q5\obj\x86\Debug\Q5.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\Q5\obj\x86\Debug\Q5.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\Q5\obj\x86\Debug\Q5.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\Q5\obj\x86\Debug\Q5.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q5\obj\x86\Debug\Q5.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q5\obj\x86\Debug\Q5.pdb
+C:\Users\user\Desktop\104年模擬賽\Q5\Q5\obj\x86\Debug\Q5.exe
+C:\Users\user\Desktop\104年模擬賽\Q5\Q5\obj\x86\Debug\Q5.xml
+C:\Users\user\Desktop\104年模擬賽\Q5\Q5\obj\x86\Debug\Q5.pdb
+C:\Users\user\Desktop\104年模擬賽\Q5\Q5\bin\Debug\Q5.exe
+C:\Users\user\Desktop\104年模擬賽\Q5\Q5\bin\Debug\Q5.pdb
+C:\Users\user\Desktop\104年模擬賽\Q5\Q5\bin\Debug\Q5.xml
+C:\Users\user\Desktop\104年模擬賽\Q5\Q5\obj\x86\Debug\Q5.Form1.resources
+C:\Users\user\Desktop\104年模擬賽\Q5\Q5\obj\x86\Debug\Q5.Resources.resources
+C:\Users\user\Desktop\104年模擬賽\Q5\Q5\obj\x86\Debug\Q5.vbproj.GenerateResource.Cache
+F:\工科\104年模擬賽\Q5\Q5\obj\x86\Debug\Q5.exe
+F:\工科\104年模擬賽\Q5\Q5\obj\x86\Debug\Q5.xml
+F:\工科\104年模擬賽\Q5\Q5\obj\x86\Debug\Q5.pdb

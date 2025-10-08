@@ -1,0 +1,9 @@
+C:\Users\STDA\Desktop\05_Q4\05_Q4\bin\Debug\05_Q4.exe
+C:\Users\STDA\Desktop\05_Q4\05_Q4\bin\Debug\05_Q4.pdb
+C:\Users\STDA\Desktop\05_Q4\05_Q4\bin\Debug\05_Q4.xml
+C:\Users\STDA\Desktop\05_Q4\05_Q4\obj\x86\Debug\_05_Q3.Form1.resources
+C:\Users\STDA\Desktop\05_Q4\05_Q4\obj\x86\Debug\_05_Q3.Resources.resources
+C:\Users\STDA\Desktop\05_Q4\05_Q4\obj\x86\Debug\05_Q4.vbproj.GenerateResource.Cache
+C:\Users\STDA\Desktop\05_Q4\05_Q4\obj\x86\Debug\05_Q4.exe
+C:\Users\STDA\Desktop\05_Q4\05_Q4\obj\x86\Debug\05_Q4.xml
+C:\Users\STDA\Desktop\05_Q4\05_Q4\obj\x86\Debug\05_Q4.pdb

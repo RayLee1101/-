@@ -1,0 +1,15 @@
+C:\Users\User\Desktop\102\Problem1\子題1\子題1\bin\Debug\子題1.exe.config
+C:\Users\User\Desktop\102\Problem1\子題1\子題1\bin\Debug\子題1.exe
+C:\Users\User\Desktop\102\Problem1\子題1\子題1\bin\Debug\子題1.pdb
+C:\Users\User\Desktop\102\Problem1\子題1\子題1\bin\Debug\子題1.xml
+C:\Users\User\Desktop\102\Problem1\子題1\子題1\obj\Debug\子題1.vbprojResolveAssemblyReference.cache
+C:\Users\User\Desktop\102\Problem1\子題1\子題1\obj\Debug\子題1.Form1.resources
+C:\Users\User\Desktop\102\Problem1\子題1\子題1\obj\Debug\子題1.Resources.resources
+C:\Users\User\Desktop\102\Problem1\子題1\子題1\obj\Debug\子題1.vbproj.GenerateResource.Cache
+C:\Users\User\Desktop\102\Problem1\子題1\子題1\obj\Debug\子題1.exe
+C:\Users\User\Desktop\102\Problem1\子題1\子題1\obj\Debug\子題1.xml
+C:\Users\User\Desktop\102\Problem1\子題1\子題1\obj\Debug\子題1.pdb
+F:\商科技藝競賽歷屆試題(塗家和)\102\Problem1\子題1\子題1\bin\Debug\子題1.exe.config
+F:\商科技藝競賽歷屆試題(塗家和)\102\Problem1\子題1\子題1\obj\Debug\子題1.exe
+F:\商科技藝競賽歷屆試題(塗家和)\102\Problem1\子題1\子題1\obj\Debug\子題1.xml
+F:\商科技藝競賽歷屆試題(塗家和)\102\Problem1\子題1\子題1\obj\Debug\子題1.pdb

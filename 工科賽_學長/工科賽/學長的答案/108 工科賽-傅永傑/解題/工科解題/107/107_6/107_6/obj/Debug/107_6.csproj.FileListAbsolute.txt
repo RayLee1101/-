@@ -1,0 +1,9 @@
+c:\users\user\documents\visual studio 2015\Projects\107_6\107_6\bin\Debug\107_6.exe.config
+c:\users\user\documents\visual studio 2015\Projects\107_6\107_6\bin\Debug\107_6.exe
+c:\users\user\documents\visual studio 2015\Projects\107_6\107_6\bin\Debug\107_6.pdb
+c:\users\user\documents\visual studio 2015\Projects\107_6\107_6\obj\Debug\107_6.csprojResolveAssemblyReference.cache
+c:\users\user\documents\visual studio 2015\Projects\107_6\107_6\obj\Debug\_107_6.Form1.resources
+c:\users\user\documents\visual studio 2015\Projects\107_6\107_6\obj\Debug\_107_6.Properties.Resources.resources
+c:\users\user\documents\visual studio 2015\Projects\107_6\107_6\obj\Debug\107_6.csproj.GenerateResource.Cache
+c:\users\user\documents\visual studio 2015\Projects\107_6\107_6\obj\Debug\107_6.exe
+c:\users\user\documents\visual studio 2015\Projects\107_6\107_6\obj\Debug\107_6.pdb

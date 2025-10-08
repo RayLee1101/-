@@ -1,0 +1,16 @@
+C:\Users\user\AppData\Local\Temporary Projects\Q47\bin\Debug\Q47.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q47\bin\Debug\Q47.pdb
+C:\Users\user\AppData\Local\Temporary Projects\Q47\bin\Debug\Q47.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q47\obj\x86\Debug\Q47.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\Q47\obj\x86\Debug\Q47.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\Q47\obj\x86\Debug\Q47.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q47\obj\x86\Debug\Q47.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q47\obj\x86\Debug\Q47.pdb
+F:\麗山經典\Q47\Q47\obj\x86\Debug\Q47.exe
+F:\麗山經典\Q47\Q47\obj\x86\Debug\Q47.xml
+F:\麗山經典\Q47\Q47\obj\x86\Debug\Q47.pdb
+F:\麗山經典\Q47\Q47\bin\Debug\Q47.exe
+F:\麗山經典\Q47\Q47\bin\Debug\Q47.pdb
+F:\麗山經典\Q47\Q47\bin\Debug\Q47.xml
+F:\麗山經典\Q47\Q47\obj\x86\Debug\Q47.Resources.resources
+F:\麗山經典\Q47\Q47\obj\x86\Debug\Q47.vbproj.GenerateResource.Cache

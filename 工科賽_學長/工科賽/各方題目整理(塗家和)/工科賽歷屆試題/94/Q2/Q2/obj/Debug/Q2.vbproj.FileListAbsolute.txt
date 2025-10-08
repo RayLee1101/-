@@ -1,0 +1,10 @@
+E:\工科\94\Q2\Q2\bin\Debug\Q2.exe
+E:\工科\94\Q2\Q2\bin\Debug\Q2.pdb
+E:\工科\94\Q2\Q2\bin\Debug\Q2.xml
+E:\工科\94\Q2\Q2\obj\Debug\ResolveAssemblyReference.cache
+E:\工科\94\Q2\Q2\obj\Debug\Q2.Form1.resources
+E:\工科\94\Q2\Q2\obj\Debug\Q2.Resources.resources
+E:\工科\94\Q2\Q2\obj\Debug\Q2.vbproj.GenerateResource.Cache
+E:\工科\94\Q2\Q2\obj\Debug\Q2.exe
+E:\工科\94\Q2\Q2\obj\Debug\Q2.xml
+E:\工科\94\Q2\Q2\obj\Debug\Q2.pdb

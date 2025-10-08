@@ -1,0 +1,11 @@
+C:\Users\user\AppData\Local\Temporary Projects\Q1-2\bin\Debug\Q1-2.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q1-2\bin\Debug\Q1-2.pdb
+C:\Users\user\AppData\Local\Temporary Projects\Q1-2\bin\Debug\Q1-2.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q1-2\obj\x86\Debug\Q1_2.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\Q1-2\obj\x86\Debug\Q1-2.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\Q1-2\obj\x86\Debug\Q1-2.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q1-2\obj\x86\Debug\Q1-2.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q1-2\obj\x86\Debug\Q1-2.pdb
+F:\軟體設計競賽試題\北軟測驗\高工組\103年\Q1-2\Q1-2\obj\x86\Debug\Q1-2.exe
+F:\軟體設計競賽試題\北軟測驗\高工組\103年\Q1-2\Q1-2\obj\x86\Debug\Q1-2.xml
+F:\軟體設計競賽試題\北軟測驗\高工組\103年\Q1-2\Q1-2\obj\x86\Debug\Q1-2.pdb

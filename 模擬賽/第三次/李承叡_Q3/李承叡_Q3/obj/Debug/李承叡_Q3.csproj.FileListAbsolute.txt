@@ -1,0 +1,11 @@
+C:\Users\Administrator\Desktop\李承叡_Content\李承叡_Q3\李承叡_Q3\bin\Debug\李承叡_Q3.exe.config
+C:\Users\Administrator\Desktop\李承叡_Content\李承叡_Q3\李承叡_Q3\bin\Debug\李承叡_Q3.exe
+C:\Users\Administrator\Desktop\李承叡_Content\李承叡_Q3\李承叡_Q3\bin\Debug\李承叡_Q3.pdb
+C:\Users\Administrator\Desktop\李承叡_Content\李承叡_Q3\李承叡_Q3\obj\Debug\李承叡_Q3.csproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\李承叡_Content\李承叡_Q3\李承叡_Q3\obj\Debug\李承叡_Q3.csproj.SuggestedBindingRedirects.cache
+C:\Users\Administrator\Desktop\李承叡_Content\李承叡_Q3\李承叡_Q3\obj\Debug\李承叡_Q3.Form1.resources
+C:\Users\Administrator\Desktop\李承叡_Content\李承叡_Q3\李承叡_Q3\obj\Debug\李承叡_Q3.Properties.Resources.resources
+C:\Users\Administrator\Desktop\李承叡_Content\李承叡_Q3\李承叡_Q3\obj\Debug\李承叡_Q3.csproj.GenerateResource.cache
+C:\Users\Administrator\Desktop\李承叡_Content\李承叡_Q3\李承叡_Q3\obj\Debug\李承叡_Q3.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\李承叡_Content\李承叡_Q3\李承叡_Q3\obj\Debug\李承叡_Q3.exe
+C:\Users\Administrator\Desktop\李承叡_Content\李承叡_Q3\李承叡_Q3\obj\Debug\李承叡_Q3.pdb

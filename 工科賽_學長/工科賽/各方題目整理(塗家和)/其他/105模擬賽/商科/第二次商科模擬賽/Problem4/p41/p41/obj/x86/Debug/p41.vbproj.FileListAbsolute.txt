@@ -1,0 +1,12 @@
+C:\Users\STDA\Desktop\p41\p41\bin\Debug\p41.exe
+C:\Users\STDA\Desktop\p41\p41\bin\Debug\p41.pdb
+C:\Users\STDA\Desktop\p41\p41\bin\Debug\p41.xml
+C:\Users\STDA\Desktop\p41\p41\obj\x86\Debug\p41.Form1.resources
+C:\Users\STDA\Desktop\p41\p41\obj\x86\Debug\p41.Resources.resources
+C:\Users\STDA\Desktop\p41\p41\obj\x86\Debug\p41.vbproj.GenerateResource.Cache
+C:\Users\STDA\Desktop\p41\p41\obj\x86\Debug\p41.exe
+C:\Users\STDA\Desktop\p41\p41\obj\x86\Debug\p41.xml
+C:\Users\STDA\Desktop\p41\p41\obj\x86\Debug\p41.pdb
+C:\Users\STDA\Desktop\Problem4\p41\p41\obj\x86\Debug\p41.exe
+C:\Users\STDA\Desktop\Problem4\p41\p41\obj\x86\Debug\p41.xml
+C:\Users\STDA\Desktop\Problem4\p41\p41\obj\x86\Debug\p41.pdb

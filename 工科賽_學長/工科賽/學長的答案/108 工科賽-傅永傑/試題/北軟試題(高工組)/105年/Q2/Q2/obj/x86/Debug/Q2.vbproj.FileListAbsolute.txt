@@ -1,0 +1,9 @@
+E:\各方題目整理(塗家和)\台北軟體設計(高工組)\105年\Q2\Q2\bin\Debug\Q2.exe
+E:\各方題目整理(塗家和)\台北軟體設計(高工組)\105年\Q2\Q2\bin\Debug\Q2.pdb
+E:\各方題目整理(塗家和)\台北軟體設計(高工組)\105年\Q2\Q2\bin\Debug\Q2.xml
+E:\各方題目整理(塗家和)\台北軟體設計(高工組)\105年\Q2\Q2\obj\x86\Debug\Q2.Form1.resources
+E:\各方題目整理(塗家和)\台北軟體設計(高工組)\105年\Q2\Q2\obj\x86\Debug\Q2.Resources.resources
+E:\各方題目整理(塗家和)\台北軟體設計(高工組)\105年\Q2\Q2\obj\x86\Debug\Q2.vbproj.GenerateResource.Cache
+E:\各方題目整理(塗家和)\台北軟體設計(高工組)\105年\Q2\Q2\obj\x86\Debug\Q2.exe
+E:\各方題目整理(塗家和)\台北軟體設計(高工組)\105年\Q2\Q2\obj\x86\Debug\Q2.xml
+E:\各方題目整理(塗家和)\台北軟體設計(高工組)\105年\Q2\Q2\obj\x86\Debug\Q2.pdb

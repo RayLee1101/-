@@ -1,0 +1,11 @@
+C:\Users\user\Desktop\最小圓覆蓋\最小圓覆蓋\bin\Debug\最小圓覆蓋.exe
+C:\Users\user\Desktop\最小圓覆蓋\最小圓覆蓋\bin\Debug\最小圓覆蓋.pdb
+C:\Users\user\Desktop\最小圓覆蓋\最小圓覆蓋\bin\Debug\最小圓覆蓋.xml
+C:\Users\user\Desktop\最小圓覆蓋\最小圓覆蓋\obj\x86\Debug\最小圓覆蓋.Resources.resources
+C:\Users\user\Desktop\最小圓覆蓋\最小圓覆蓋\obj\x86\Debug\最小圓覆蓋.vbproj.GenerateResource.Cache
+C:\Users\user\Desktop\最小圓覆蓋\最小圓覆蓋\obj\x86\Debug\最小圓覆蓋.exe
+C:\Users\user\Desktop\最小圓覆蓋\最小圓覆蓋\obj\x86\Debug\最小圓覆蓋.xml
+C:\Users\user\Desktop\最小圓覆蓋\最小圓覆蓋\obj\x86\Debug\最小圓覆蓋.pdb
+C:\Users\user\Desktop\工科賽準備歷史\其他\最小圓覆蓋\最小圓覆蓋\obj\x86\Debug\最小圓覆蓋.exe
+C:\Users\user\Desktop\工科賽準備歷史\其他\最小圓覆蓋\最小圓覆蓋\obj\x86\Debug\最小圓覆蓋.xml
+C:\Users\user\Desktop\工科賽準備歷史\其他\最小圓覆蓋\最小圓覆蓋\obj\x86\Debug\最小圓覆蓋.pdb

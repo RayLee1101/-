@@ -1,0 +1,21 @@
+C:\Users\user\AppData\Local\Temporary Projects\塗家和_Q1\bin\Debug\塗家和_Q1.exe
+C:\Users\user\AppData\Local\Temporary Projects\塗家和_Q1\bin\Debug\塗家和_Q1.pdb
+C:\Users\user\AppData\Local\Temporary Projects\塗家和_Q1\bin\Debug\塗家和_Q1.xml
+C:\Users\user\AppData\Local\Temporary Projects\塗家和_Q1\obj\x86\Debug\塗家和_Q1.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\塗家和_Q1\obj\x86\Debug\塗家和_Q1.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\塗家和_Q1\obj\x86\Debug\塗家和_Q1.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\塗家和_Q1\obj\x86\Debug\塗家和_Q1.exe
+C:\Users\user\AppData\Local\Temporary Projects\塗家和_Q1\obj\x86\Debug\塗家和_Q1.xml
+C:\Users\user\AppData\Local\Temporary Projects\塗家和_Q1\obj\x86\Debug\塗家和_Q1.pdb
+F:\第一次模擬賽\塗家和\塗家和_Q1\塗家和_Q1\obj\x86\Debug\塗家和_Q1.exe
+F:\第一次模擬賽\塗家和\塗家和_Q1\塗家和_Q1\obj\x86\Debug\塗家和_Q1.xml
+F:\第一次模擬賽\塗家和\塗家和_Q1\塗家和_Q1\obj\x86\Debug\塗家和_Q1.pdb
+F:\第一次模擬賽\塗家和\塗家和_Q1\塗家和_Q1\bin\Debug\塗家和_Q1.exe
+F:\第一次模擬賽\塗家和\塗家和_Q1\塗家和_Q1\bin\Debug\塗家和_Q1.pdb
+F:\第一次模擬賽\塗家和\塗家和_Q1\塗家和_Q1\bin\Debug\塗家和_Q1.xml
+F:\第一次模擬賽\塗家和\塗家和_Q1\塗家和_Q1\obj\x86\Debug\塗家和_Q1.Form1.resources
+F:\第一次模擬賽\塗家和\塗家和_Q1\塗家和_Q1\obj\x86\Debug\塗家和_Q1.Resources.resources
+F:\第一次模擬賽\塗家和\塗家和_Q1\塗家和_Q1\obj\x86\Debug\塗家和_Q1.vbproj.GenerateResource.Cache
+F:\各方題目整理(塗家和)\其他\105模擬賽\工科\第一次模工科擬賽\塗家和\塗家和_Q1\塗家和_Q1\obj\x86\Debug\塗家和_Q1.exe
+F:\各方題目整理(塗家和)\其他\105模擬賽\工科\第一次模工科擬賽\塗家和\塗家和_Q1\塗家和_Q1\obj\x86\Debug\塗家和_Q1.xml
+F:\各方題目整理(塗家和)\其他\105模擬賽\工科\第一次模工科擬賽\塗家和\塗家和_Q1\塗家和_Q1\obj\x86\Debug\塗家和_Q1.pdb

@@ -1,0 +1,10 @@
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q4\小明的第一份程式設計工作\小明的第一份程式設計工作\bin\Debug\小明的第一份程式設計工作.exe.config
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q4\小明的第一份程式設計工作\小明的第一份程式設計工作\bin\Debug\小明的第一份程式設計工作.exe
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q4\小明的第一份程式設計工作\小明的第一份程式設計工作\bin\Debug\小明的第一份程式設計工作.pdb
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q4\小明的第一份程式設計工作\小明的第一份程式設計工作\obj\Debug\小明的第一份程式設計工作.csproj.AssemblyReference.cache
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q4\小明的第一份程式設計工作\小明的第一份程式設計工作\obj\Debug\小明的第一份程式設計工作.Form1.resources
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q4\小明的第一份程式設計工作\小明的第一份程式設計工作\obj\Debug\小明的第一份程式設計工作.Properties.Resources.resources
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q4\小明的第一份程式設計工作\小明的第一份程式設計工作\obj\Debug\小明的第一份程式設計工作.csproj.GenerateResource.cache
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q4\小明的第一份程式設計工作\小明的第一份程式設計工作\obj\Debug\小明的第一份程式設計工作.csproj.CoreCompileInputs.cache
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q4\小明的第一份程式設計工作\小明的第一份程式設計工作\obj\Debug\小明的第一份程式設計工作.exe
+\\Mac\Home\Desktop\工科賽\解題\工科賽\107\Q4\小明的第一份程式設計工作\小明的第一份程式設計工作\obj\Debug\小明的第一份程式設計工作.pdb

@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 14
+VisualStudioVersion = 14.0.24720.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "子題1", "子題1\子題1.vbproj", "{C309E9F8-6219-4402-8AA8-A996B1E252F5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C309E9F8-6219-4402-8AA8-A996B1E252F5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C309E9F8-6219-4402-8AA8-A996B1E252F5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C309E9F8-6219-4402-8AA8-A996B1E252F5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C309E9F8-6219-4402-8AA8-A996B1E252F5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,8 @@
+C:\Users\user\AppData\Local\Temporary Projects\No.1\bin\Debug\No.1.exe
+C:\Users\user\AppData\Local\Temporary Projects\No.1\bin\Debug\No.1.pdb
+C:\Users\user\AppData\Local\Temporary Projects\No.1\bin\Debug\No.1.xml
+C:\Users\user\AppData\Local\Temporary Projects\No.1\obj\x86\Debug\No._1.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\No.1\obj\x86\Debug\No.1.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\No.1\obj\x86\Debug\No.1.exe
+C:\Users\user\AppData\Local\Temporary Projects\No.1\obj\x86\Debug\No.1.xml
+C:\Users\user\AppData\Local\Temporary Projects\No.1\obj\x86\Debug\No.1.pdb

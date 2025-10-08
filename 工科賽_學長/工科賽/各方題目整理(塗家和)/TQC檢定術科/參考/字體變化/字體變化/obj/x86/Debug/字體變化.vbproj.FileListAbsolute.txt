@@ -1,0 +1,9 @@
+G:\TQC術科\參考\字體變化\字體變化\bin\Debug\字體變化.exe
+G:\TQC術科\參考\字體變化\字體變化\bin\Debug\字體變化.pdb
+G:\TQC術科\參考\字體變化\字體變化\bin\Debug\字體變化.xml
+G:\TQC術科\參考\字體變化\字體變化\obj\x86\Debug\字體變化.Form1.resources
+G:\TQC術科\參考\字體變化\字體變化\obj\x86\Debug\字體變化.Resources.resources
+G:\TQC術科\參考\字體變化\字體變化\obj\x86\Debug\字體變化.vbproj.GenerateResource.Cache
+G:\TQC術科\參考\字體變化\字體變化\obj\x86\Debug\字體變化.exe
+G:\TQC術科\參考\字體變化\字體變化\obj\x86\Debug\字體變化.xml
+G:\TQC術科\參考\字體變化\字體變化\obj\x86\Debug\字體變化.pdb

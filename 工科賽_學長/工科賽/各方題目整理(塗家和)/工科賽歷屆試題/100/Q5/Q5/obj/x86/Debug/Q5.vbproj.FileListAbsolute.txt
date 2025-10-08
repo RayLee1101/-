@@ -1,0 +1,21 @@
+C:\Users\User\AppData\Local\Temporary Projects\Q5\bin\Debug\Q5.exe
+C:\Users\User\AppData\Local\Temporary Projects\Q5\bin\Debug\Q5.pdb
+C:\Users\User\AppData\Local\Temporary Projects\Q5\bin\Debug\Q5.xml
+C:\Users\User\AppData\Local\Temporary Projects\Q5\obj\x86\Debug\Q5.Form1.resources
+C:\Users\User\AppData\Local\Temporary Projects\Q5\obj\x86\Debug\Q5.Resources.resources
+C:\Users\User\AppData\Local\Temporary Projects\Q5\obj\x86\Debug\Q5.vbproj.GenerateResource.Cache
+C:\Users\User\AppData\Local\Temporary Projects\Q5\obj\x86\Debug\Q5.exe
+C:\Users\User\AppData\Local\Temporary Projects\Q5\obj\x86\Debug\Q5.xml
+C:\Users\User\AppData\Local\Temporary Projects\Q5\obj\x86\Debug\Q5.pdb
+I:\工科\100\Q5\Q5\obj\x86\Debug\Q5.exe
+I:\工科\100\Q5\Q5\obj\x86\Debug\Q5.xml
+I:\工科\100\Q5\Q5\obj\x86\Debug\Q5.pdb
+I:\工科\100\Q5\Q5\bin\Debug\Q5.exe
+I:\工科\100\Q5\Q5\bin\Debug\Q5.pdb
+I:\工科\100\Q5\Q5\bin\Debug\Q5.xml
+I:\工科\100\Q5\Q5\obj\x86\Debug\Q5.Form1.resources
+I:\工科\100\Q5\Q5\obj\x86\Debug\Q5.Resources.resources
+I:\工科\100\Q5\Q5\obj\x86\Debug\Q5.vbproj.GenerateResource.Cache
+F:\工科\100\Q5\Q5\obj\x86\Debug\Q5.exe
+F:\工科\100\Q5\Q5\obj\x86\Debug\Q5.xml
+F:\工科\100\Q5\Q5\obj\x86\Debug\Q5.pdb

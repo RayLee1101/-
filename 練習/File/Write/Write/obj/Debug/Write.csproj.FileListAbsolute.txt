@@ -1,0 +1,7 @@
+C:\Users\rayle\OneDrive\桌面\C#\File\Write\Write\bin\Debug\Write.exe.config
+C:\Users\rayle\OneDrive\桌面\C#\File\Write\Write\bin\Debug\Write.exe
+C:\Users\rayle\OneDrive\桌面\C#\File\Write\Write\bin\Debug\Write.pdb
+C:\Users\rayle\OneDrive\桌面\C#\File\Write\Write\obj\Debug\Write.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\C#\File\Write\Write\obj\Debug\Write.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\C#\File\Write\Write\obj\Debug\Write.exe
+C:\Users\rayle\OneDrive\桌面\C#\File\Write\Write\obj\Debug\Write.pdb

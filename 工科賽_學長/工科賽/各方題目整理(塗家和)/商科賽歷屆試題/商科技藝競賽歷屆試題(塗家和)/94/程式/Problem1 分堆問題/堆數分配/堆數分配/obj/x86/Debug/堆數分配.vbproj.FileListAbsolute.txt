@@ -1,0 +1,10 @@
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem1 分堆問題\堆數分配\堆數分配\bin\Debug\堆數分配.exe
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem1 分堆問題\堆數分配\堆數分配\bin\Debug\堆數分配.pdb
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem1 分堆問題\堆數分配\堆數分配\bin\Debug\堆數分配.xml
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem1 分堆問題\堆數分配\堆數分配\obj\x86\Debug\堆數分配.vbprojResolveAssemblyReference.cache
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem1 分堆問題\堆數分配\堆數分配\obj\x86\Debug\堆數分配.Form1.resources
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem1 分堆問題\堆數分配\堆數分配\obj\x86\Debug\堆數分配.Resources.resources
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem1 分堆問題\堆數分配\堆數分配\obj\x86\Debug\堆數分配.vbproj.GenerateResource.Cache
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem1 分堆問題\堆數分配\堆數分配\obj\x86\Debug\堆數分配.exe
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem1 分堆問題\堆數分配\堆數分配\obj\x86\Debug\堆數分配.xml
+G:\商科技藝競賽歷屆試題(塗家和)\94\程式\Problem1 分堆問題\堆數分配\堆數分配\obj\x86\Debug\堆數分配.pdb

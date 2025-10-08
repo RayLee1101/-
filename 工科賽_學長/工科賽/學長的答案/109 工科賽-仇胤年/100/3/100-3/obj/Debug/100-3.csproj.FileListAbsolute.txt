@@ -1,0 +1,10 @@
+C:\File\工科賽\研習\2020.07.18\100-3\100-3\bin\Debug\100-3.exe.config
+C:\File\工科賽\研習\2020.07.18\100-3\100-3\bin\Debug\100-3.exe
+C:\File\工科賽\研習\2020.07.18\100-3\100-3\bin\Debug\100-3.pdb
+C:\File\工科賽\研習\2020.07.18\100-3\100-3\obj\Debug\100-3.csprojAssemblyReference.cache
+C:\File\工科賽\研習\2020.07.18\100-3\100-3\obj\Debug\_100_3.Form1.resources
+C:\File\工科賽\研習\2020.07.18\100-3\100-3\obj\Debug\_100_3.Properties.Resources.resources
+C:\File\工科賽\研習\2020.07.18\100-3\100-3\obj\Debug\100-3.csproj.GenerateResource.cache
+C:\File\工科賽\研習\2020.07.18\100-3\100-3\obj\Debug\100-3.csproj.CoreCompileInputs.cache
+C:\File\工科賽\研習\2020.07.18\100-3\100-3\obj\Debug\100-3.exe
+C:\File\工科賽\研習\2020.07.18\100-3\100-3\obj\Debug\100-3.pdb

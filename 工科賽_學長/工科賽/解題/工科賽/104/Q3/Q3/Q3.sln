@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.32929.386
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Q3", "Q3\Q3.csproj", "{36DAD67C-8040-4D0C-9580-E0CB6CF6EEAE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{36DAD67C-8040-4D0C-9580-E0CB6CF6EEAE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{36DAD67C-8040-4D0C-9580-E0CB6CF6EEAE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{36DAD67C-8040-4D0C-9580-E0CB6CF6EEAE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{36DAD67C-8040-4D0C-9580-E0CB6CF6EEAE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E24CC3F2-A8C0-4926-B4EC-DADEE83AE5E7}
+	EndGlobalSection
+EndGlobal

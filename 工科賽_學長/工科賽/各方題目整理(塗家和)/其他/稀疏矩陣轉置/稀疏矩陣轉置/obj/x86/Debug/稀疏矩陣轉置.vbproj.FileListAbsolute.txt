@@ -1,0 +1,12 @@
+C:\Users\user\AppData\Local\Temporary Projects\稀疏矩陣轉置\bin\Debug\稀疏矩陣轉置.exe
+C:\Users\user\AppData\Local\Temporary Projects\稀疏矩陣轉置\bin\Debug\稀疏矩陣轉置.pdb
+C:\Users\user\AppData\Local\Temporary Projects\稀疏矩陣轉置\bin\Debug\稀疏矩陣轉置.xml
+C:\Users\user\AppData\Local\Temporary Projects\稀疏矩陣轉置\obj\x86\Debug\稀疏矩陣轉置.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\稀疏矩陣轉置\obj\x86\Debug\稀疏矩陣轉置.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\稀疏矩陣轉置\obj\x86\Debug\稀疏矩陣轉置.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\稀疏矩陣轉置\obj\x86\Debug\稀疏矩陣轉置.exe
+C:\Users\user\AppData\Local\Temporary Projects\稀疏矩陣轉置\obj\x86\Debug\稀疏矩陣轉置.xml
+C:\Users\user\AppData\Local\Temporary Projects\稀疏矩陣轉置\obj\x86\Debug\稀疏矩陣轉置.pdb
+E:\各方題目整理(塗家和)\其他\稀疏矩陣轉置\稀疏矩陣轉置\obj\x86\Debug\稀疏矩陣轉置.exe
+E:\各方題目整理(塗家和)\其他\稀疏矩陣轉置\稀疏矩陣轉置\obj\x86\Debug\稀疏矩陣轉置.xml
+E:\各方題目整理(塗家和)\其他\稀疏矩陣轉置\稀疏矩陣轉置\obj\x86\Debug\稀疏矩陣轉置.pdb

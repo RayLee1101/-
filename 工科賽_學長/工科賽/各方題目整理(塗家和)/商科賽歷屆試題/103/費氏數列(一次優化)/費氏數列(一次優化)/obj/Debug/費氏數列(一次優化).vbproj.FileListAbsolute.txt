@@ -1,0 +1,15 @@
+C:\Users\User\Desktop\費氏數列(一次優化)\費氏數列(一次優化)\bin\Debug\費氏數列(一次優化).exe.config
+C:\Users\User\Desktop\費氏數列(一次優化)\費氏數列(一次優化)\bin\Debug\費氏數列(一次優化).exe
+C:\Users\User\Desktop\費氏數列(一次優化)\費氏數列(一次優化)\bin\Debug\費氏數列(一次優化).pdb
+C:\Users\User\Desktop\費氏數列(一次優化)\費氏數列(一次優化)\bin\Debug\費氏數列(一次優化).xml
+C:\Users\User\Desktop\費氏數列(一次優化)\費氏數列(一次優化)\obj\Debug\費氏數列(一次優化).vbprojResolveAssemblyReference.cache
+C:\Users\User\Desktop\費氏數列(一次優化)\費氏數列(一次優化)\obj\Debug\費氏數列_一次優化_.Form1.resources
+C:\Users\User\Desktop\費氏數列(一次優化)\費氏數列(一次優化)\obj\Debug\費氏數列_一次優化_.Resources.resources
+C:\Users\User\Desktop\費氏數列(一次優化)\費氏數列(一次優化)\obj\Debug\費氏數列(一次優化).vbproj.GenerateResource.Cache
+C:\Users\User\Desktop\費氏數列(一次優化)\費氏數列(一次優化)\obj\Debug\費氏數列(一次優化).exe
+C:\Users\User\Desktop\費氏數列(一次優化)\費氏數列(一次優化)\obj\Debug\費氏數列(一次優化).xml
+C:\Users\User\Desktop\費氏數列(一次優化)\費氏數列(一次優化)\obj\Debug\費氏數列(一次優化).pdb
+F:\商科技藝競賽歷屆試題(塗家和)\103\費氏數列(一次優化)\費氏數列(一次優化)\bin\Debug\費氏數列(一次優化).exe.config
+F:\商科技藝競賽歷屆試題(塗家和)\103\費氏數列(一次優化)\費氏數列(一次優化)\obj\Debug\費氏數列(一次優化).exe
+F:\商科技藝競賽歷屆試題(塗家和)\103\費氏數列(一次優化)\費氏數列(一次優化)\obj\Debug\費氏數列(一次優化).xml
+F:\商科技藝競賽歷屆試題(塗家和)\103\費氏數列(一次優化)\費氏數列(一次優化)\obj\Debug\費氏數列(一次優化).pdb

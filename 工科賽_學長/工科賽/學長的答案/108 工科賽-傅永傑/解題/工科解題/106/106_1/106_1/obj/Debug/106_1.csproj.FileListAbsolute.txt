@@ -1,0 +1,22 @@
+c:\users\user\documents\visual studio 2015\Projects\106_1\106_1\bin\Debug\106_1.exe.config
+c:\users\user\documents\visual studio 2015\Projects\106_1\106_1\bin\Debug\106_1.exe
+c:\users\user\documents\visual studio 2015\Projects\106_1\106_1\bin\Debug\106_1.pdb
+c:\users\user\documents\visual studio 2015\Projects\106_1\106_1\obj\Debug\106_1.csprojResolveAssemblyReference.cache
+c:\users\user\documents\visual studio 2015\Projects\106_1\106_1\obj\Debug\_106_1.Form1.resources
+c:\users\user\documents\visual studio 2015\Projects\106_1\106_1\obj\Debug\_106_1.Properties.Resources.resources
+c:\users\user\documents\visual studio 2015\Projects\106_1\106_1\obj\Debug\106_1.csproj.GenerateResource.Cache
+c:\users\user\documents\visual studio 2015\Projects\106_1\106_1\obj\Debug\106_1.exe
+c:\users\user\documents\visual studio 2015\Projects\106_1\106_1\obj\Debug\106_1.pdb
+D:\工科賽\工科解題\106\106_1\106_1\bin\Debug\106_1.exe.config
+D:\工科賽\工科解題\106\106_1\106_1\obj\Debug\106_1.exe
+D:\工科賽\工科解題\106\106_1\106_1\obj\Debug\106_1.pdb
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\108 工科賽-傅永傑\解題\工科解題\106\106_1\106_1\bin\Debug\106_1.exe.config
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\108 工科賽-傅永傑\解題\工科解題\106\106_1\106_1\bin\Debug\106_1.exe
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\108 工科賽-傅永傑\解題\工科解題\106\106_1\106_1\bin\Debug\106_1.pdb
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\108 工科賽-傅永傑\解題\工科解題\106\106_1\106_1\obj\Debug\106_1.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\108 工科賽-傅永傑\解題\工科解題\106\106_1\106_1\obj\Debug\_106_1.Form1.resources
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\108 工科賽-傅永傑\解題\工科解題\106\106_1\106_1\obj\Debug\_106_1.Properties.Resources.resources
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\108 工科賽-傅永傑\解題\工科解題\106\106_1\106_1\obj\Debug\106_1.csproj.GenerateResource.cache
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\108 工科賽-傅永傑\解題\工科解題\106\106_1\106_1\obj\Debug\106_1.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\108 工科賽-傅永傑\解題\工科解題\106\106_1\106_1\obj\Debug\106_1.exe
+C:\Users\rayle\OneDrive\桌面\工科賽_學長\工科賽\學長的答案\108 工科賽-傅永傑\解題\工科解題\106\106_1\106_1\obj\Debug\106_1.pdb

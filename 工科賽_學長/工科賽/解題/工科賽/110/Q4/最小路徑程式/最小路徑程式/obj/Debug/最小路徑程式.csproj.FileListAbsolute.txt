@@ -1,0 +1,7 @@
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q4\最小路徑程式\最小路徑程式\bin\Debug\最小路徑程式.exe.config
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q4\最小路徑程式\最小路徑程式\bin\Debug\最小路徑程式.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q4\最小路徑程式\最小路徑程式\bin\Debug\最小路徑程式.pdb
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q4\最小路徑程式\最小路徑程式\obj\Debug\最小路徑程式.csproj.AssemblyReference.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q4\最小路徑程式\最小路徑程式\obj\Debug\最小路徑程式.csproj.CoreCompileInputs.cache
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q4\最小路徑程式\最小路徑程式\obj\Debug\最小路徑程式.exe
+C:\Users\a1596\Desktop\Engineering-competition\工科賽\110\Q4\最小路徑程式\最小路徑程式\obj\Debug\最小路徑程式.pdb

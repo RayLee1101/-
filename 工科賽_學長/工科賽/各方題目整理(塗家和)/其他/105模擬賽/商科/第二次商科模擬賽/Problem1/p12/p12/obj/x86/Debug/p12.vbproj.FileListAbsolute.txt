@@ -1,0 +1,9 @@
+C:\Users\STDA\Desktop\p12\p12\bin\Debug\p12.exe
+C:\Users\STDA\Desktop\p12\p12\bin\Debug\p12.pdb
+C:\Users\STDA\Desktop\p12\p12\bin\Debug\p12.xml
+C:\Users\STDA\Desktop\p12\p12\obj\x86\Debug\p12.Form1.resources
+C:\Users\STDA\Desktop\p12\p12\obj\x86\Debug\p12.Resources.resources
+C:\Users\STDA\Desktop\p12\p12\obj\x86\Debug\p12.vbproj.GenerateResource.Cache
+C:\Users\STDA\Desktop\p12\p12\obj\x86\Debug\p12.exe
+C:\Users\STDA\Desktop\p12\p12\obj\x86\Debug\p12.xml
+C:\Users\STDA\Desktop\p12\p12\obj\x86\Debug\p12.pdb

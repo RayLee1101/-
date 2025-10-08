@@ -1,0 +1,16 @@
+C:\Users\user\AppData\Local\Temporary Projects\39\bin\Debug\39.exe
+C:\Users\user\AppData\Local\Temporary Projects\39\bin\Debug\39.pdb
+C:\Users\user\AppData\Local\Temporary Projects\39\bin\Debug\39.xml
+C:\Users\user\AppData\Local\Temporary Projects\39\obj\x86\Debug\_39.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\39\obj\x86\Debug\39.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\39\obj\x86\Debug\39.exe
+C:\Users\user\AppData\Local\Temporary Projects\39\obj\x86\Debug\39.xml
+C:\Users\user\AppData\Local\Temporary Projects\39\obj\x86\Debug\39.pdb
+F:\麗山經典\39\39\obj\x86\Debug\39.exe
+F:\麗山經典\39\39\obj\x86\Debug\39.xml
+F:\麗山經典\39\39\obj\x86\Debug\39.pdb
+F:\麗山經典\39\39\bin\Debug\39.exe
+F:\麗山經典\39\39\bin\Debug\39.pdb
+F:\麗山經典\39\39\bin\Debug\39.xml
+F:\麗山經典\39\39\obj\x86\Debug\_39.Resources.resources
+F:\麗山經典\39\39\obj\x86\Debug\39.vbproj.GenerateResource.Cache

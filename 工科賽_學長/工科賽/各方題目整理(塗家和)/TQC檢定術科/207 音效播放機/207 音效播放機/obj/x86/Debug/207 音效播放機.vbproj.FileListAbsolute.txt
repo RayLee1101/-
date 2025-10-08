@@ -1,0 +1,9 @@
+F:\TQC術科\207 音效播放機\207 音效播放機\bin\Debug\207 音效播放機.exe
+F:\TQC術科\207 音效播放機\207 音效播放機\bin\Debug\207 音效播放機.pdb
+F:\TQC術科\207 音效播放機\207 音效播放機\bin\Debug\207 音效播放機.xml
+F:\TQC術科\207 音效播放機\207 音效播放機\obj\x86\Debug\_207_音效播放機.Form1.resources
+F:\TQC術科\207 音效播放機\207 音效播放機\obj\x86\Debug\_207_音效播放機.Resources.resources
+F:\TQC術科\207 音效播放機\207 音效播放機\obj\x86\Debug\207 音效播放機.vbproj.GenerateResource.Cache
+F:\TQC術科\207 音效播放機\207 音效播放機\obj\x86\Debug\207 音效播放機.exe
+F:\TQC術科\207 音效播放機\207 音效播放機\obj\x86\Debug\207 音效播放機.xml
+F:\TQC術科\207 音效播放機\207 音效播放機\obj\x86\Debug\207 音效播放機.pdb

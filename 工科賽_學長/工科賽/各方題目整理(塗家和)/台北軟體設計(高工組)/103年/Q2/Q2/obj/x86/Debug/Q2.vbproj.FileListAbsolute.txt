@@ -1,0 +1,9 @@
+G:\軟體設計競賽試題\北軟測驗\高工組\103年\Q2\Q2\bin\Debug\Q2.exe
+G:\軟體設計競賽試題\北軟測驗\高工組\103年\Q2\Q2\bin\Debug\Q2.pdb
+G:\軟體設計競賽試題\北軟測驗\高工組\103年\Q2\Q2\bin\Debug\Q2.xml
+G:\軟體設計競賽試題\北軟測驗\高工組\103年\Q2\Q2\obj\x86\Debug\Q2.Form1.resources
+G:\軟體設計競賽試題\北軟測驗\高工組\103年\Q2\Q2\obj\x86\Debug\Q2.Resources.resources
+G:\軟體設計競賽試題\北軟測驗\高工組\103年\Q2\Q2\obj\x86\Debug\Q2.vbproj.GenerateResource.Cache
+G:\軟體設計競賽試題\北軟測驗\高工組\103年\Q2\Q2\obj\x86\Debug\Q2.exe
+G:\軟體設計競賽試題\北軟測驗\高工組\103年\Q2\Q2\obj\x86\Debug\Q2.xml
+G:\軟體設計競賽試題\北軟測驗\高工組\103年\Q2\Q2\obj\x86\Debug\Q2.pdb

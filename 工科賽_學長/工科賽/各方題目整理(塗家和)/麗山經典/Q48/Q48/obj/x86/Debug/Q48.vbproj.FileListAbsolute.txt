@@ -1,0 +1,16 @@
+C:\Users\user\AppData\Local\Temporary Projects\Q48\bin\Debug\Q48.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q48\bin\Debug\Q48.pdb
+C:\Users\user\AppData\Local\Temporary Projects\Q48\bin\Debug\Q48.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q48\obj\x86\Debug\Q48.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\Q48\obj\x86\Debug\Q48.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\Q48\obj\x86\Debug\Q48.exe
+C:\Users\user\AppData\Local\Temporary Projects\Q48\obj\x86\Debug\Q48.xml
+C:\Users\user\AppData\Local\Temporary Projects\Q48\obj\x86\Debug\Q48.pdb
+F:\麗山經典\Q48\Q48\obj\x86\Debug\Q48.exe
+F:\麗山經典\Q48\Q48\obj\x86\Debug\Q48.xml
+F:\麗山經典\Q48\Q48\obj\x86\Debug\Q48.pdb
+F:\麗山經典\Q48\Q48\bin\Debug\Q48.exe
+F:\麗山經典\Q48\Q48\bin\Debug\Q48.pdb
+F:\麗山經典\Q48\Q48\bin\Debug\Q48.xml
+F:\麗山經典\Q48\Q48\obj\x86\Debug\Q48.Resources.resources
+F:\麗山經典\Q48\Q48\obj\x86\Debug\Q48.vbproj.GenerateResource.Cache

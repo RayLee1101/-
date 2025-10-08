@@ -1,0 +1,9 @@
+前序:+-+A*BCD/EF
+中序:A+B*C-D+E/F
+後序:ABC*+D-EF/+
+
+
+
+前序:+*/A-BCDE
+中序:A/B-C*D+E
+後序:ABC-/D*E+

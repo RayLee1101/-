@@ -1,0 +1,11 @@
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem3 數獨\Problem3 數獨\bin\Debug\Problem3 數獨.exe.config
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem3 數獨\Problem3 數獨\bin\Debug\Problem3 數獨.exe
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem3 數獨\Problem3 數獨\bin\Debug\Problem3 數獨.pdb
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem3 數獨\Problem3 數獨\bin\Debug\Problem3 數獨.xml
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem3 數獨\Problem3 數獨\obj\Debug\Problem3 數獨.vbprojResolveAssemblyReference.cache
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem3 數獨\Problem3 數獨\obj\Debug\Problem3_數獨.Form1.resources
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem3 數獨\Problem3 數獨\obj\Debug\Problem3_數獨.Resources.resources
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem3 數獨\Problem3 數獨\obj\Debug\Problem3 數獨.vbproj.GenerateResource.Cache
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem3 數獨\Problem3 數獨\obj\Debug\Problem3 數獨.exe
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem3 數獨\Problem3 數獨\obj\Debug\Problem3 數獨.xml
+G:\商科技藝競賽歷屆試題(塗家和)\96\Problem3 數獨\Problem3 數獨\obj\Debug\Problem3 數獨.pdb

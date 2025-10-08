@@ -1,0 +1,18 @@
+c:\users\user\documents\visual studio 2015\Projects\102_2\102_2\bin\Debug\102_2.exe.config
+c:\users\user\documents\visual studio 2015\Projects\102_2\102_2\bin\Debug\102_2.exe
+c:\users\user\documents\visual studio 2015\Projects\102_2\102_2\bin\Debug\102_2.pdb
+c:\users\user\documents\visual studio 2015\Projects\102_2\102_2\obj\Debug\102_2.csprojResolveAssemblyReference.cache
+c:\users\user\documents\visual studio 2015\Projects\102_2\102_2\obj\Debug\_102_2.Form1.resources
+c:\users\user\documents\visual studio 2015\Projects\102_2\102_2\obj\Debug\_102_2.Properties.Resources.resources
+c:\users\user\documents\visual studio 2015\Projects\102_2\102_2\obj\Debug\102_2.csproj.GenerateResource.Cache
+c:\users\user\documents\visual studio 2015\Projects\102_2\102_2\obj\Debug\102_2.exe
+c:\users\user\documents\visual studio 2015\Projects\102_2\102_2\obj\Debug\102_2.pdb
+D:\工科賽\工科解題\102\102_2\102_2\bin\Debug\102_2.exe.config
+D:\工科賽\工科解題\102\102_2\102_2\obj\Debug\102_2.exe
+D:\工科賽\工科解題\102\102_2\102_2\obj\Debug\102_2.pdb
+D:\工科賽\工科解題\102\102_2\102_2\bin\Debug\102_2.exe
+D:\工科賽\工科解題\102\102_2\102_2\bin\Debug\102_2.pdb
+D:\工科賽\工科解題\102\102_2\102_2\obj\Debug\102_2.csprojResolveAssemblyReference.cache
+D:\工科賽\工科解題\102\102_2\102_2\obj\Debug\_102_2.Form1.resources
+D:\工科賽\工科解題\102\102_2\102_2\obj\Debug\_102_2.Properties.Resources.resources
+D:\工科賽\工科解題\102\102_2\102_2\obj\Debug\102_2.csproj.GenerateResource.Cache

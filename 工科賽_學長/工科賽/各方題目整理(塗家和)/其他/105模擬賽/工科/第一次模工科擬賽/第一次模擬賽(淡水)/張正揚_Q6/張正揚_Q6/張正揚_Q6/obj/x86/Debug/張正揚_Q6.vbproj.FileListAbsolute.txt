@@ -1,0 +1,12 @@
+C:\張正揚_Q6\張正揚_Q6\張正揚_Q6\bin\Debug\張正揚_Q6.exe
+C:\張正揚_Q6\張正揚_Q6\張正揚_Q6\bin\Debug\張正揚_Q6.pdb
+C:\張正揚_Q6\張正揚_Q6\張正揚_Q6\bin\Debug\張正揚_Q6.xml
+C:\張正揚_Q6\張正揚_Q6\張正揚_Q6\obj\x86\Debug\WindowsApplication1.Form1.resources
+C:\張正揚_Q6\張正揚_Q6\張正揚_Q6\obj\x86\Debug\WindowsApplication1.Resources.resources
+C:\張正揚_Q6\張正揚_Q6\張正揚_Q6\obj\x86\Debug\張正揚_Q6.vbproj.GenerateResource.Cache
+C:\張正揚_Q6\張正揚_Q6\張正揚_Q6\obj\x86\Debug\張正揚_Q6.exe
+C:\張正揚_Q6\張正揚_Q6\張正揚_Q6\obj\x86\Debug\張正揚_Q6.xml
+C:\張正揚_Q6\張正揚_Q6\張正揚_Q6\obj\x86\Debug\張正揚_Q6.pdb
+F:\第一次模擬賽\張正揚_Q6\張正揚_Q6\張正揚_Q6\obj\x86\Debug\張正揚_Q6.exe
+F:\第一次模擬賽\張正揚_Q6\張正揚_Q6\張正揚_Q6\obj\x86\Debug\張正揚_Q6.xml
+F:\第一次模擬賽\張正揚_Q6\張正揚_Q6\張正揚_Q6\obj\x86\Debug\張正揚_Q6.pdb

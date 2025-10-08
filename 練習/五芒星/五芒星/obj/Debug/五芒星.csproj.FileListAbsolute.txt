@@ -1,0 +1,10 @@
+C:\Users\rayle\OneDrive\桌面\C#\五芒星\五芒星\bin\Debug\五芒星.exe.config
+C:\Users\rayle\OneDrive\桌面\C#\五芒星\五芒星\bin\Debug\五芒星.exe
+C:\Users\rayle\OneDrive\桌面\C#\五芒星\五芒星\bin\Debug\五芒星.pdb
+C:\Users\rayle\OneDrive\桌面\C#\五芒星\五芒星\obj\Debug\五芒星.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\C#\五芒星\五芒星\obj\Debug\五芒星.Form1.resources
+C:\Users\rayle\OneDrive\桌面\C#\五芒星\五芒星\obj\Debug\五芒星.Properties.Resources.resources
+C:\Users\rayle\OneDrive\桌面\C#\五芒星\五芒星\obj\Debug\五芒星.csproj.GenerateResource.cache
+C:\Users\rayle\OneDrive\桌面\C#\五芒星\五芒星\obj\Debug\五芒星.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\C#\五芒星\五芒星\obj\Debug\五芒星.exe
+C:\Users\rayle\OneDrive\桌面\C#\五芒星\五芒星\obj\Debug\五芒星.pdb

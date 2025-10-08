@@ -1,0 +1,10 @@
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\112模擬賽\第二次\01_Q1\01_Q1\bin\Debug\01_Q1.exe.config
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\112模擬賽\第二次\01_Q1\01_Q1\bin\Debug\01_Q1.exe
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\112模擬賽\第二次\01_Q1\01_Q1\bin\Debug\01_Q1.pdb
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\112模擬賽\第二次\01_Q1\01_Q1\obj\Debug\01_Q1.csproj.AssemblyReference.cache
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\112模擬賽\第二次\01_Q1\01_Q1\obj\Debug\_01_Q1.Form1.resources
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\112模擬賽\第二次\01_Q1\01_Q1\obj\Debug\_01_Q1.Properties.Resources.resources
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\112模擬賽\第二次\01_Q1\01_Q1\obj\Debug\01_Q1.csproj.GenerateResource.cache
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\112模擬賽\第二次\01_Q1\01_Q1\obj\Debug\01_Q1.csproj.CoreCompileInputs.cache
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\112模擬賽\第二次\01_Q1\01_Q1\obj\Debug\01_Q1.exe
+C:\Users\rayle\OneDrive\桌面\工科技藝競賽\112模擬賽\第二次\01_Q1\01_Q1\obj\Debug\01_Q1.pdb

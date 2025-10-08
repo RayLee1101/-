@@ -1,0 +1,9 @@
+F:\工科\96\Q6\Q6\bin\Debug\Q6.exe
+F:\工科\96\Q6\Q6\bin\Debug\Q6.pdb
+F:\工科\96\Q6\Q6\bin\Debug\Q6.xml
+F:\工科\96\Q6\Q6\obj\x86\Debug\Q6.Form1.resources
+F:\工科\96\Q6\Q6\obj\x86\Debug\Q6.Resources.resources
+F:\工科\96\Q6\Q6\obj\x86\Debug\Q6.vbproj.GenerateResource.Cache
+F:\工科\96\Q6\Q6\obj\x86\Debug\Q6.exe
+F:\工科\96\Q6\Q6\obj\x86\Debug\Q6.xml
+F:\工科\96\Q6\Q6\obj\x86\Debug\Q6.pdb

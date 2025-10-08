@@ -1,0 +1,11 @@
+C:\Users\user\AppData\Local\Temporary Projects\多文件記事本\bin\Debug\多文件記事本.exe
+C:\Users\user\AppData\Local\Temporary Projects\多文件記事本\bin\Debug\多文件記事本.pdb
+C:\Users\user\AppData\Local\Temporary Projects\多文件記事本\bin\Debug\多文件記事本.xml
+C:\Users\user\AppData\Local\Temporary Projects\多文件記事本\obj\x86\Debug\多文件記事本.Form1.resources
+C:\Users\user\AppData\Local\Temporary Projects\多文件記事本\obj\x86\Debug\多文件記事本.Resources.resources
+C:\Users\user\AppData\Local\Temporary Projects\多文件記事本\obj\x86\Debug\多文件記事本.vbproj.GenerateResource.Cache
+C:\Users\user\AppData\Local\Temporary Projects\多文件記事本\obj\x86\Debug\多文件記事本.exe
+C:\Users\user\AppData\Local\Temporary Projects\多文件記事本\obj\x86\Debug\多文件記事本.xml
+C:\Users\user\AppData\Local\Temporary Projects\多文件記事本\obj\x86\Debug\多文件記事本.pdb
+C:\Users\user\AppData\Local\Temporary Projects\多文件記事本\obj\x86\Debug\多文件記事本.Form2.resources
+C:\Users\user\AppData\Local\Temporary Projects\多文件記事本\obj\x86\Debug\多文件記事本.Form3.resources

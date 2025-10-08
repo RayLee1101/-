@@ -1,0 +1,10 @@
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q5\繪製正多邊形\繪製正多邊形\bin\Debug\繪製正多邊形.exe.config
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q5\繪製正多邊形\繪製正多邊形\bin\Debug\繪製正多邊形.exe
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q5\繪製正多邊形\繪製正多邊形\bin\Debug\繪製正多邊形.pdb
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q5\繪製正多邊形\繪製正多邊形\obj\Debug\繪製正多邊形.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q5\繪製正多邊形\繪製正多邊形\obj\Debug\繪製正多邊形.Form1.resources
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q5\繪製正多邊形\繪製正多邊形\obj\Debug\繪製正多邊形.Properties.Resources.resources
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q5\繪製正多邊形\繪製正多邊形\obj\Debug\繪製正多邊形.csproj.GenerateResource.cache
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q5\繪製正多邊形\繪製正多邊形\obj\Debug\繪製正多邊形.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q5\繪製正多邊形\繪製正多邊形\obj\Debug\繪製正多邊形.exe
+C:\Users\user\Desktop\葉家均_Contest\葉家均_Q5\繪製正多邊形\繪製正多邊形\obj\Debug\繪製正多邊形.pdb
